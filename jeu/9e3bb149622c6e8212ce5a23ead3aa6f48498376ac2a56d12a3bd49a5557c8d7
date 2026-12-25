@@ -1,0 +1,129 @@
+{
+  "farmDungeons": [
+    {
+      "id": "farm_xp",
+      "name": "Les cristaux",
+      "subtitle": "De l’expérience pour vos héros.",
+      "tag": "XP",
+      "accent": "#38bdf8",
+      "recommendedPower": 1600,
+      "background": "/assets/backgrounds/arena_ruins.png",
+      "waves": [
+        [
+          { "enemyId": "void_stalker", "level": 3 },
+          { "enemyId": "void_stalker", "level": 3 },
+          { "enemyId": "flame_stalker", "level": 3 }
+        ]
+      ],
+      "rewards": { "orbs": 0, "gold": 900, "xpCrystals": 35 }
+    },
+    {
+      "id": "farm_gold",
+      "name": "Le trésor",
+      "subtitle": "Beaucoup d’or d’un coup.",
+      "tag": "OR",
+      "accent": "#f59e0b",
+      "recommendedPower": 2000,
+      "background": "/assets/backgrounds/arena_ruins.png",
+      "waves": [
+        [
+          { "enemyId": "aqua_sentinel", "level": 4 },
+          { "enemyId": "flame_stalker", "level": 4 }
+        ],
+        [
+          { "enemyId": "crimson_knight", "level": 5 }
+        ]
+      ],
+      "rewards": { "orbs": 0, "gold": 5500, "xpCrystals": 10 }
+    },
+    {
+      "id": "farm_awaken",
+      "name": "La forge",
+      "subtitle": "De quoi renforcer vos reliques.",
+      "tag": "FORGE",
+      "accent": "#c084fc",
+      "recommendedPower": 2800,
+      "background": "/assets/backgrounds/arena_boss.png",
+      "waves": [
+        [
+          { "enemyId": "crimson_knight", "level": 6 },
+          { "enemyId": "aqua_sentinel", "level": 6 }
+        ]
+      ],
+      "rewards": { "orbs": 0, "gold": 2800, "xpCrystals": 12, "relicTickets": 1 }
+    },
+    {
+      "id": "farm_relics",
+      "name": "Le vieux coffre",
+      "subtitle": "Une relique à chaque victoire.",
+      "tag": "RELIQUES",
+      "accent": "#f43f5e",
+      "recommendedPower": 3500,
+      "background": "/assets/backgrounds/arena_boss.png",
+      "waves": [
+        [
+          { "enemyId": "crimson_knight", "level": 8 },
+          { "enemyId": "flame_stalker", "level": 8 },
+          { "enemyId": "aqua_sentinel", "level": 8 }
+        ]
+      ],
+      "rewards": { "orbs": 0, "gold": 2200, "xpCrystals": 14, "relicTickets": 1, "relicRarity": 4 }
+    }
+  ],
+  "missions": [
+    {
+      "id": "m_summon_1",
+      "title": "Premier appel",
+      "description": "Invoquez un héros.",
+      "metric": "totalSummons",
+      "target": 1,
+      "repeatable": false,
+      "rewards": { "orbs": 25, "gold": 1000, "xpCrystals": 6 }
+    },
+    {
+      "id": "m_summon_10",
+      "title": "Du monde au portail",
+      "description": "Faites dix invocations.",
+      "metric": "totalSummons",
+      "target": 10,
+      "repeatable": false,
+      "rewards": { "orbs": 50, "gold": 2000, "xpCrystals": 10 }
+    },
+    {
+      "id": "m_battle_3",
+      "title": "Échauffement",
+      "description": "Gagnez trois combats, où vous voulez.",
+      "metric": "battlesWon",
+      "target": 3,
+      "repeatable": false,
+      "rewards": { "orbs": 50, "gold": 1500, "xpCrystals": 10, "relicTickets": 1, "giftMemoryShards": 1 }
+    },
+    {
+      "id": "m_upgrade_char",
+      "title": "Toujours plus fort",
+      "description": "Montez vos héros de cinq niveaux en tout.",
+      "metric": "characterLevelUps",
+      "target": 5,
+      "repeatable": false,
+      "rewards": { "orbs": 50, "gold": 1500, "xpCrystals": 10 }
+    },
+    {
+      "id": "m_relic_upgrade",
+      "title": "Un coup de marteau",
+      "description": "Renforcez trois fois une relique.",
+      "metric": "relicUpgrades",
+      "target": 3,
+      "repeatable": false,
+      "rewards": { "orbs": 50, "gold": 1500, "xpCrystals": 6, "relicTickets": 1 }
+    },
+    {
+      "id": "m_boss_kill",
+      "title": "Premier boss",
+      "description": "Battez un boss, celui que vous voulez.",
+      "metric": "bossesDefeated",
+      "target": 1,
+      "repeatable": false,
+      "rewards": { "orbs": 75, "gold": 3000, "xpCrystals": 15, "relicTickets": 1, "astralCells": 1 }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slots": [
+    { "id": "blade", "name": "Lame Spirituelle", "mainStats": ["atk", "critRate"] },
+    { "id": "seal", "name": "Sceau d'Aether", "mainStats": ["def", "hp"] },
+    { "id": "charm", "name": "Talisman Astral", "mainStats": ["spd", "critDmg", "atk"] },
+    { "id": "core", "name": "Noyau d'Âme", "mainStats": ["hp", "atk", "def"] }
+  ],
+  "sets": [
+    {
+      "id": "aether_eclipse",
+      "name": "Éclipse d'Aether",
+      "accent": "#fbbf24",
+      "bonus2": "ATQ +15% & Taux Crit +10%",
+      "bonus4": "Ultime ignore 25% DÉF & rend 15% d'énergie"
+    },
+    {
+      "id": "storm_bastion",
+      "name": "Bastion du Dragon d'Orage",
+      "accent": "#38bdf8",
+      "bonus2": "DÉF +22% & PV +15%",
+      "bonus4": "Rés. malus +25% & Dégâts Ultime +20%"
+    },
+    {
+      "id": "astral_grace",
+      "name": "Grâce du Sanctuaire Astral",
+      "accent": "#34d399",
+      "bonus2": "Soins prodigués +20% & VIT +12",
+      "bonus4": "Gain énergie +25% & PV +20%"
+    },
+    { "id": "eclipse", "name": "Fureur d'Éclipse", "accent": "#ef4444", "bonus2": "ATQ +12%" },
+    { "id": "astral", "name": "Grâce Astrale", "accent": "#f59e0b", "bonus2": "PV +15%" },
+    { "id": "zephyr", "name": "Vitesse Zéphyr", "accent": "#10b981", "bonus2": "VIT +10" },
+    { "id": "void", "name": "Précision du Néant", "accent": "#a855f7", "bonus2": "Taux Crit +10%" }
+  ],
+  "rarities": [
+    { "rarity": 3, "label": "Rare", "mainMult": 1.0, "subCount": 1 },
+    { "rarity": 4, "label": "Épique", "mainMult": 1.4, "subCount": 2 },
+    { "rarity": 5, "label": "Légendaire", "mainMult": 1.9, "subCount": 3 }
+  ]
+}
