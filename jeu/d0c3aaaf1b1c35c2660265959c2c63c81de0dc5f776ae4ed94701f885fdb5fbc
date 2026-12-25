@@ -1,0 +1,66 @@
+[
+  {
+    "id": "boss_eclipse_normal",
+    "difficulty": "Normal",
+    "recommendedPower": 16000,
+    "enemyStatScale": 1.45,
+    "rewards": {
+      "orbs": 20,
+      "gold": 4500,
+      "xpCrystals": 24,
+      "relicTickets": 1,
+      "relicRarity": 4
+    }
+  },
+  {
+    "id": "boss_eclipse_hard",
+    "difficulty": "Difficile",
+    "recommendedPower": 28000,
+    "enemyStatScale": 2.15,
+    "rewards": {
+      "orbs": 40,
+      "gold": 9000,
+      "xpCrystals": 45,
+      "relicTickets": 2,
+      "relicRarity": 5
+    }
+  },
+  {
+    "id": "boss_eclipse_nightmare",
+    "difficulty": "Cauchemar",
+    "recommendedPower": 42000,
+    "enemyStatScale": 3.1,
+    "modifier": {
+      "id": "enemy_haste",
+      "name": "Hâte Abyssale",
+      "description": "Les ennemis sont 20 % plus rapides.",
+      "accent": "#f43f5e"
+    },
+    "rewards": {
+      "orbs": 60,
+      "gold": 16600,
+      "xpCrystals": 75,
+      "relicTickets": 4,
+      "relicRarity": 5
+    }
+  },
+  {
+    "id": "boss_eclipse_abyssal",
+    "difficulty": "Abyssal",
+    "recommendedPower": 58000,
+    "enemyStatScale": 4.2,
+    "modifier": {
+      "id": "heal_down",
+      "name": "Malédiction du Néant",
+      "description": "Les soins rendent 30 % de vie en moins.",
+      "accent": "#c084fc"
+    },
+    "rewards": {
+      "orbs": 100,
+      "gold": 26200,
+      "xpCrystals": 110,
+      "relicTickets": 6,
+      "relicRarity": 5
+    }
+  }
+]
