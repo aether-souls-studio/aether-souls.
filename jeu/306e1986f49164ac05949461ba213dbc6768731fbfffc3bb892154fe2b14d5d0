@@ -1,0 +1,1550 @@
+[
+  {
+    "id": "void_stalker",
+    "name": "Rôdeur Spectral",
+    "element": "shadow",
+    "isBoss": false,
+    "sprite": "/assets/enemies/void_stalker.png",
+    "baseStats": {
+      "hp": 1480,
+      "atk": 205,
+      "def": 105,
+      "spd": 102
+    },
+    "skills": [
+      {
+        "name": "Griffe d'Ombre",
+        "target": "single",
+        "multiplier": 1.0,
+        "vfx": "slash_shadow"
+      },
+      {
+        "name": "Hurlement du Néant",
+        "target": "all",
+        "multiplier": 0.78,
+        "vfx": "wave_shadow"
+      }
+    ]
+  },
+  {
+    "id": "flame_stalker",
+    "name": "Spectre Cendreux",
+    "element": "flame",
+    "isBoss": false,
+    "sprite": "/assets/enemies/void_stalker.png",
+    "baseStats": {
+      "hp": 1580,
+      "atk": 225,
+      "def": 110,
+      "spd": 105
+    },
+    "skills": [
+      {
+        "name": "Morsure Ardente",
+        "target": "single",
+        "multiplier": 1.05,
+        "vfx": "burst_flame"
+      },
+      {
+        "name": "Pluie de Braises",
+        "target": "all",
+        "multiplier": 0.82,
+        "vfx": "wave_flame"
+      }
+    ]
+  },
+  {
+    "id": "aqua_sentinel",
+    "name": "Sentinelle des Brumes",
+    "element": "aqua",
+    "isBoss": false,
+    "sprite": "/assets/enemies/crimson_knight.png",
+    "baseStats": {
+      "hp": 2150,
+      "atk": 250,
+      "def": 155,
+      "spd": 96
+    },
+    "skills": [
+      {
+        "name": "Hallebarde Glaciale",
+        "target": "single",
+        "multiplier": 1.15,
+        "vfx": "slash_aqua"
+      },
+      {
+        "name": "Onde Givrée",
+        "target": "all",
+        "multiplier": 0.85,
+        "vfx": "wave_aqua"
+      }
+    ]
+  },
+  {
+    "id": "crimson_knight",
+    "name": "Chevalier Écarlate",
+    "element": "flame",
+    "isBoss": false,
+    "sprite": "/assets/enemies/crimson_knight.png",
+    "baseStats": {
+      "hp": 2550,
+      "atk": 275,
+      "def": 165,
+      "spd": 104
+    },
+    "skills": [
+      {
+        "name": "Glaive Maudit",
+        "target": "single",
+        "multiplier": 1.25,
+        "vfx": "slash_flame"
+      },
+      {
+        "name": "Fendoir Cramoisi",
+        "target": "all",
+        "multiplier": 0.92,
+        "vfx": "wave_flame"
+      }
+    ]
+  },
+  {
+    "id": "eclipse_sovereign",
+    "name": "Souverain du Néant",
+    "title": "Seigneur de l'Éclipse Brisée",
+    "element": "shadow",
+    "isBoss": true,
+    "maxBreakGauge": 7,
+    "sprite": "/assets/enemies/eclipse_sovereign.png",
+    "baseStats": {
+      "hp": 13200,
+      "atk": 405,
+      "def": 230,
+      "spd": 120
+    },
+    "skills": [
+      {
+        "name": "Tranchant Abyssal",
+        "target": "single",
+        "multiplier": 1.38,
+        "vfx": "slash_shadow"
+      },
+      {
+        "name": "Tempête d'Éclipse",
+        "target": "all",
+        "multiplier": 1.12,
+        "vfx": "wave_shadow"
+      },
+      {
+        "name": "CATACLYSME DU NÉANT",
+        "target": "all",
+        "multiplier": 1.95,
+        "vfx": "ult_shadow",
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "oni_shogun",
+    "name": "Kagutsuchi, Shogun Oni",
+    "title": "Seigneur Maudit des Flammes Abyssales",
+    "element": "flame",
+    "isBoss": true,
+    "maxBreakGauge": 6,
+    "sprite": "/assets/enemies/oni_shogun.png",
+    "baseStats": {
+      "hp": 11500,
+      "atk": 365,
+      "def": 195,
+      "spd": 116
+    },
+    "skills": [
+      {
+        "name": "Fendoir Oni Cramoisi",
+        "target": "single",
+        "multiplier": 1.35,
+        "vfx": "oni_cleave"
+      },
+      {
+        "name": "Déferlante des Enfers",
+        "target": "all",
+        "multiplier": 1.05,
+        "vfx": "oni_hellwave"
+      },
+      {
+        "name": "JUGEMENT ONI : FLAMMES DU PURGATOIRE",
+        "target": "all",
+        "multiplier": 1.85,
+        "vfx": "ult_oni_shogun",
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "kurokage",
+    "name": "Kurokage, Ombre de la Lame",
+    "title": "Gardien du 5ᵉ Palier",
+    "element": "shadow",
+    "isBoss": true,
+    "maxBreakGauge": 5,
+    "sprite": "/assets/enemies/crimson_knight.png",
+    "baseStats": {
+      "hp": 5200,
+      "atk": 255,
+      "def": 145,
+      "spd": 115
+    },
+    "skills": [
+      {
+        "name": "Entaille Fantôme",
+        "target": "single",
+        "multiplier": 1.25,
+        "vfx": "slash_shadow"
+      },
+      {
+        "name": "Pluie d'Ombres",
+        "target": "all",
+        "multiplier": 0.92,
+        "vfx": "wave_shadow"
+      },
+      {
+        "name": "ÉCLIPSE NOIRE : LAME MUETTE",
+        "target": "all",
+        "multiplier": 1.55,
+        "vfx": "ult_shadow",
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "corrupted_vaelor",
+    "name": "Vaelor, Séraphin Corrompu",
+    "title": "Seigneur Déchu du Bastion Céleste",
+    "element": "light",
+    "isBoss": true,
+    "maxBreakGauge": 7,
+    "sprite": "/assets/enemies/vaelor_boss.png",
+    "baseStats": {
+      "hp": 14800,
+      "atk": 415,
+      "def": 245,
+      "spd": 120
+    },
+    "skills": [
+      {
+        "name": "Lance du Crépuscule Corrompue",
+        "target": "single",
+        "multiplier": 1.4,
+        "vfx": "beam_light"
+      },
+      {
+        "name": "Onde du Bastion Brisé",
+        "target": "all",
+        "multiplier": 1.12,
+        "vfx": "wave_shadow"
+      },
+      {
+        "name": "JUGEMENT DE L'AILE DÉCHUE",
+        "target": "all",
+        "multiplier": 1.95,
+        "vfx": "ult_vaelor",
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "frost_wraith",
+    "name": "Spectre du Miroir Gelé",
+    "element": "ice",
+    "isBoss": false,
+    "sprite": "/assets/enemies/frost_wraith.png",
+    "baseStats": {
+      "hp": 2250,
+      "atk": 270,
+      "def": 145,
+      "spd": 110
+    },
+    "skills": [
+      {
+        "name": "Éclat de Givre",
+        "target": "single",
+        "multiplier": 1.1,
+        "vfx": "slash_aqua",
+        "appliesFrostbite": true
+      },
+      {
+        "name": "Souffle Boréal",
+        "target": "all",
+        "multiplier": 0.86,
+        "vfx": "wave_aqua"
+      }
+    ]
+  },
+  {
+    "id": "glacier_guard",
+    "name": "Sentinelle du Palais de Givre",
+    "element": "ice",
+    "isBoss": false,
+    "sprite": "/assets/enemies/glacier_guard.png",
+    "baseStats": {
+      "hp": 3150,
+      "atk": 305,
+      "def": 195,
+      "spd": 102
+    },
+    "skills": [
+      {
+        "name": "Lame de Cristal Gelé",
+        "target": "single",
+        "multiplier": 1.25,
+        "vfx": "burst_aqua",
+        "appliesFrostbite": true
+      },
+      {
+        "name": "Fendoir des Miroirs",
+        "target": "all",
+        "multiplier": 0.96,
+        "vfx": "wave_aqua"
+      }
+    ]
+  },
+  {
+    "id": "fubuki",
+    "name": "Fubuki, la Matriarche du Zéro Absolu",
+    "title": "Souveraine du Palais des Miroirs Gelés",
+    "element": "ice",
+    "isBoss": true,
+    "maxBreakGauge": 6,
+    "ultimateImpactRatio": 0.62,
+    "sprite": "/assets/enemies/fubuki.png",
+    "baseStats": {
+      "hp": 14200,
+      "atk": 390,
+      "def": 235,
+      "spd": 118
+    },
+    "skills": [
+      {
+        "name": "Faux du Blizzard",
+        "target": "multi2",
+        "multiplier": 1.28,
+        "vfx": "burst_aqua",
+        "appliesFrostbite": true
+      },
+      {
+        "name": "Miroir de Givre",
+        "target": "self",
+        "multiplier": 0,
+        "vfx": "shield_aqua",
+        "selfShieldPct": 0.16,
+        "selfDefUpPct": 0.35
+      },
+      {
+        "name": "ZÉRO ABSOLU",
+        "target": "all",
+        "multiplier": 1.65,
+        "vfx": "ult_fubuki",
+        "isTelegraphedUltimate": true,
+        "appliesFrostbite": true
+      }
+    ]
+  },
+  {
+    "id": "cyber_scout",
+    "name": "Éclaireur Cyber",
+    "element": "wind",
+    "isBoss": false,
+    "sprite": "/assets/enemies/void_stalker.png",
+    "baseStats": {
+      "hp": 2450,
+      "atk": 315,
+      "def": 150,
+      "spd": 124
+    },
+    "skills": [
+      {
+        "name": "Tir Impulsionnel",
+        "target": "single",
+        "multiplier": 1.18,
+        "vfx": "slash_wind"
+      },
+      {
+        "name": "Rafale Optique",
+        "target": "single",
+        "multiplier": 1.32,
+        "vfx": "burst_wind"
+      }
+    ]
+  },
+  {
+    "id": "aether_drone",
+    "name": "Drone d'Aether",
+    "element": "flame",
+    "isBoss": false,
+    "sprite": "/assets/enemies/frost_wraith.png",
+    "baseStats": {
+      "hp": 2550,
+      "atk": 325,
+      "def": 160,
+      "spd": 114
+    },
+    "skills": [
+      {
+        "name": "Rayon Thermique",
+        "target": "single",
+        "multiplier": 1.12,
+        "vfx": "burst_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "Pluie d'Étincelles",
+        "target": "all",
+        "multiplier": 0.85,
+        "vfx": "wave_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.55,
+          "duration": 2,
+          "value": 0.06
+        }
+      }
+    ]
+  },
+  {
+    "id": "corrupted_duelist",
+    "name": "Duelliste Corrompu",
+    "element": "shadow",
+    "isBoss": false,
+    "sprite": "/assets/enemies/void_stalker.png",
+    "baseStats": {
+      "hp": 2700,
+      "atk": 345,
+      "def": 165,
+      "spd": 132
+    },
+    "skills": [
+      {
+        "name": "Estoc Néon",
+        "target": "single",
+        "multiplier": 1.24,
+        "vfx": "slash_shadow"
+      },
+      {
+        "name": "Danse des Lames Brisées",
+        "target": "multi2",
+        "multiplier": 1.05,
+        "vfx": "slash_shadow"
+      }
+    ]
+  },
+  {
+    "id": "armored_sentinel",
+    "name": "Sentinelle Blindée",
+    "element": "earth",
+    "isBoss": false,
+    "sprite": "/assets/enemies/glacier_guard.png",
+    "baseStats": {
+      "hp": 3650,
+      "atk": 320,
+      "def": 235,
+      "spd": 100
+    },
+    "skills": [
+      {
+        "name": "Choc de Pavois",
+        "target": "single",
+        "multiplier": 1.18,
+        "vfx": "burst_earth"
+      },
+      {
+        "name": "Barrière Orbitale",
+        "target": "self",
+        "multiplier": 0,
+        "vfx": "shield_earth",
+        "selfShieldPct": 0.2,
+        "shieldLabel": "BOUCLIER BLINDÉ",
+        "selfDefUpPct": 0.25
+      }
+    ]
+  },
+  {
+    "id": "captain_vex",
+    "name": "Capitaine Vex",
+    "title": "Commandant du Pont des Orages",
+    "element": "aqua",
+    "isBoss": true,
+    "maxBreakGauge": 5,
+    "sprite": "/assets/enemies/crimson_knight.png",
+    "baseStats": {
+      "hp": 11800,
+      "atk": 410,
+      "def": 235,
+      "spd": 118
+    },
+    "skills": [
+      {
+        "name": "Salve Haute Tension",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_aqua",
+        "statusEffect": {
+          "type": "electrocution",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.15
+        }
+      },
+      {
+        "name": "Sabre Foudroyant",
+        "target": "single",
+        "multiplier": 1.38,
+        "vfx": "slash_aqua",
+        "statusEffect": {
+          "type": "electrocution",
+          "chance": 1.0,
+          "duration": 2,
+          "value": 0.15
+        }
+      },
+      {
+        "name": "BARRAGE DU PONT DES ORAGES",
+        "target": "all",
+        "multiplier": 1.62,
+        "vfx": "wave_aqua",
+        "isTelegraphedUltimate": true,
+        "statusEffect": {
+          "type": "electrocution",
+          "chance": 1.0,
+          "duration": 2,
+          "value": 0.15
+        }
+      }
+    ]
+  },
+  {
+    "id": "fallen_technician",
+    "name": "Technicien Déchu",
+    "element": "wind",
+    "isBoss": false,
+    "sprite": "/assets/enemies/frost_wraith.png",
+    "baseStats": {
+      "hp": 2950,
+      "atk": 310,
+      "def": 185,
+      "spd": 112
+    },
+    "skills": [
+      {
+        "name": "Arc de Maintenance",
+        "target": "single",
+        "multiplier": 1.08,
+        "vfx": "beam_light"
+      },
+      {
+        "name": "Nano-Réparation de Terrain",
+        "target": "all_allies",
+        "multiplier": 0,
+        "vfx": "heal_light",
+        "healAlliesPct": 0.15
+      }
+    ]
+  },
+  {
+    "id": "aether_golem",
+    "name": "Golem d'Aether",
+    "element": "earth",
+    "isBoss": false,
+    "sprite": "/assets/enemies/glacier_guard.png",
+    "baseStats": {
+      "hp": 4900,
+      "atk": 350,
+      "def": 285,
+      "spd": 90
+    },
+    "skills": [
+      {
+        "name": "Martelage de Surcharge",
+        "target": "single",
+        "multiplier": 1.32,
+        "vfx": "burst_earth"
+      },
+      {
+        "name": "Onde Sismique d'Aether",
+        "target": "all",
+        "multiplier": 0.98,
+        "vfx": "wave_earth"
+      }
+    ]
+  },
+  {
+    "id": "eclipse_assassin",
+    "name": "Assassin de l'Éclipse",
+    "element": "shadow",
+    "isBoss": false,
+    "sprite": "/assets/enemies/void_stalker.png",
+    "baseStats": {
+      "hp": 3100,
+      "atk": 395,
+      "def": 175,
+      "spd": 134
+    },
+    "skills": [
+      {
+        "name": "Dague Sanguine",
+        "target": "single",
+        "multiplier": 1.28,
+        "vfx": "slash_shadow",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.08
+        }
+      },
+      {
+        "name": "Entaille des Cendres",
+        "target": "multi2",
+        "multiplier": 1.06,
+        "vfx": "slash_shadow",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.07
+        }
+      }
+    ]
+  },
+  {
+    "id": "ignis_elite_guard",
+    "name": "Garde d'Élite d'Ignis",
+    "element": "flame",
+    "isBoss": false,
+    "sprite": "/assets/enemies/crimson_knight.png",
+    "baseStats": {
+      "hp": 4150,
+      "atk": 385,
+      "def": 240,
+      "spd": 112
+    },
+    "skills": [
+      {
+        "name": "Hallebarde Incandescente",
+        "target": "single",
+        "multiplier": 1.3,
+        "vfx": "burst_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "Égide de Cendre",
+        "target": "self",
+        "multiplier": 0,
+        "vfx": "shield_flame",
+        "selfShieldPct": 0.2,
+        "shieldLabel": "BOUCLIER D'IGNIS",
+        "selfDefUpPct": 0.25
+      }
+    ]
+  },
+  {
+    "id": "aether_core",
+    "name": "Noyau d'Aether",
+    "element": "light",
+    "isBoss": false,
+    "sprite": "/assets/enemies/frost_wraith.png",
+    "baseStats": {
+      "hp": 3400,
+      "atk": 280,
+      "def": 195,
+      "spd": 116
+    },
+    "skills": [
+      {
+        "name": "Transfert de Surcharge",
+        "target": "self",
+        "multiplier": 0,
+        "vfx": "beam_light",
+        "rechargesBossUlt": true
+      },
+      {
+        "name": "Impulsion de Relais",
+        "target": "single",
+        "multiplier": 0.9,
+        "vfx": "beam_light",
+        "rechargesBossUlt": true
+      }
+    ]
+  },
+  {
+    "id": "ignis_zero",
+    "name": "Ignis Zéro, l'Architecte Déchu",
+    "title": "Maître de la Citadelle des Cendres Électriques",
+    "element": "lightning",
+    "isBoss": true,
+    "maxBreakGauge": 7,
+    "sprite": "/assets/enemies/ignis_zero.png",
+    "baseStats": {
+      "hp": 18200,
+      "atk": 445,
+      "def": 265,
+      "spd": 122
+    },
+    "skills": [
+      {
+        "name": "Arc d'Aether Calciné",
+        "target": "single",
+        "multiplier": 1.36,
+        "vfx": "burst_lightning",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.08
+        }
+      },
+      {
+        "name": "Décharge de la Citadelle",
+        "target": "all",
+        "multiplier": 1.12,
+        "vfx": "wave_lightning",
+        "statusEffect": {
+          "type": "electrocution",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.15
+        }
+      },
+      {
+        "name": "FOUDRE ZÉRO",
+        "target": "all",
+        "multiplier": 1.88,
+        "vfx": "ult_lightning",
+        "isTelegraphedUltimate": true,
+        "statusEffect": {
+          "type": "paralysis",
+          "chance": 1.0,
+          "duration": 2,
+          "value": 0.2
+        }
+      }
+    ]
+  },
+  {
+    "id": "aether_hound",
+    "name": "Molosse d'Aether",
+    "element": "shadow",
+    "isBoss": false,
+    "sprite": "/assets/enemies/void_stalker.png",
+    "baseStats": {
+      "hp": 3650,
+      "atk": 415,
+      "def": 195,
+      "spd": 132
+    },
+    "skills": [
+      {
+        "name": "Crocs du Néant",
+        "target": "single",
+        "multiplier": 1.28,
+        "vfx": "slash_shadow",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.08
+        }
+      },
+      {
+        "name": "Bond de la Meute",
+        "target": "multi2",
+        "multiplier": 1.06,
+        "vfx": "burst_shadow"
+      }
+    ]
+  },
+  {
+    "id": "chain_warden",
+    "name": "Geôlier des Chaînes",
+    "element": "earth",
+    "isBoss": false,
+    "sprite": "/assets/enemies/crimson_knight.png",
+    "baseStats": {
+      "hp": 4950,
+      "atk": 410,
+      "def": 275,
+      "spd": 106
+    },
+    "skills": [
+      {
+        "name": "Chaîne d'Or Brisée",
+        "target": "single",
+        "multiplier": 1.35,
+        "vfx": "burst_earth",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "Verrou du Sceau",
+        "target": "self",
+        "multiplier": 0,
+        "vfx": "shield_earth",
+        "selfShieldPct": 0.22,
+        "shieldLabel": "SCEAU ENCHAÎNÉ",
+        "selfDefUpPct": 0.25
+      }
+    ]
+  },
+  {
+    "id": "eclipse_warden_varkas",
+    "name": "Varkas, Geôlier de l'Éclipse",
+    "title": "Gardien Corrompu des Verrous d'Or",
+    "element": "shadow",
+    "isBoss": true,
+    "maxBreakGauge": 5,
+    "sprite": "/assets/enemies/eclipse_sovereign.png",
+    "baseStats": {
+      "hp": 14800,
+      "atk": 440,
+      "def": 255,
+      "spd": 120
+    },
+    "skills": [
+      {
+        "name": "Fouet de Maillons",
+        "target": "single",
+        "multiplier": 1.38,
+        "vfx": "burst_shadow",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.08
+        }
+      },
+      {
+        "name": "Onde des Verrous Brisés",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_shadow",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.75,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "RUPTURE DU SCEAU",
+        "target": "all",
+        "multiplier": 1.65,
+        "vfx": "ult_shadow",
+        "isTelegraphedUltimate": true,
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1.0,
+          "duration": 2,
+          "value": 0.25
+        }
+      }
+    ]
+  },
+  {
+    "id": "fenrir_zero",
+    "name": "Fenrir-Zéro, le Dévoreur d'Aether",
+    "title": "Bête Primordiale de l'Éclipse Brisée",
+    "element": "shadow",
+    "isBoss": true,
+    "maxBreakGauge": 8,
+    "sprite": "/assets/enemies/fenrir_zero.png",
+    "baseStats": {
+      "hp": 22800,
+      "atk": 485,
+      "def": 275,
+      "spd": 128
+    },
+    "skills": [
+      {
+        "name": "Morsure d'Aether",
+        "target": "single",
+        "multiplier": 1.48,
+        "vfx": "fenrir_bite",
+        "energyDrain": 15,
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.09
+        }
+      },
+      {
+        "name": "Hurlement des Chaînes Brisées",
+        "target": "all",
+        "multiplier": 1.18,
+        "vfx": "fenrir_howl",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1.0,
+          "duration": 2,
+          "value": 0.25
+        }
+      },
+      {
+        "name": "LA NUIT A DES CROCS",
+        "target": "all",
+        "multiplier": 1.88,
+        "vfx": "fenrir_howl",
+        "isTelegraphedUltimate": true,
+        "energyDrain": 18,
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1.0,
+          "duration": 2,
+          "value": 0.3
+        }
+      }
+    ]
+  },
+  {
+    "id": "root_prowler",
+    "name": "Rôdeur des Racines",
+    "element": "earth",
+    "isBoss": false,
+    "sprite": "/assets/enemies/root_prowler.png",
+    "baseStats": {
+      "hp": 4300,
+      "atk": 1780,
+      "def": 215,
+      "spd": 124
+    },
+    "skills": [
+      {
+        "name": "Griffe d'Écorce",
+        "target": "single",
+        "multiplier": 1.3,
+        "vfx": "slash_earth",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "Bond des Sous-Bois",
+        "target": "multi2",
+        "multiplier": 1.05,
+        "vfx": "slash_earth"
+      }
+    ]
+  },
+  {
+    "id": "moss_sentinel",
+    "name": "Sentinelle Moussue",
+    "element": "wind",
+    "isBoss": false,
+    "sprite": "/assets/enemies/moss_sentinel.png",
+    "baseStats": {
+      "hp": 5200,
+      "atk": 1660,
+      "def": 285,
+      "spd": 104
+    },
+    "skills": [
+      {
+        "name": "Lame de Lichen",
+        "target": "single",
+        "multiplier": 1.32,
+        "vfx": "slash_wind",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "Carapace de Mousse",
+        "target": "self",
+        "multiplier": 0,
+        "vfx": "shield_earth",
+        "selfShieldPct": 0.2,
+        "shieldLabel": "CARAPACE DE MOUSSE",
+        "selfDefUpPct": 0.2
+      }
+    ]
+  },
+  {
+    "id": "lost_wisp",
+    "name": "Lanterne Égarée",
+    "element": "light",
+    "isBoss": false,
+    "sprite": "/assets/enemies/lost_wisp.png",
+    "baseStats": {
+      "hp": 3700,
+      "atk": 1620,
+      "def": 205,
+      "spd": 116
+    },
+    "skills": [
+      {
+        "name": "Étincelle Perdue",
+        "target": "single",
+        "multiplier": 1.25,
+        "vfx": "burst_light",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.06
+        }
+      },
+      {
+        "name": "Lueur de Réconfort",
+        "target": "all_allies",
+        "multiplier": 0,
+        "vfx": "heal_light",
+        "healAlliesPct": 0.09
+      }
+    ]
+  },
+  {
+    "id": "bramble_king",
+    "name": "Ronceroi, l'Oni des Ronces",
+    "title": "Usurpateur de la Forêt Endormie",
+    "element": "wind",
+    "isBoss": true,
+    "maxBreakGauge": 6,
+    "sprite": "/assets/enemies/bramble_king.png",
+    "baseStats": {
+      "hp": 15600,
+      "atk": 1890,
+      "def": 262,
+      "spd": 118
+    },
+    "skills": [
+      {
+        "name": "Fouet d'Épines",
+        "target": "single",
+        "multiplier": 1.4,
+        "vfx": "slash_wind",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.08
+        }
+      },
+      {
+        "name": "Tapis de Ronces",
+        "target": "all",
+        "multiplier": 1.05,
+        "vfx": "wave_wind",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "COURONNE D'ÉPINES",
+        "target": "all",
+        "multiplier": 1.68,
+        "vfx": "ult_wind",
+        "isTelegraphedUltimate": true,
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 1.0,
+          "duration": 2,
+          "value": 0.08
+        }
+      }
+    ]
+  },
+  {
+    "id": "orok",
+    "name": "Orok, le Gardien Oublié",
+    "title": "Colosse à la Lanterne Rongée",
+    "element": "earth",
+    "isBoss": true,
+    "maxBreakGauge": 10,
+    "sprite": "/assets/enemies/orok.png",
+    "baseStats": {
+      "hp": 25500,
+      "atk": 2294,
+      "def": 300,
+      "spd": 112
+    },
+    "skills": [
+      {
+        "name": "Poing-Pilier",
+        "target": "single",
+        "multiplier": 1.55,
+        "vfx": "burst_earth",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.25
+        }
+      },
+      {
+        "name": "Racines du Regret",
+        "target": "all",
+        "multiplier": 1.12,
+        "vfx": "wave_earth",
+        "statusEffect": {
+          "type": "stun",
+          "chance": 0.2,
+          "duration": 1,
+          "value": 1
+        }
+      },
+      {
+        "name": "NUIT SANS LANTERNE",
+        "target": "all",
+        "multiplier": 1.9,
+        "vfx": "ult_earth",
+        "isTelegraphedUltimate": true,
+        "energyDrain": 15,
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1.0,
+          "duration": 2,
+          "value": 0.3
+        }
+      }
+    ]
+  },
+  {
+    "id": "hollow_guardian",
+    "name": "Gardien Creux",
+    "element": "earth",
+    "isBoss": false,
+    "sprite": "/assets/enemies/hollow_guardian.png",
+    "baseStats": {
+      "hp": 4600,
+      "atk": 1760,
+      "def": 285,
+      "spd": 98
+    },
+    "skills": [
+      {
+        "name": "Poing sans Cœur",
+        "target": "single",
+        "multiplier": 1.34,
+        "vfx": "burst_earth",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "Statue Oubliée",
+        "target": "self",
+        "multiplier": 0,
+        "vfx": "shield_earth",
+        "selfShieldPct": 0.16,
+        "shieldLabel": "PIERRE CREUSE",
+        "selfDefUpPct": 0.2
+      }
+    ]
+  },
+  {
+    "id": "faceless_monk",
+    "name": "Moine sans Visage",
+    "element": "shadow",
+    "isBoss": false,
+    "sprite": "/assets/enemies/faceless_monk.png",
+    "baseStats": {
+      "hp": 3600,
+      "atk": 1740,
+      "def": 225,
+      "spd": 112
+    },
+    "skills": [
+      {
+        "name": "Prière Muette",
+        "target": "single",
+        "multiplier": 1.28,
+        "vfx": "burst_shadow",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "Psaume du Silence",
+        "target": "all_allies",
+        "multiplier": 0,
+        "vfx": "heal_light",
+        "healAlliesPct": 0.07
+      }
+    ]
+  },
+  {
+    "id": "porcelain_cherub",
+    "name": "Chérubin de Porcelaine",
+    "element": "light",
+    "isBoss": false,
+    "sprite": "/assets/enemies/porcelain_cherub.png",
+    "baseStats": {
+      "hp": 3300,
+      "atk": 1820,
+      "def": 205,
+      "spd": 126
+    },
+    "skills": [
+      {
+        "name": "Éclat d'Aile",
+        "target": "single",
+        "multiplier": 1.3,
+        "vfx": "burst_light",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "Pluie de Tessons",
+        "target": "all",
+        "multiplier": 0.82,
+        "vfx": "wave_light"
+      }
+    ]
+  },
+  {
+    "id": "bell_ringer",
+    "name": "Le Sonneur sans Visage",
+    "title": "Gardien du Clocher",
+    "element": "wind",
+    "isBoss": true,
+    "maxBreakGauge": 10,
+    "sprite": "/assets/enemies/bell_ringer.png",
+    "baseStats": {
+      "hp": 14200,
+      "atk": 2080,
+      "def": 265,
+      "spd": 116
+    },
+    "skills": [
+      {
+        "name": "Battant de Bronze",
+        "target": "single",
+        "multiplier": 1.45,
+        "vfx": "burst_wind",
+        "statusEffect": {
+          "type": "stun",
+          "chance": 0.25,
+          "duration": 1,
+          "value": 1
+        }
+      },
+      {
+        "name": "Glas",
+        "target": "all",
+        "multiplier": 1.08,
+        "vfx": "wave_wind",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "DERNIER SON DE CLOCHE",
+        "target": "all",
+        "multiplier": 1.72,
+        "vfx": "ult_wind",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1.0,
+          "duration": 2,
+          "value": 0.25
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "solenne",
+    "name": "Solenne, la Première Aube",
+    "title": "Le Soleil aux Cent Cœurs",
+    "element": "light",
+    "isBoss": true,
+    "maxBreakGauge": 10,
+    "sprite": "/assets/enemies/solenne/etat_0.webp",
+    "baseStats": {
+      "hp": 24500,
+      "atk": 2480,
+      "def": 295,
+      "spd": 115
+    },
+    "skills": [
+      {
+        "name": "Mains de Porcelaine",
+        "target": "single",
+        "multiplier": 1.52,
+        "vfx": "burst_light",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.08
+        }
+      },
+      {
+        "name": "Cent Petites Voix",
+        "target": "all",
+        "multiplier": 1.12,
+        "vfx": "wave_light",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "FAUSSE AURORE",
+        "target": "all",
+        "multiplier": 1.92,
+        "vfx": "ult_light",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 1.0,
+          "duration": 2,
+          "value": 0.09
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "ember_crab",
+    "name": "Bernard-l'Ermite de Braise",
+    "element": "flame",
+    "isBoss": false,
+    "sprite": "/assets/enemies/ember_crab.webp",
+    "baseStats": {
+      "hp": 4200,
+      "atk": 1640,
+      "def": 300,
+      "spd": 92
+    },
+    "skills": [
+      {
+        "name": "Pince Brûlante",
+        "target": "single",
+        "multiplier": 1.35,
+        "vfx": "burst_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "Coquille en Fusion",
+        "target": "all",
+        "multiplier": 0.8,
+        "vfx": "wave_flame"
+      }
+    ]
+  },
+  {
+    "id": "chain_puppet",
+    "name": "Pantin de Chaînes",
+    "element": "lightning",
+    "isBoss": false,
+    "sprite": "/assets/enemies/chain_puppet.webp",
+    "baseStats": {
+      "hp": 3400,
+      "atk": 1860,
+      "def": 205,
+      "spd": 124
+    },
+    "skills": [
+      {
+        "name": "Fouet Électrique",
+        "target": "single",
+        "multiplier": 1.3,
+        "vfx": "burst_lightning",
+        "statusEffect": {
+          "type": "electrocution",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.06
+        }
+      },
+      {
+        "name": "Maillons Foudroyés",
+        "target": "all",
+        "multiplier": 0.82,
+        "vfx": "wave_lightning"
+      }
+    ]
+  },
+  {
+    "id": "frost_castaway",
+    "name": "Naufragé de Givre",
+    "element": "ice",
+    "isBoss": false,
+    "sprite": "/assets/enemies/frost_castaway.webp",
+    "baseStats": {
+      "hp": 3900,
+      "atk": 1740,
+      "def": 240,
+      "spd": 106
+    },
+    "skills": [
+      {
+        "name": "Harpon Gelé",
+        "target": "single",
+        "multiplier": 1.36,
+        "vfx": "burst_ice",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.18
+        }
+      },
+      {
+        "name": "Souffle du Large",
+        "target": "all",
+        "multiplier": 0.8,
+        "vfx": "wave_ice"
+      }
+    ]
+  },
+  {
+    "id": "isaure",
+    "name": "Isaure, la Capitaine Noyée",
+    "title": "Celle qui pille les Soleils",
+    "element": "aqua",
+    "isBoss": true,
+    "maxBreakGauge": 10,
+    "sprite": "/assets/enemies/isaure.webp",
+    "baseStats": {
+      "hp": 15000,
+      "atk": 2120,
+      "def": 270,
+      "spd": 121
+    },
+    "skills": [
+      {
+        "name": "Sabre Rouillé",
+        "target": "single",
+        "multiplier": 1.45,
+        "vfx": "burst_aqua",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.07
+        }
+      },
+      {
+        "name": "Ancre à la Mer",
+        "target": "all",
+        "multiplier": 1.06,
+        "vfx": "wave_aqua",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "LAME DE FOND",
+        "target": "all",
+        "multiplier": 1.74,
+        "vfx": "ult_aqua",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 1.0,
+          "duration": 2,
+          "value": 0.2
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
+  },
+  {
+    "id": "dawn_smith",
+    "name": "Halvar, le Forgeron de l'Aube",
+    "title": "Celui qui voulait rallumer le Jour",
+    "element": "flame",
+    "isBoss": true,
+    "maxBreakGauge": 12,
+    "sprite": "/assets/enemies/dawn_smith.webp",
+    "baseStats": {
+      "hp": 25800,
+      "atk": 2480,
+      "def": 305,
+      "spd": 110
+    },
+    "skills": [
+      {
+        "name": "Marteau-Cage",
+        "target": "single",
+        "multiplier": 1.55,
+        "vfx": "burst_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.08
+        }
+      },
+      {
+        "name": "Rivière de Fonte",
+        "target": "all",
+        "multiplier": 1.12,
+        "vfx": "wave_flame",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.2
+        }
+      },
+      {
+        "name": "LE DERNIER SOLEIL",
+        "target": "all",
+        "multiplier": 1.95,
+        "vfx": "ult_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 1.0,
+          "duration": 2,
+          "value": 0.09
+        },
+        "isTelegraphedUltimate": true
+      }
+    ]
+  }
+]
