@@ -1,0 +1,4610 @@
+[
+  {
+    "id": "chapter_1",
+    "number": 1,
+    "title": "Chapitre 1 : L'Éveil des Failles",
+    "subtitle": "Les sanctuaires d'Aether se fissurent sous l'influence d'une éclipse anormale.",
+    "background": "/assets/backgrounds/arena_ruins.png",
+    "stages": [
+      {
+        "id": "ch1_s1",
+        "code": "1-1",
+        "name": "Le Portail Fissuré",
+        "recommendedPower": 6000,
+        "background": "/assets/backgrounds/arena_ruins.png",
+        "introDialogue": [
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Les courants d'Aether s'affolent... Une faille vient de s'ouvrir près du Sanctuaire Nord !"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Des Rôdeurs Spectraux surgissent déjà. Préparez vos lames, on sécurise la zone."
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Ce n'était qu'une avant-garde. Quelque chose de bien plus puissant tire les ficelles."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "void_stalker",
+              "level": 1
+            },
+            {
+              "enemyId": "void_stalker",
+              "level": 1
+            }
+          ],
+          [
+            {
+              "enemyId": "void_stalker",
+              "level": 2
+            },
+            {
+              "enemyId": "flame_stalker",
+              "level": 2
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 2800,
+          "xpCrystals": 16,
+          "relicRarity": 3
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 600,
+          "xpCrystals": 5
+        },
+        "enemyStatScale": 1
+      },
+      {
+        "id": "ch1_s2",
+        "code": "1-2",
+        "name": "Cendres du Sanctuaire",
+        "recommendedPower": 6600,
+        "background": "/assets/backgrounds/arena_ruins.png",
+        "introDialogue": [
+          {
+            "speaker": "Kaede",
+            "characterId": "kaede",
+            "text": "J'ai repéré des traces de flammes maudites dans la cour intérieure. Restez groupés !"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Ma lame ouvrira le passage. Avançons !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "flame_stalker",
+              "level": 3
+            },
+            {
+              "enemyId": "void_stalker",
+              "level": 3
+            }
+          ],
+          [
+            {
+              "enemyId": "aqua_sentinel",
+              "level": 4
+            },
+            {
+              "enemyId": "flame_stalker",
+              "level": 4
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 3200,
+          "xpCrystals": 20,
+          "giftMemoryShards": 2,
+          "relicRarity": 3
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 850,
+          "xpCrystals": 7
+        },
+        "enemyStatScale": 0.94
+      },
+      {
+        "id": "ch1_s3",
+        "code": "1-3",
+        "name": "La Garde Corrompue",
+        "recommendedPower": 7200,
+        "background": "/assets/backgrounds/arena_ruins.png",
+        "introDialogue": [
+          {
+            "speaker": "Raizen",
+            "characterId": "raizen",
+            "text": "Ces anciens gardiens ont été engloutis par l'éclipse... Offrons-leur le repos."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "aqua_sentinel",
+              "level": 5
+            },
+            {
+              "enemyId": "void_stalker",
+              "level": 5
+            },
+            {
+              "enemyId": "void_stalker",
+              "level": 5
+            }
+          ],
+          [
+            {
+              "enemyId": "crimson_knight",
+              "level": 6
+            },
+            {
+              "enemyId": "aqua_sentinel",
+              "level": 6
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 22,
+          "gold": 4200,
+          "xpCrystals": 26,
+          "relicTickets": 1,
+          "relicRarity": 3
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 1100,
+          "xpCrystals": 9
+        },
+        "enemyStatScale": 0.88
+      },
+      {
+        "id": "ch1_s4",
+        "code": "1-4",
+        "name": "Le Seuil Écarlate",
+        "recommendedPower": 7800,
+        "background": "/assets/backgrounds/arena_boss.png",
+        "introDialogue": [
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Le ciel entier vire au cramoisi ! Nous approchons du cœur de la distorsion."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Brisons leurs lignes avant que le portail ne se stabilise."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "crimson_knight",
+              "level": 7
+            },
+            {
+              "enemyId": "aqua_sentinel",
+              "level": 7
+            },
+            {
+              "enemyId": "flame_stalker",
+              "level": 7
+            }
+          ],
+          [
+            {
+              "enemyId": "crimson_knight",
+              "level": 8
+            },
+            {
+              "enemyId": "crimson_knight",
+              "level": 8
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 22,
+          "gold": 5500,
+          "xpCrystals": 34,
+          "relicRarity": 3
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 1400,
+          "xpCrystals": 12
+        },
+        "enemyStatScale": 0.84
+      },
+      {
+        "id": "ch1_s5",
+        "code": "1-5",
+        "name": "Trône de l'Éclipse (Boss)",
+        "recommendedPower": 8500,
+        "background": "/assets/backgrounds/arena_boss.png",
+        "introDialogue": [
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Le voilà... Le Souverain du Néant ! Attention à son énergie, il charge une attaque dévastatrice !"
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Brisez sa jauge de garde avec vos compétences avant qu'il ne déclenche son cataclysme !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "La projection du Souverain s'est dissipée… mais attendez ! Le sol tremble encore sous le sanctuaire !"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Cette chaleur étouffante… Un sceau encore plus ancien vient de se briser derrière la faille. Nous devons continuer !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "crimson_knight",
+              "level": 8
+            },
+            {
+              "enemyId": "void_stalker",
+              "level": 8
+            }
+          ],
+          [
+            {
+              "enemyId": "eclipse_sovereign",
+              "level": 8
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 40,
+          "gold": 8300,
+          "xpCrystals": 46,
+          "relicTickets": 1,
+          "relicRarity": 4
+        },
+        "repeatRewards": {
+          "orbs": 4,
+          "gold": 2000,
+          "xpCrystals": 16,
+          "relicRarity": 3
+        },
+        "enemyStatScale": 0.56
+      },
+      {
+        "id": "ch1_s6",
+        "code": "1-6",
+        "name": "La Brèche des Cendres",
+        "recommendedPower": 9000,
+        "background": "/assets/backgrounds/arena_boss.png",
+        "introDialogue": [
+          {
+            "speaker": "Kaede",
+            "characterId": "kaede",
+            "text": "Les murs entiers sont calcinés par des flammes violettes… Ce n'est pas l'énergie habituelle du Néant."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Je reconnais cette aura. Une lame maudite brûle au fond de cette citadelle. Restez sur vos gardes !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Akira",
+            "characterId": "akira",
+            "text": "Même mes flammes vacillent face à cette chaleur ! Celui qui nous attend au bout ne plaisante pas."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "flame_stalker",
+              "level": 9
+            },
+            {
+              "enemyId": "void_stalker",
+              "level": 9
+            },
+            {
+              "enemyId": "flame_stalker",
+              "level": 9
+            }
+          ],
+          [
+            {
+              "enemyId": "crimson_knight",
+              "level": 10
+            },
+            {
+              "enemyId": "flame_stalker",
+              "level": 10
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 22,
+          "gold": 5100,
+          "xpCrystals": 30
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 1700,
+          "xpCrystals": 14
+        },
+        "enemyStatScale": 0.86
+      },
+      {
+        "id": "ch1_s7",
+        "code": "1-7",
+        "name": "L'Avant-Garde Cramoisie",
+        "recommendedPower": 9600,
+        "background": "/assets/backgrounds/arena_boss.png",
+        "introDialogue": [
+          {
+            "speaker": "Raizen",
+            "characterId": "raizen",
+            "text": "Regardez les blasons brisés sur leurs armures… Ce sont les guerriers immortels du Shogun Oni, Kagutsuchi."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Le légendaire démon scellé il y a trois siècles ?! S'il a fusionné sa flamme avec l'Éclipse, tout Aether est en danger !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Raizen",
+            "characterId": "raizen",
+            "text": "Son influence s'étend déjà sur toute la forteresse. Nous devons couper sa tête avant qu'il ne franchisse le portail."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "crimson_knight",
+              "level": 10
+            },
+            {
+              "enemyId": "aqua_sentinel",
+              "level": 10
+            }
+          ],
+          [
+            {
+              "enemyId": "crimson_knight",
+              "level": 11
+            },
+            {
+              "enemyId": "flame_stalker",
+              "level": 11
+            },
+            {
+              "enemyId": "void_stalker",
+              "level": 11
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 24,
+          "gold": 5600,
+          "xpCrystals": 34,
+          "relicRarity": 3
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 2000,
+          "xpCrystals": 15
+        },
+        "enemyStatScale": 0.82
+      },
+      {
+        "id": "ch1_s8",
+        "code": "1-8",
+        "name": "Le Pont d'Obsidienne",
+        "recommendedPower": 10200,
+        "background": "/assets/backgrounds/arena_boss.png",
+        "introDialogue": [
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Un pont étroit au-dessus d'un abîme de magma… Et des sentinelles nous encerclent par les deux côtés !"
+          },
+          {
+            "speaker": "Kaede",
+            "characterId": "kaede",
+            "text": "Kurogane, couvre nos flancs ! Je vais briser leur formation à la vitesse de l'éclair."
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "La voie est libre ! Les grandes portes du donjon brûlent droit devant nous."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "void_stalker",
+              "level": 11
+            },
+            {
+              "enemyId": "flame_stalker",
+              "level": 11
+            }
+          ],
+          [
+            {
+              "enemyId": "aqua_sentinel",
+              "level": 12
+            },
+            {
+              "enemyId": "crimson_knight",
+              "level": 12
+            }
+          ],
+          [
+            {
+              "enemyId": "crimson_knight",
+              "level": 12
+            },
+            {
+              "enemyId": "crimson_knight",
+              "level": 12
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 24,
+          "gold": 7100,
+          "xpCrystals": 40
+        },
+        "repeatRewards": {
+          "orbs": 3,
+          "gold": 2300,
+          "xpCrystals": 18
+        },
+        "enemyStatScale": 0.78
+      },
+      {
+        "id": "ch1_s9",
+        "code": "1-9",
+        "name": "Les Portes du Purgatoire",
+        "recommendedPower": 10800,
+        "background": "/assets/backgrounds/arena_boss.png",
+        "introDialogue": [
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Sa garde personnelle bloque l'entrée de la salle du trône. Préparez vos Ultimes, on ne laisse aucun survivant !"
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Ma lumière astrale soutiendra vos lames. Ouvrons les portes du Purgatoire !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Kagutsuchi, Shogun Oni",
+            "characterId": "oni_shogun",
+            "text": "Hmph… Des mortels osent fouler mes cendres ? Venez donc offrir vos âmes à ma lame !"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "C'est lui… Tout le monde en position, le combat final commence !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "flame_stalker",
+              "level": 12
+            },
+            {
+              "enemyId": "aqua_sentinel",
+              "level": 12
+            },
+            {
+              "enemyId": "flame_stalker",
+              "level": 12
+            }
+          ],
+          [
+            {
+              "enemyId": "crimson_knight",
+              "level": 13
+            },
+            {
+              "enemyId": "aqua_sentinel",
+              "level": 13
+            },
+            {
+              "enemyId": "crimson_knight",
+              "level": 13
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 8000,
+          "xpCrystals": 48,
+          "relicRarity": 3
+        },
+        "repeatRewards": {
+          "orbs": 3,
+          "gold": 2600,
+          "xpCrystals": 20
+        },
+        "enemyStatScale": 0.74
+      },
+      {
+        "id": "ch1_s10",
+        "code": "1-10",
+        "name": "Trône du Shogun Oni (Boss Final)",
+        "recommendedPower": 11500,
+        "background": "/assets/backgrounds/arena_boss.png",
+        "introDialogue": [
+          {
+            "speaker": "Kagutsuchi, Shogun Oni",
+            "characterId": "oni_shogun",
+            "text": "Trois siècles dans les ténèbres… et vous voilà enfin devant le Shogun des Flammes Abyssales ! Mes légions vous réduiront en cendres avant même que vous ne m'atteigniez !"
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Il déploie deux vagues de gardes avant d'entrer lui-même dans la mêlée ! Gardez vos soins et vos Ultimes pour son apparition !"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Peu importe le nombre d'ennemis ou la fureur de ton brasier, Kagutsuchi… Aujourd'hui, ta malédiction prend fin !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Kagutsuchi, Shogun Oni",
+            "characterId": "oni_shogun",
+            "text": "Impossible… Une telle lumière… et une lame capable de fendre ma propre flamme… Vous avez mérité le respect d'un Shogun…"
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Le masque d'Oni s'est brisé et les flammes abyssales s'apaisent ! Le Chapitre 1 est enfin purifié !"
+          },
+          {
+            "speaker": "Raizen",
+            "characterId": "raizen",
+            "text": "Mais cette victoire n'est que le début. D'autres failles s'éveillent déjà au-delà de l'horizon…"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "void_stalker",
+              "level": 12
+            },
+            {
+              "enemyId": "aqua_sentinel",
+              "level": 12
+            },
+            {
+              "enemyId": "flame_stalker",
+              "level": 12
+            }
+          ],
+          [
+            {
+              "enemyId": "crimson_knight",
+              "level": 13
+            },
+            {
+              "enemyId": "crimson_knight",
+              "level": 13
+            }
+          ],
+          [
+            {
+              "enemyId": "oni_shogun",
+              "level": 14
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 40,
+          "gold": 14000,
+          "xpCrystals": 75,
+          "relicTickets": 2,
+          "giftAstralTea": 1,
+          "relicRarity": 4
+        },
+        "repeatRewards": {
+          "orbs": 5,
+          "gold": 4000,
+          "xpCrystals": 28,
+          "relicRarity": 3
+        },
+        "enemyStatScale": 0.66
+      }
+    ]
+  },
+  {
+    "id": "chapter_2",
+    "number": 2,
+    "title": "Chapitre 2 : Le Palais des Miroirs Gelés",
+    "subtitle": "Un froid abyssal cristallise l'Aether au nord — affrontez la Matriarche du Zéro Absolu",
+    "background": "/assets/backgrounds/arena_ice_palace.png",
+    "stages": [
+      {
+        "id": "ch2_s1",
+        "code": "2-1",
+        "name": "Frontière des Reflets Brisés",
+        "recommendedPower": 12000,
+        "background": "/assets/backgrounds/arena_ice_palace.png",
+        "introDialogue": [
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Depuis la chute de Kagutsuchi et l'ombre de Kurokage, les courants d'Aether corrompu convergent tous vers le nord… L'air lui-même gèle autour de nous."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Le Palais des Miroirs Gelés. On raconte que sa Matriarche, Fubuki, emprisonne les failles spirituelles dans une glace éternelle."
+          },
+          {
+            "speaker": "Raizen",
+            "characterId": "raizen",
+            "text": "Sauf que sa glace reflète désormais l'Aether corrompu. Ses sentinelles nous encerclent déjà — que la flamme fende le givre !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "frost_wraith",
+              "level": 13
+            },
+            {
+              "enemyId": "frozen_lady",
+              "level": 13
+            }
+          ],
+          [
+            {
+              "enemyId": "glacier_guard",
+              "level": 14
+            },
+            {
+              "enemyId": "frost_wraith",
+              "level": 14
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 5200,
+          "xpCrystals": 30
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 1900,
+          "xpCrystals": 12
+        },
+        "enemyStatScale": 0.7
+      },
+      {
+        "id": "ch2_s2",
+        "code": "2-2",
+        "name": "Pont de Cristal Boréal",
+        "recommendedPower": 12500,
+        "background": "/assets/backgrounds/arena_ice_palace.png",
+        "waves": [
+          [
+            {
+              "enemyId": "frozen_lady",
+              "level": 14
+            },
+            {
+              "enemyId": "ice_carp",
+              "level": 14
+            },
+            {
+              "enemyId": "frost_wraith",
+              "level": 14
+            }
+          ],
+          [
+            {
+              "enemyId": "glacier_guard",
+              "level": 15
+            },
+            {
+              "enemyId": "frozen_lady",
+              "level": 15
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 5800,
+          "xpCrystals": 34
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 2100,
+          "xpCrystals": 14
+        },
+        "enemyStatScale": 0.68
+      },
+      {
+        "id": "ch2_s3",
+        "code": "2-3",
+        "name": "Galerie des Mille Reflets",
+        "recommendedPower": 13000,
+        "background": "/assets/backgrounds/arena_ice_palace.png",
+        "waves": [
+          [
+            {
+              "enemyId": "glacier_guard",
+              "level": 15
+            },
+            {
+              "enemyId": "frost_wraith",
+              "level": 15
+            },
+            {
+              "enemyId": "frozen_lady",
+              "level": 15
+            }
+          ],
+          [
+            {
+              "enemyId": "glacier_guard",
+              "level": 16
+            },
+            {
+              "enemyId": "glacier_guard",
+              "level": 16
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 22,
+          "gold": 6400,
+          "xpCrystals": 38,
+          "relicRarity": 3
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 2300,
+          "xpCrystals": 15
+        },
+        "enemyStatScale": 0.66
+      },
+      {
+        "id": "ch2_s4",
+        "code": "2-4",
+        "name": "Jardin des Statues Figées",
+        "recommendedPower": 13500,
+        "background": "/assets/backgrounds/arena_ice_palace.png",
+        "waves": [
+          [
+            {
+              "enemyId": "frost_wraith",
+              "level": 16
+            },
+            {
+              "enemyId": "glacier_guard",
+              "level": 16
+            },
+            {
+              "enemyId": "ice_carp",
+              "level": 16
+            }
+          ],
+          [
+            {
+              "enemyId": "glacier_guard",
+              "level": 17
+            },
+            {
+              "enemyId": "glacier_guard",
+              "level": 17
+            },
+            {
+              "enemyId": "frozen_lady",
+              "level": 17
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 22,
+          "gold": 7300,
+          "xpCrystals": 42
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 2500,
+          "xpCrystals": 16
+        },
+        "enemyStatScale": 0.63
+      },
+      {
+        "id": "ch2_s5",
+        "code": "2-5",
+        "name": "Vestibule du Zéro",
+        "recommendedPower": 14100,
+        "background": "/assets/backgrounds/arena_ice_palace.png",
+        "introDialogue": [
+          {
+            "speaker": "Fubuki, la Matriarche du Zéro Absolu",
+            "characterId": "fubuki",
+            "text": "Vous avez brisé les flammes du Shogun… et pourtant vous marchez volontairement vers le silence éternel ? Cet Aether corrompu détruit tout ce qu'il touche — seul le gel absolu peut le contenir."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Fubuki ! En figeant la faille dans vos miroirs, vous êtes en train d'engloutir tout le royaume dans un hiver sans fin !"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Son cœur est prisonnier de sa propre glace. Nous devons traverser le vestibule et briser ses miroirs !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "glacier_guard",
+              "level": 17
+            },
+            {
+              "enemyId": "glacier_guard",
+              "level": 17
+            },
+            {
+              "enemyId": "frost_wraith",
+              "level": 17
+            }
+          ],
+          [
+            {
+              "enemyId": "glacier_guard",
+              "level": 18
+            },
+            {
+              "enemyId": "glacier_guard",
+              "level": 18
+            },
+            {
+              "enemyId": "ice_carp",
+              "level": 18
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 8200,
+          "xpCrystals": 48,
+          "relicTickets": 1,
+          "relicRarity": 3
+        },
+        "repeatRewards": {
+          "orbs": 3,
+          "gold": 2800,
+          "xpCrystals": 18
+        },
+        "enemyStatScale": 0.63
+      },
+      {
+        "id": "ch2_s6",
+        "code": "2-6",
+        "name": "Cloître des Prismes",
+        "recommendedPower": 14600,
+        "background": "/assets/backgrounds/arena_ice_palace.png",
+        "waves": [
+          [
+            {
+              "enemyId": "frozen_lady",
+              "level": 18
+            },
+            {
+              "enemyId": "frost_wraith",
+              "level": 18
+            }
+          ],
+          [
+            {
+              "enemyId": "glacier_guard",
+              "level": 18
+            },
+            {
+              "enemyId": "ice_carp",
+              "level": 18
+            },
+            {
+              "enemyId": "frozen_lady",
+              "level": 18
+            }
+          ],
+          [
+            {
+              "enemyId": "glacier_guard",
+              "level": 19
+            },
+            {
+              "enemyId": "glacier_guard",
+              "level": 19
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 23,
+          "gold": 8800,
+          "xpCrystals": 50
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 3000,
+          "xpCrystals": 20
+        },
+        "enemyStatScale": 0.65
+      },
+      {
+        "id": "ch2_s7",
+        "code": "2-7",
+        "name": "Escalier de Givrelune",
+        "recommendedPower": 15200,
+        "background": "/assets/backgrounds/arena_ice_palace.png",
+        "waves": [
+          [
+            {
+              "enemyId": "frost_wraith",
+              "level": 19
+            },
+            {
+              "enemyId": "glacier_guard",
+              "level": 19
+            }
+          ],
+          [
+            {
+              "enemyId": "glacier_guard",
+              "level": 19
+            },
+            {
+              "enemyId": "glacier_guard",
+              "level": 19
+            },
+            {
+              "enemyId": "frozen_lady",
+              "level": 19
+            }
+          ],
+          [
+            {
+              "enemyId": "ice_carp",
+              "level": 20
+            },
+            {
+              "enemyId": "glacier_guard",
+              "level": 20
+            },
+            {
+              "enemyId": "frost_wraith",
+              "level": 20
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 24,
+          "gold": 9900,
+          "xpCrystals": 54
+        },
+        "repeatRewards": {
+          "orbs": 3,
+          "gold": 3200,
+          "xpCrystals": 22
+        },
+        "enemyStatScale": 0.64
+      },
+      {
+        "id": "ch2_s8",
+        "code": "2-8",
+        "name": "Sanctuaire du Miroir Brisé",
+        "recommendedPower": 15800,
+        "background": "/assets/backgrounds/arena_ice_palace.png",
+        "waves": [
+          [
+            {
+              "enemyId": "glacier_guard",
+              "level": 20
+            },
+            {
+              "enemyId": "frozen_lady",
+              "level": 20
+            },
+            {
+              "enemyId": "frost_wraith",
+              "level": 20
+            }
+          ],
+          [
+            {
+              "enemyId": "glacier_guard",
+              "level": 20
+            },
+            {
+              "enemyId": "glacier_guard",
+              "level": 20
+            }
+          ],
+          [
+            {
+              "enemyId": "glacier_guard",
+              "level": 21
+            },
+            {
+              "enemyId": "glacier_guard",
+              "level": 21
+            },
+            {
+              "enemyId": "ice_carp",
+              "level": 21
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 24,
+          "gold": 10500,
+          "xpCrystals": 58,
+          "relicRarity": 3
+        },
+        "repeatRewards": {
+          "orbs": 3,
+          "gold": 3500,
+          "xpCrystals": 24
+        },
+        "enemyStatScale": 0.62
+      },
+      {
+        "id": "ch2_s9",
+        "code": "2-9",
+        "name": "Portes du Trône de Glace",
+        "recommendedPower": 16400,
+        "background": "/assets/backgrounds/arena_ice_palace.png",
+        "waves": [
+          [
+            {
+              "enemyId": "frozen_lady",
+              "level": 21
+            },
+            {
+              "enemyId": "glacier_guard",
+              "level": 21
+            },
+            {
+              "enemyId": "frost_wraith",
+              "level": 21
+            }
+          ],
+          [
+            {
+              "enemyId": "glacier_guard",
+              "level": 21
+            },
+            {
+              "enemyId": "glacier_guard",
+              "level": 21
+            },
+            {
+              "enemyId": "ice_carp",
+              "level": 21
+            }
+          ],
+          [
+            {
+              "enemyId": "glacier_guard",
+              "level": 22
+            },
+            {
+              "enemyId": "glacier_guard",
+              "level": 22
+            },
+            {
+              "enemyId": "frozen_lady",
+              "level": 22
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 11800,
+          "xpCrystals": 64,
+          "relicTickets": 1,
+          "relicRarity": 3
+        },
+        "repeatRewards": {
+          "orbs": 4,
+          "gold": 3800,
+          "xpCrystals": 26
+        },
+        "enemyStatScale": 0.61
+      },
+      {
+        "id": "ch2_s10",
+        "code": "2-10",
+        "name": "Trône du Zéro Absolu (Boss Final)",
+        "recommendedPower": 17000,
+        "background": "/assets/backgrounds/arena_ice_palace.png",
+        "introDialogue": [
+          {
+            "speaker": "Fubuki, la Matriarche du Zéro Absolu",
+            "characterId": "fubuki",
+            "text": "Ainsi vous avez brisé mes gardes jusqu'au cœur du Palais… Très bien. Si votre flamme prétend surpasser le Zéro Absolu, survivez d'abord à ma garde spectrale, puis affrontez mes doubles faux !"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Attention à ses attaques de givre : à 3 cumuls de Gelure, nous serons totalement figés ! Utilisons le Feu pour percer son élément Glace !"
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Deux vagues de gardes spectraux nous séparent d'elle. Tenez bon, Commandant, purifions ce palais !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Fubuki, la Matriarche du Zéro Absolu",
+            "characterId": "fubuki",
+            "text": "Quelle chaleur… Vos flammes ont fendu le miroir sans détruire mon âme… L'Aether noir qui m'empoisonnait reflue enfin."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "La tempête s'arrête ! Fubuki, dites-nous : d'où venait cette corruption qui a poussé Kurokage, Kagutsuchi et votre palais vers la folie ?"
+          },
+          {
+            "speaker": "Fubuki, la Matriarche du Zéro Absolu",
+            "characterId": "fubuki",
+            "text": "Dans mon dernier miroir intact, j'ai vu une tour inversée flotter au-dessus des nuages… la Citadelle des Cendres Célestes. Celui qui tire les fils de l'Aether corrompu vous attend là-haut…"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Alors notre voyage est loin d'être terminé. Reposons-nous, renforçons nos reliques… et préparons l'ascension vers le Chapitre 3 !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "frost_wraith",
+              "level": 21
+            },
+            {
+              "enemyId": "glacier_guard",
+              "level": 21
+            },
+            {
+              "enemyId": "frozen_lady",
+              "level": 21
+            }
+          ],
+          [
+            {
+              "enemyId": "glacier_guard",
+              "level": 22
+            },
+            {
+              "enemyId": "glacier_guard",
+              "level": 22
+            },
+            {
+              "enemyId": "ice_carp",
+              "level": 22
+            }
+          ],
+          [
+            {
+              "enemyId": "fubuki",
+              "level": 21
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 40,
+          "gold": 18000,
+          "xpCrystals": 90,
+          "relicTickets": 5,
+          "relicRarity": 4
+        },
+        "repeatRewards": {
+          "orbs": 5,
+          "gold": 5500,
+          "xpCrystals": 36,
+          "relicRarity": 3
+        },
+        "enemyStatScale": 0.59
+      }
+    ]
+  },
+  {
+    "id": "chapter_3",
+    "number": 3,
+    "title": "Chapitre 3 : La Citadelle des Cendres Électriques",
+    "subtitle": "Grimpez dans la tour inversée révélée par Fubuki et affrontez Ignis Zéro, l'Architecte Déchu",
+    "background": "/assets/backgrounds/arena_electric_citadel.png",
+    "stages": [
+      {
+        "id": "ch3_s1",
+        "code": "3-1",
+        "name": "Portes de la Cité Basse",
+        "recommendedPower": 17500,
+        "background": "/assets/backgrounds/arena_electric_citadel.png",
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Mes capteurs confirment la vision du dernier miroir de Fubuki ! Cette tour inversée au-dessus des nuages émet une surcharge d'Aether électromagnétique colossale…"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "C'est donc d'ici que la corruption a empoisonné Kurokage, Kagutsuchi et le Palais des Miroirs Gelés. Toute la ville basse crépite de cendres électriques."
+          },
+          {
+            "speaker": "Yuna",
+            "characterId": "yuna",
+            "text": "Les éclaireurs cyber verrouillent déjà les portes ! Restez près de ma lanterne, je vous ouvrirai la voie à travers les néons !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "cyber_scout",
+              "level": 22
+            },
+            {
+              "enemyId": "cyber_scout",
+              "level": 22
+            }
+          ],
+          [
+            {
+              "enemyId": "cyber_scout",
+              "level": 23
+            },
+            {
+              "enemyId": "cyber_scout",
+              "level": 23
+            },
+            {
+              "enemyId": "aether_drone",
+              "level": 22
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 500,
+          "xpCrystals": 0
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 850,
+          "xpCrystals": 4
+        },
+        "enemyStatScale": 0.62
+      },
+      {
+        "id": "ch3_s2",
+        "code": "3-2",
+        "name": "Ruelles de Néon",
+        "recommendedPower": 18100,
+        "background": "/assets/backgrounds/arena_electric_citadel.png",
+        "waves": [
+          [
+            {
+              "enemyId": "aether_drone",
+              "level": 23
+            },
+            {
+              "enemyId": "cyber_scout",
+              "level": 23
+            }
+          ],
+          [
+            {
+              "enemyId": "aether_drone",
+              "level": 23
+            },
+            {
+              "enemyId": "aether_drone",
+              "level": 24
+            },
+            {
+              "enemyId": "cyber_scout",
+              "level": 23
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 0,
+          "xpCrystals": 6
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 950,
+          "xpCrystals": 5
+        },
+        "enemyStatScale": 0.62
+      },
+      {
+        "id": "ch3_s3",
+        "code": "3-3",
+        "name": "L'Arène des Néons Brisés",
+        "recommendedPower": 18700,
+        "background": "/assets/backgrounds/arena_electric_citadel.png",
+        "introDialogue": [
+          {
+            "speaker": "Yuna",
+            "characterId": "yuna",
+            "text": "Attention ! Les Duellistes Corrompus de cette arène frappent plus vite que l'éclair — suivez mon rythme, je guiderai nos déplacements entre les néons brisés !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "corrupted_duelist",
+              "level": 23
+            },
+            {
+              "enemyId": "corrupted_duelist",
+              "level": 23
+            }
+          ],
+          [
+            {
+              "enemyId": "corrupted_duelist",
+              "level": 24
+            },
+            {
+              "enemyId": "cyber_scout",
+              "level": 24
+            },
+            {
+              "enemyId": "corrupted_duelist",
+              "level": 24
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 600,
+          "xpCrystals": 0
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 1400,
+          "xpCrystals": 5
+        },
+        "enemyStatScale": 0.62
+      },
+      {
+        "id": "ch3_s4",
+        "code": "3-4",
+        "name": "Ascenseur Orbital",
+        "recommendedPower": 19300,
+        "background": "/assets/backgrounds/arena_electric_citadel.png",
+        "waves": [
+          [
+            {
+              "enemyId": "armored_sentinel",
+              "level": 24
+            },
+            {
+              "enemyId": "aether_drone",
+              "level": 24
+            }
+          ],
+          [
+            {
+              "enemyId": "armored_sentinel",
+              "level": 24
+            },
+            {
+              "enemyId": "armored_sentinel",
+              "level": 25
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 800,
+          "xpCrystals": 0
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 1250,
+          "xpCrystals": 6
+        },
+        "enemyStatScale": 0.62
+      },
+      {
+        "id": "ch3_s5",
+        "code": "3-5",
+        "name": "Le Pont des Orages (Mini-Boss)",
+        "recommendedPower": 20000,
+        "background": "/assets/backgrounds/arena_electric_citadel.png",
+        "introDialogue": [
+          {
+            "speaker": "Capitaine Vex",
+            "characterId": "captain_vex",
+            "text": "Halte, intrus ! Nul ne traverse le Pont des Orages sans être réduit en poussière par mes batteries haute tension !"
+          },
+          {
+            "speaker": "Raika",
+            "characterId": "raika",
+            "text": "Tu oses jouer avec la foudre devant l'Impératrice du Dragon d'Orage ? Commandant, passe derrière ma lance — je mène la charge !"
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Gare à son Électrocution (-15 % ATQ) ! Mes drones purificateurs sont prêts à couvrir l'escouade !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "armored_sentinel",
+              "level": 24
+            },
+            {
+              "enemyId": "cyber_scout",
+              "level": 24
+            },
+            {
+              "enemyId": "aether_drone",
+              "level": 24
+            }
+          ],
+          [
+            {
+              "enemyId": "captain_vex",
+              "level": 24
+            },
+            {
+              "enemyId": "armored_sentinel",
+              "level": 24
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 35,
+          "gold": 0,
+          "xpCrystals": 0,
+          "relicRarity": 3
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 1800,
+          "xpCrystals": 7
+        },
+        "enemyStatScale": 0.55
+      },
+      {
+        "id": "ch3_s6",
+        "code": "3-6",
+        "name": "Couloirs du Réacteur",
+        "recommendedPower": 20600,
+        "background": "/assets/backgrounds/arena_electric_citadel.png",
+        "waves": [
+          [
+            {
+              "enemyId": "fallen_technician",
+              "level": 25
+            },
+            {
+              "enemyId": "aether_drone",
+              "level": 25
+            },
+            {
+              "enemyId": "aether_drone",
+              "level": 25
+            }
+          ],
+          [
+            {
+              "enemyId": "fallen_technician",
+              "level": 25
+            },
+            {
+              "enemyId": "armored_sentinel",
+              "level": 25
+            },
+            {
+              "enemyId": "aether_drone",
+              "level": 25
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 0,
+          "xpCrystals": 12
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 1650,
+          "xpCrystals": 8
+        },
+        "enemyStatScale": 0.6
+      },
+      {
+        "id": "ch3_s7",
+        "code": "3-7",
+        "name": "Chambre de Surcharge",
+        "recommendedPower": 21200,
+        "background": "/assets/backgrounds/arena_electric_citadel.png",
+        "waves": [
+          [
+            {
+              "enemyId": "aether_golem",
+              "level": 25
+            },
+            {
+              "enemyId": "fallen_technician",
+              "level": 25
+            }
+          ],
+          [
+            {
+              "enemyId": "aether_golem",
+              "level": 26
+            },
+            {
+              "enemyId": "aether_golem",
+              "level": 26
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 1200,
+          "xpCrystals": 0
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 2100,
+          "xpCrystals": 8
+        },
+        "enemyStatScale": 0.6
+      },
+      {
+        "id": "ch3_s8",
+        "code": "3-8",
+        "name": "Passerelle des Cendres",
+        "recommendedPower": 21900,
+        "background": "/assets/backgrounds/arena_electric_citadel.png",
+        "waves": [
+          [
+            {
+              "enemyId": "eclipse_assassin",
+              "level": 26
+            },
+            {
+              "enemyId": "corrupted_duelist",
+              "level": 26
+            }
+          ],
+          [
+            {
+              "enemyId": "eclipse_assassin",
+              "level": 26
+            },
+            {
+              "enemyId": "eclipse_assassin",
+              "level": 26
+            },
+            {
+              "enemyId": "aether_drone",
+              "level": 26
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 1200,
+          "xpCrystals": 0
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 2000,
+          "xpCrystals": 9
+        },
+        "enemyStatScale": 0.59
+      },
+      {
+        "id": "ch3_s9",
+        "code": "3-9",
+        "name": "Antichambre du Trône",
+        "recommendedPower": 22600,
+        "background": "/assets/backgrounds/arena_electric_citadel.png",
+        "introDialogue": [
+          {
+            "speaker": "Vaelor",
+            "characterId": "vaelor",
+            "text": "Cette signature d'Aether derrière la porte… Je la reconnais. C'est l'Architecte qui a fracturé le Bastion Céleste et déchaîné la corruption sur nos terres."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Ignis Zéro… La même flamme artificielle qui a forgé la malédiction de ma lame. Sa Garde d'Élite protège l'antichambre — brisons leurs boucliers et avançons !"
+          },
+          {
+            "speaker": "Raika",
+            "characterId": "raika",
+            "text": "Mes éclairs perceront leur mur de feu. En avant, escouade !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "ignis_elite_guard",
+              "level": 26
+            },
+            {
+              "enemyId": "ignis_elite_guard",
+              "level": 26
+            },
+            {
+              "enemyId": "aether_drone",
+              "level": 26
+            }
+          ],
+          [
+            {
+              "enemyId": "ignis_elite_guard",
+              "level": 27
+            },
+            {
+              "enemyId": "ignis_elite_guard",
+              "level": 27
+            },
+            {
+              "enemyId": "eclipse_assassin",
+              "level": 27
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 0,
+          "xpCrystals": 0,
+          "relicRarity": 4
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 2550,
+          "xpCrystals": 10
+        },
+        "enemyStatScale": 0.58
+      },
+      {
+        "id": "ch3_s10",
+        "code": "3-10",
+        "name": "Trône de l'Éclipse (Boss Final)",
+        "recommendedPower": 23400,
+        "background": "/assets/backgrounds/arena_electric_citadel.png",
+        "introDialogue": [
+          {
+            "speaker": "Ignis Zéro, l'Architecte Déchu",
+            "characterId": "ignis_zero",
+            "text": "Ainsi les survivants du Palais Gelé ont gravi ma Citadelle… Kurogane, porteur de ma flamme imparfaite… Vaelor, relique d'un Bastion obsolète. Le vieil Aether s'effondre — ma Surcharge le rebâtira dans la cendre !"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Ta folie a déjà corrompu le Shogun Oni et Fubuki ! Ton règne sur l'Éclipse s'achève ici, Ignis Zéro !"
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Alerte tactique ! En 3ᵉ vague, ses 2 Noyaux d'Aether rechargent son Ultime : détruisez-les pour briser sa Défense (-30 %) ! Sous 50 % PV, son Mode Surcharge peut être bloqué par le Bouclier de Plasma de Raika ou interrompu par un Étourdissement !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Ignis Zéro, l'Architecte Déchu",
+            "characterId": "ignis_zero",
+            "text": "Impossible… Mes Noyaux… mon réacteur… Même la Surcharge absolue n'a pas suffi à briser votre lien…"
+          },
+          {
+            "speaker": "Vaelor",
+            "characterId": "vaelor",
+            "text": "L'Aether de la Citadelle se stabilise enfin. La source de la corruption qui pesait sur nos mondes vient de s'éteindre."
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Attendez… Avant de s'éteindre, le noyau central d'Ignis Zéro a transmis un dernier signal vers l'orbite haute ! Qu'est-ce qui attend au-delà de la Citadelle ?"
+          },
+          {
+            "speaker": "Raika",
+            "characterId": "raika",
+            "text": "Peu importe ce qui nous attend là-haut. Tant que notre escouade marche ensemble, aucun orage ne nous fera plier !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "armored_sentinel",
+              "level": 26
+            },
+            {
+              "enemyId": "armored_sentinel",
+              "level": 26
+            },
+            {
+              "enemyId": "cyber_scout",
+              "level": 26
+            }
+          ],
+          [
+            {
+              "enemyId": "ignis_elite_guard",
+              "level": 27
+            },
+            {
+              "enemyId": "ignis_elite_guard",
+              "level": 27
+            },
+            {
+              "enemyId": "fallen_technician",
+              "level": 27
+            }
+          ],
+          [
+            {
+              "enemyId": "aether_core",
+              "level": 26
+            },
+            {
+              "enemyId": "ignis_zero",
+              "level": 27
+            },
+            {
+              "enemyId": "aether_core",
+              "level": 26
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 60,
+          "gold": 0,
+          "xpCrystals": 0,
+          "summonTickets": 1
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 3200,
+          "xpCrystals": 12
+        },
+        "enemyStatScale": 0.52
+      }
+    ]
+  },
+  {
+    "id": "chapter_4",
+    "number": 4,
+    "title": "Chapitre 4 : La Fosse de l'Éclipse Brisée",
+    "subtitle": "Remontez le dernier signal d'Ignis Zéro jusqu'à la prison orbitale et affrontez Fenrir-Zéro, le Dévoreur d'Aether",
+    "background": "/assets/backgrounds/arena_eclipse_pit.png",
+    "stages": [
+      {
+        "id": "ch4_s1",
+        "code": "4-1",
+        "name": "Le Signal d'Orbite Haute",
+        "recommendedPower": 24200,
+        "background": "/assets/backgrounds/arena_eclipse_pit.png",
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "J'ai verrouillé la trajectoire du signal émis par le réacteur d'Ignis Zéro avant son extinction ! Il ne pointait pas vers un autre Architecte… mais vers une fosse scellée en orbite haute, sous le disque noir de l'Éclipse."
+          },
+          {
+            "speaker": "Vaelor",
+            "characterId": "vaelor",
+            "text": "La Fosse de l'Éclipse Brisée… Un ancien caveau où le Bastion Céleste avait enchaîné une créature capable de dévorer l'Aether pur. Si le signal d'Ignis Zéro a réveillé les verrous, le sceau est en train de céder."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Des Molosses d'Aether rôdent déjà sur les dalles fracturées ! Escouade, formez la ligne — nous descendons dans la fosse avant qu'il ne soit trop tard !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "aether_hound",
+              "level": 27
+            },
+            {
+              "enemyId": "aether_hound",
+              "level": 27
+            }
+          ],
+          [
+            {
+              "enemyId": "aether_hound",
+              "level": 28
+            },
+            {
+              "enemyId": "eclipse_assassin",
+              "level": 27
+            },
+            {
+              "enemyId": "aether_hound",
+              "level": 28
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 2500,
+          "xpCrystals": 14
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 2400,
+          "xpCrystals": 11
+        },
+        "enemyStatScale": 0.62
+      },
+      {
+        "id": "ch4_s2",
+        "code": "4-2",
+        "name": "Faille de l'Aether Noir",
+        "recommendedPower": 25000,
+        "background": "/assets/backgrounds/arena_eclipse_pit.png",
+        "waves": [
+          [
+            {
+              "enemyId": "aether_hound",
+              "level": 28
+            },
+            {
+              "enemyId": "chain_warden",
+              "level": 28
+            }
+          ],
+          [
+            {
+              "enemyId": "aether_hound",
+              "level": 28
+            },
+            {
+              "enemyId": "chain_warden",
+              "level": 28
+            },
+            {
+              "enemyId": "aether_hound",
+              "level": 28
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 3400,
+          "xpCrystals": 16
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 2550,
+          "xpCrystals": 11
+        },
+        "enemyStatScale": 0.62
+      },
+      {
+        "id": "ch4_s3",
+        "code": "4-3",
+        "name": "Les Piliers Brisés",
+        "recommendedPower": 25800,
+        "background": "/assets/backgrounds/arena_eclipse_pit.png",
+        "introDialogue": [
+          {
+            "speaker": "Raika",
+            "characterId": "raika",
+            "text": "Regardez ces entailles sur les colonnes d'or antique… Aucune lame humaine n'a pu trancher cet alliage. Quelque chose de colossal a arraché ses chaînes ici."
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Les relevés d'Aether chutent brutalement dans toute la galerie ! Comme si un prédateur aspirait littéralement l'énergie ambiante…"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "chain_warden",
+              "level": 28
+            },
+            {
+              "enemyId": "well_mourner",
+              "level": 28
+            }
+          ],
+          [
+            {
+              "enemyId": "eclipse_assassin",
+              "level": 29
+            },
+            {
+              "enemyId": "chain_warden",
+              "level": 29
+            },
+            {
+              "enemyId": "well_mourner",
+              "level": 29
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 3100,
+          "xpCrystals": 18
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 3000,
+          "xpCrystals": 12
+        },
+        "enemyStatScale": 0.62
+      },
+      {
+        "id": "ch4_s4",
+        "code": "4-4",
+        "name": "Gueule de la Fosse",
+        "recommendedPower": 26600,
+        "background": "/assets/backgrounds/arena_eclipse_pit.png",
+        "waves": [
+          [
+            {
+              "enemyId": "aether_hound",
+              "level": 29
+            },
+            {
+              "enemyId": "chain_warden",
+              "level": 29
+            },
+            {
+              "enemyId": "aether_hound",
+              "level": 29
+            }
+          ],
+          [
+            {
+              "enemyId": "chain_warden",
+              "level": 29
+            },
+            {
+              "enemyId": "eclipse_assassin",
+              "level": 29
+            },
+            {
+              "enemyId": "aether_hound",
+              "level": 29
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 4400,
+          "xpCrystals": 20
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 2850,
+          "xpCrystals": 12
+        },
+        "enemyStatScale": 0.62
+      },
+      {
+        "id": "ch4_s5",
+        "code": "4-5",
+        "name": "Geôle des Verrous d'Or (Mini-Boss)",
+        "recommendedPower": 27500,
+        "background": "/assets/backgrounds/arena_eclipse_pit.png",
+        "introDialogue": [
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Vous arrivez juste à temps. L'Éclipse se fissure au-dessus de nos têtes… et Varkas, l'ancien Geôlier des Verrous d'Or, a perdu la raison sous le hurlement de la Bête."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Asto ?! Tu chassais déjà cette piste avant nous ? Si la Bête de l'Éclipse brise son dernier verrou, tout le ciel astral s'effondrera !"
+          },
+          {
+            "speaker": "Varkas, Geôlier de l'Éclipse",
+            "characterId": "eclipse_warden_varkas",
+            "text": "Nul ne descend plus bas ! Les chaînes ont déjà bu le sang de l'Éclipse — si le Dévoreur doit s'éveiller, vous serez sa première offrande !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Le premier verrou vient de céder malgré la chute de Varkas. Vous entendez ce grondement sous la pierre ? Ce n'est pas un séisme… c'est la respiration de Fenrir-Zéro."
+          },
+          {
+            "speaker": "Vaelor",
+            "characterId": "vaelor",
+            "text": "Alors nous devons atteindre le Sanctuaire du Dévoreur avant qu'il n'absorbe toute l'énergie résiduelle de la Citadelle. Merci de marcher avec nous, Asto."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "aether_hound",
+              "level": 29
+            },
+            {
+              "enemyId": "chain_warden",
+              "level": 29
+            },
+            {
+              "enemyId": "aether_hound",
+              "level": 29
+            }
+          ],
+          [
+            {
+              "enemyId": "chain_warden",
+              "level": 30
+            },
+            {
+              "enemyId": "eclipse_warden_varkas",
+              "level": 30
+            },
+            {
+              "enemyId": "chain_warden",
+              "level": 30
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 40,
+          "gold": 5500,
+          "xpCrystals": 28,
+          "relicRarity": 4,
+          "relicTickets": 2
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 3350,
+          "xpCrystals": 13
+        },
+        "enemyStatScale": 0.61
+      },
+      {
+        "id": "ch4_s6",
+        "code": "4-6",
+        "name": "Corridor des Maillons Brisés",
+        "recommendedPower": 28400,
+        "background": "/assets/backgrounds/arena_eclipse_pit.png",
+        "waves": [
+          [
+            {
+              "enemyId": "well_mourner",
+              "level": 30
+            },
+            {
+              "enemyId": "aether_hound",
+              "level": 30
+            },
+            {
+              "enemyId": "eclipse_assassin",
+              "level": 30
+            }
+          ],
+          [
+            {
+              "enemyId": "chain_warden",
+              "level": 30
+            },
+            {
+              "enemyId": "chain_warden",
+              "level": 30
+            },
+            {
+              "enemyId": "well_mourner",
+              "level": 30
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 22,
+          "gold": 4200,
+          "xpCrystals": 22
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 3150,
+          "xpCrystals": 14
+        },
+        "enemyStatScale": 0.61
+      },
+      {
+        "id": "ch4_s7",
+        "code": "4-7",
+        "name": "Cratère de l'Aether Dévoré",
+        "recommendedPower": 29300,
+        "background": "/assets/backgrounds/arena_eclipse_pit.png",
+        "waves": [
+          [
+            {
+              "enemyId": "aether_hound",
+              "level": 30
+            },
+            {
+              "enemyId": "chain_warden",
+              "level": 30
+            },
+            {
+              "enemyId": "aether_hound",
+              "level": 30
+            }
+          ],
+          [
+            {
+              "enemyId": "aether_hound",
+              "level": 31
+            },
+            {
+              "enemyId": "eclipse_assassin",
+              "level": 31
+            },
+            {
+              "enemyId": "aether_hound",
+              "level": 31
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 22,
+          "gold": 6000,
+          "xpCrystals": 24
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 3600,
+          "xpCrystals": 14
+        },
+        "enemyStatScale": 0.61
+      },
+      {
+        "id": "ch4_s8",
+        "code": "4-8",
+        "name": "Bastion du Dernier Sceau",
+        "recommendedPower": 30200,
+        "background": "/assets/backgrounds/arena_eclipse_pit.png",
+        "waves": [
+          [
+            {
+              "enemyId": "chain_warden",
+              "level": 31
+            },
+            {
+              "enemyId": "chain_warden",
+              "level": 31
+            },
+            {
+              "enemyId": "well_mourner",
+              "level": 31
+            }
+          ],
+          [
+            {
+              "enemyId": "chain_warden",
+              "level": 31
+            },
+            {
+              "enemyId": "aether_hound",
+              "level": 31
+            },
+            {
+              "enemyId": "eclipse_assassin",
+              "level": 31
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 22,
+          "gold": 5400,
+          "xpCrystals": 26
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 3450,
+          "xpCrystals": 15
+        },
+        "enemyStatScale": 0.6
+      },
+      {
+        "id": "ch4_s9",
+        "code": "4-9",
+        "name": "L'Abîme où Sommeille la Bête",
+        "recommendedPower": 31200,
+        "background": "/assets/backgrounds/arena_eclipse_pit.png",
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Alerte rouge ! La dernière chaîne d'or vient de se pulvériser à cinquante mètres devant nous ! La signature d'Aether violet et cyan crève tous mes capteurs !"
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Fenrir-Zéro est libre… Écoutez-moi bien : sa morsure draine votre jauge d'Ultime, et sous 40 % de ses PV, il bascule en Mode Enragé où sa force et sa vitesse explosent. Gardez vos exécutions et vos boucliers pour ce moment précis !"
+          },
+          {
+            "speaker": "Raika",
+            "characterId": "raika",
+            "text": "Sa meute d'élite tente de nous bloquer l'entrée du sanctuaire ! Balayons-les et allons faire taire ce monstre !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "aether_hound",
+              "level": 31
+            },
+            {
+              "enemyId": "chain_warden",
+              "level": 31
+            },
+            {
+              "enemyId": "well_mourner",
+              "level": 31
+            }
+          ],
+          [
+            {
+              "enemyId": "chain_warden",
+              "level": 32
+            },
+            {
+              "enemyId": "chain_warden",
+              "level": 32
+            },
+            {
+              "enemyId": "eclipse_assassin",
+              "level": 32
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 28,
+          "gold": 6800,
+          "xpCrystals": 34,
+          "relicRarity": 4
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 4150,
+          "xpCrystals": 15
+        },
+        "enemyStatScale": 0.59
+      },
+      {
+        "id": "ch4_s10",
+        "code": "4-10",
+        "name": "Sanctuaire du Dévoreur (Boss Final)",
+        "recommendedPower": 32500,
+        "background": "/assets/backgrounds/arena_eclipse_pit.png",
+        "introDialogue": [
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Le voilà… Fenrir-Zéro, le Dévoreur d'Aether. Les crocs qui ont mordu le ciel de l'Éclipse elle-même. Deux vagues de sa meute protègent encore l'autel — traversez-les sans perdre vos forces !"
+          },
+          {
+            "speaker": "Vaelor",
+            "characterId": "vaelor",
+            "text": "Sa lumière est celle du Néant mêlée à l'Aether pur… Commandant, préparez la Lumière pour percer son élément Ombre et brisez sa Garde avant sa Dévoration de l'Éclipse !"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Chaînes brisées ou non, aucune bête ne dévorera notre monde. En avant, escouade — jusqu'au bout de l'Éclipse !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "C'est fini ! Le nuage d'Aether noir se dissipe au-dessus de la fosse… Fenrir-Zéro s'effondre dans un éclat d'étincelles violettes et cyan !"
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Il n'était pas le maître de l'Éclipse… seulement le chien de garde enchaîné devant sa véritable porte. Regardez les fragments de son collier d'or : la marque gravée à l'intérieur pointe au-delà de l'anneau astral."
+          },
+          {
+            "speaker": "Vaelor",
+            "characterId": "vaelor",
+            "text": "Le sceau de l'Aube Primordiale… Si le gardien de la fosse vient de tomber, celui qui a forgé ces chaînes connaît désormais notre existence."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Qu'il nous attende. Ce soir, nous avons survécu au Dévoreur d'Aether. Rassemblons nos forces, Commandant — la vraie guerre de l'Éclipse ne fait que commencer !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "aether_hound",
+              "level": 30
+            },
+            {
+              "enemyId": "well_mourner",
+              "level": 30
+            },
+            {
+              "enemyId": "aether_hound",
+              "level": 30
+            }
+          ],
+          [
+            {
+              "enemyId": "chain_warden",
+              "level": 31
+            },
+            {
+              "enemyId": "chain_warden",
+              "level": 31
+            },
+            {
+              "enemyId": "eclipse_assassin",
+              "level": 31
+            }
+          ],
+          [
+            {
+              "enemyId": "fenrir_zero",
+              "level": 32
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 65,
+          "gold": 29800,
+          "xpCrystals": 110,
+          "summonTickets": 2,
+          "relicRarity": 5
+        },
+        "repeatRewards": {
+          "orbs": 5,
+          "gold": 4700,
+          "xpCrystals": 18
+        },
+        "enemyStatScale": 0.56
+      }
+    ]
+  },
+  {
+    "id": "chapter_5",
+    "number": 5,
+    "title": "Chapitre 5 : Le Bois des Lanternes Éteintes",
+    "subtitle": "Suivez la marque du Forgeron de l'Aube jusqu'au cœur d'une forêt oubliée et ramenez à la lumière Orok, le gardien au cœur de lanterne",
+    "background": "/assets/backgrounds/arena_forest_temple.png",
+    "stages": [
+      {
+        "id": "ch5_s1",
+        "code": "5-1",
+        "name": "La Forêt sans Étoiles",
+        "recommendedPower": 33500,
+        "background": "/assets/backgrounds/arena_forest_temple.png",
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "La marque trouvée dans le collier de Fenrir-Zéro mène ici, Commandant. Une forêt qui n'existe sur aucune carte… et où mes drones ne captent plus une seule étoile."
+          },
+          {
+            "speaker": "Nério",
+            "characterId": "nerio",
+            "text": "Je connais cet endroit. Les vieux passeurs l'appelaient le Bois des Lanternes. On disait qu'un géant y raccompagnait les voyageurs perdus jusqu'au matin."
+          },
+          {
+            "speaker": "Freya",
+            "characterId": "freya",
+            "text": "Un géant gentil ? Moufle veut le rencontrer ! … Moufle, pourquoi tu grognes ?"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Parce que les racines viennent de bouger. En garde, tout le monde !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "root_prowler",
+              "level": 32
+            },
+            {
+              "enemyId": "root_prowler",
+              "level": 32
+            }
+          ],
+          [
+            {
+              "enemyId": "root_prowler",
+              "level": 33
+            },
+            {
+              "enemyId": "lost_wisp",
+              "level": 32
+            },
+            {
+              "enemyId": "root_prowler",
+              "level": 33
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 3200,
+          "xpCrystals": 18
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 3900,
+          "xpCrystals": 18
+        },
+        "enemyStatScale": 0.616
+      },
+      {
+        "id": "ch5_s2",
+        "code": "5-2",
+        "name": "Le Sentier qui se Referme",
+        "recommendedPower": 34400,
+        "background": "/assets/backgrounds/arena_forest_temple.png",
+        "waves": [
+          [
+            {
+              "enemyId": "root_prowler",
+              "level": 33
+            },
+            {
+              "enemyId": "moss_sentinel",
+              "level": 33
+            }
+          ],
+          [
+            {
+              "enemyId": "moss_sentinel",
+              "level": 33
+            },
+            {
+              "enemyId": "root_prowler",
+              "level": 34
+            },
+            {
+              "enemyId": "lost_wisp",
+              "level": 33
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 4100,
+          "xpCrystals": 20
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 4050,
+          "xpCrystals": 18
+        },
+        "enemyStatScale": 0.616
+      },
+      {
+        "id": "ch5_s3",
+        "code": "5-3",
+        "name": "Les Lanternes Égarées",
+        "recommendedPower": 35300,
+        "background": "/assets/backgrounds/arena_forest_temple.png",
+        "introDialogue": [
+          {
+            "speaker": "Yuna",
+            "characterId": "yuna",
+            "text": "Regardez, des petites lumières ! Elles tournent en rond… On dirait qu'elles cherchent quelqu'un."
+          },
+          {
+            "speaker": "Nério",
+            "characterId": "nerio",
+            "text": "Ce sont des lanternes sans porteur. Elles attendent le gardien qui les allumait chaque soir. Depuis combien de temps n'est-il pas venu ?"
+          },
+          {
+            "speaker": "Yuna",
+            "characterId": "yuna",
+            "text": "Elles ont peur, alors elles nous attaquent. S'il vous plaît, Commandant… on les calme, mais on ne les casse pas !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "lost_wisp",
+              "level": 33
+            },
+            {
+              "enemyId": "moss_sentinel",
+              "level": 34
+            }
+          ],
+          [
+            {
+              "enemyId": "lost_wisp",
+              "level": 34
+            },
+            {
+              "enemyId": "root_prowler",
+              "level": 34
+            },
+            {
+              "enemyId": "lost_wisp",
+              "level": 34
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 3800,
+          "xpCrystals": 22
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 4500,
+          "xpCrystals": 19
+        },
+        "enemyStatScale": 0.611
+      },
+      {
+        "id": "ch5_s4",
+        "code": "5-4",
+        "name": "Le Pont de Mousse",
+        "recommendedPower": 36200,
+        "background": "/assets/backgrounds/arena_forest_temple.png",
+        "waves": [
+          [
+            {
+              "enemyId": "moss_sentinel",
+              "level": 34
+            },
+            {
+              "enemyId": "root_prowler",
+              "level": 34
+            },
+            {
+              "enemyId": "moss_sentinel",
+              "level": 34
+            }
+          ],
+          [
+            {
+              "enemyId": "root_prowler",
+              "level": 35
+            },
+            {
+              "enemyId": "moss_sentinel",
+              "level": 35
+            },
+            {
+              "enemyId": "root_prowler",
+              "level": 35
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 22,
+          "gold": 5100,
+          "xpCrystals": 24
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 4350,
+          "xpCrystals": 20
+        },
+        "enemyStatScale": 0.611
+      },
+      {
+        "id": "ch5_s5",
+        "code": "5-5",
+        "name": "Le Trône de Ronces (Mini-Boss)",
+        "recommendedPower": 37200,
+        "background": "/assets/backgrounds/arena_forest_temple.png",
+        "introDialogue": [
+          {
+            "speaker": "Ronceroi, l'Oni des Ronces",
+            "characterId": "bramble_king",
+            "text": "Encore des promeneurs ! Le vieux caillou ne protège plus personne. Cette forêt est à moi, et ses chemins mènent tous à ma gueule !"
+          },
+          {
+            "speaker": "Odin",
+            "characterId": "odin",
+            "text": "« Le vieux caillou »… Il parle du gardien. Qu'est-ce que tu lui as fait, démon ?"
+          },
+          {
+            "speaker": "Ronceroi, l'Oni des Ronces",
+            "characterId": "bramble_king",
+            "text": "Moi ? Rien. Le Néant est entré dans son cœur tout seul. Je n'ai eu qu'à attendre qu'il oublie pourquoi il se battait."
+          },
+          {
+            "speaker": "Freya",
+            "characterId": "freya",
+            "text": "J'aime pas les gens qui rigolent des amis tristes. Moufle… à table."
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Odin",
+            "characterId": "odin",
+            "text": "Il est tombé. Mais les ronces continuent d'avancer vers le temple."
+          },
+          {
+            "speaker": "Nério",
+            "characterId": "nerio",
+            "text": "Alors le gardien vit encore. Une forêt entière s'est refermée sur lui pour le cacher… ou pour l'empêcher de sortir."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "root_prowler",
+              "level": 35
+            },
+            {
+              "enemyId": "moss_sentinel",
+              "level": 35
+            },
+            {
+              "enemyId": "root_prowler",
+              "level": 35
+            }
+          ],
+          [
+            {
+              "enemyId": "moss_sentinel",
+              "level": 35
+            },
+            {
+              "enemyId": "bramble_king",
+              "level": 35
+            },
+            {
+              "enemyId": "lost_wisp",
+              "level": 35
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 40,
+          "gold": 8800,
+          "xpCrystals": 40,
+          "relicRarity": 4
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 5200,
+          "xpCrystals": 21
+        },
+        "enemyStatScale": 0.594
+      },
+      {
+        "id": "ch5_s6",
+        "code": "5-6",
+        "name": "Les Pas du Géant",
+        "recommendedPower": 38200,
+        "background": "/assets/backgrounds/arena_forest_temple.png",
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Ces cratères… ce sont des empreintes ! Chacune fait la taille du camp. Et elles tournent en rond depuis des années."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Il fait toujours sa ronde. Même en ayant tout oublié, il cherche encore des voyageurs à raccompagner."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "moss_sentinel",
+              "level": 35
+            },
+            {
+              "enemyId": "lost_wisp",
+              "level": 35
+            },
+            {
+              "enemyId": "moss_sentinel",
+              "level": 35
+            }
+          ],
+          [
+            {
+              "enemyId": "root_prowler",
+              "level": 36
+            },
+            {
+              "enemyId": "moss_sentinel",
+              "level": 36
+            },
+            {
+              "enemyId": "root_prowler",
+              "level": 36
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 22,
+          "gold": 5000,
+          "xpCrystals": 27
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 4700,
+          "xpCrystals": 21
+        },
+        "enemyStatScale": 0.605
+      },
+      {
+        "id": "ch5_s7",
+        "code": "5-7",
+        "name": "Le Village sous les Racines",
+        "recommendedPower": 39200,
+        "background": "/assets/backgrounds/arena_forest_temple.png",
+        "waves": [
+          [
+            {
+              "enemyId": "root_prowler",
+              "level": 36
+            },
+            {
+              "enemyId": "lost_wisp",
+              "level": 36
+            },
+            {
+              "enemyId": "root_prowler",
+              "level": 36
+            }
+          ],
+          [
+            {
+              "enemyId": "moss_sentinel",
+              "level": 36
+            },
+            {
+              "enemyId": "lost_wisp",
+              "level": 36
+            },
+            {
+              "enemyId": "moss_sentinel",
+              "level": 37
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 6800,
+          "xpCrystals": 29
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 5150,
+          "xpCrystals": 22
+        },
+        "enemyStatScale": 0.6
+      },
+      {
+        "id": "ch5_s8",
+        "code": "5-8",
+        "name": "L'Escalier des Mille Flammes",
+        "recommendedPower": 40200,
+        "background": "/assets/backgrounds/arena_forest_temple.png",
+        "introDialogue": [
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Mille lanternes, toutes éteintes. Et sur chaque marche, la même gravure que sur le collier de la Bête. Celui qui a forgé ces chaînes a aussi forgé ce temple."
+          },
+          {
+            "speaker": "Vaelor",
+            "characterId": "vaelor",
+            "text": "Le Forgeron de l'Aube… Je croyais que c'était une légende du Bastion. Il donnait un cœur de lumière à la pierre, puis il l'abandonnait à sa tâche. Pour toujours."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "moss_sentinel",
+              "level": 36
+            },
+            {
+              "enemyId": "root_prowler",
+              "level": 36
+            },
+            {
+              "enemyId": "moss_sentinel",
+              "level": 37
+            }
+          ],
+          [
+            {
+              "enemyId": "moss_sentinel",
+              "level": 37
+            },
+            {
+              "enemyId": "lost_wisp",
+              "level": 37
+            },
+            {
+              "enemyId": "root_prowler",
+              "level": 37
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 6200,
+          "xpCrystals": 31
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 5000,
+          "xpCrystals": 22
+        },
+        "enemyStatScale": 0.594
+      },
+      {
+        "id": "ch5_s9",
+        "code": "5-9",
+        "name": "Devant la Porte du Cœur",
+        "recommendedPower": 41300,
+        "background": "/assets/backgrounds/arena_forest_temple.png",
+        "introDialogue": [
+          {
+            "speaker": "Nério",
+            "characterId": "nerio",
+            "text": "Sa lanterne brûle encore. Je la vois à travers la porte. Toute petite, au milieu d'une tempête de Néant."
+          },
+          {
+            "speaker": "Freya",
+            "characterId": "freya",
+            "text": "Alors on ne vient pas pour le tuer. On vient le réveiller. D'accord, tout le monde ?"
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Écoutez bien : son corps est corrompu, pas son cœur. Brisez sa Garde, et la lumière de sa lanterne s'échappera un instant. Elle soignera ceux qu'il a toujours protégés… c'est-à-dire nous."
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Sous la moitié de ses forces, le Néant va paniquer et l'envelopper d'une écorce noire. Gardez vos Ultimes pour ce moment… et prenez des héros du Vent, sa pierre les craint !"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "root_prowler",
+              "level": 37
+            },
+            {
+              "enemyId": "moss_sentinel",
+              "level": 37
+            },
+            {
+              "enemyId": "root_prowler",
+              "level": 37
+            }
+          ],
+          [
+            {
+              "enemyId": "moss_sentinel",
+              "level": 38
+            },
+            {
+              "enemyId": "lost_wisp",
+              "level": 37
+            },
+            {
+              "enemyId": "moss_sentinel",
+              "level": 38
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 28,
+          "gold": 7600,
+          "xpCrystals": 38,
+          "relicRarity": 4
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 5750,
+          "xpCrystals": 23
+        },
+        "enemyStatScale": 0.583
+      },
+      {
+        "id": "ch5_s10",
+        "code": "5-10",
+        "name": "Orok, le Gardien Oublié (Boss Final)",
+        "recommendedPower": 42800,
+        "background": "/assets/backgrounds/arena_forest_temple.png",
+        "introDialogue": [
+          {
+            "speaker": "Orok, le Gardien Oublié",
+            "characterId": "orok",
+            "text": "… Voyageurs… perdus… Il fait nuit… Je dois… raccompagner…"
+          },
+          {
+            "speaker": "Nério",
+            "characterId": "nerio",
+            "text": "Il nous parle. Sous toute cette ombre, il fait encore son travail."
+          },
+          {
+            "speaker": "Orok, le Gardien Oublié",
+            "characterId": "orok",
+            "text": "NON… PLUS DE LUMIÈRE… PLUS DE CHEMIN… PERSONNE… NE SORT !"
+          },
+          {
+            "speaker": "Freya",
+            "characterId": "freya",
+            "text": "Tiens bon, mon grand ! On va te ramener chez toi. Moufle et moi, on est très forts en câlins qui font mal !"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Escouade, visez le corps, épargnez la lanterne. En avant !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Orok, le Gardien Oublié",
+            "characterId": "orok",
+            "text": "… La nuit… est finie ?"
+          },
+          {
+            "speaker": "Nério",
+            "characterId": "nerio",
+            "text": "Oui, mon ami. Tu as raccompagné tout le monde. Il ne restait plus que toi. Laisse-moi t'éclairer, cette fois."
+          },
+          {
+            "speaker": "Yuna",
+            "characterId": "yuna",
+            "text": "Regardez ! Les mille lanternes se rallument toutes seules ! Et les petites lumières reviennent vers lui !"
+          },
+          {
+            "speaker": "Orok, le Gardien Oublié",
+            "characterId": "orok",
+            "text": "Le Forgeron… m'a dit d'attendre. Il devait revenir. Mais il a pris les autres cœurs… Tous les autres. Il les emporte vers l'Aube."
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Les autres cœurs ? Alors Fenrir-Zéro et Orok n'étaient que ses brouillons. Il est en train de construire quelque chose."
+          },
+          {
+            "speaker": "Freya",
+            "characterId": "freya",
+            "text": "Hé, grand caillou ! Tu viens avec nous ? On a un feu, un ours et plein de gens qui se perdent tout le temps."
+          },
+          {
+            "speaker": "Orok, le Gardien Oublié",
+            "characterId": "orok",
+            "text": "… Des gens… qui se perdent… Alors… Orok… a encore du travail."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "root_prowler",
+              "level": 36
+            },
+            {
+              "enemyId": "lost_wisp",
+              "level": 36
+            },
+            {
+              "enemyId": "root_prowler",
+              "level": 36
+            }
+          ],
+          [
+            {
+              "enemyId": "moss_sentinel",
+              "level": 37
+            },
+            {
+              "enemyId": "lost_wisp",
+              "level": 37
+            },
+            {
+              "enemyId": "moss_sentinel",
+              "level": 37
+            }
+          ],
+          [
+            {
+              "enemyId": "orok",
+              "level": 38
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 70,
+          "gold": 36400,
+          "xpCrystals": 130,
+          "summonTickets": 3,
+          "relicRarity": 5
+        },
+        "repeatRewards": {
+          "orbs": 5,
+          "gold": 6300,
+          "xpCrystals": 25
+        },
+        "enemyStatScale": 0.561
+      }
+    ]
+  },
+  {
+    "id": "chapter_6",
+    "number": 6,
+    "title": "Chapitre 6 : La Cathédrale de l'Aube",
+    "subtitle": "Suivez Orok jusqu'au lieu de sa naissance, au-dessus des nuages, et découvrez ce que le Forgeron de l'Aube construit avec les cœurs qu'il a volés",
+    "background": "/assets/backgrounds/arena_cathedral.png",
+    "stages": [
+      {
+        "id": "ch6_s1",
+        "code": "6-1",
+        "name": "Le Pont au-dessus des Nuages",
+        "recommendedPower": 44000,
+        "background": "/assets/backgrounds/arena_cathedral.png",
+        "introDialogue": [
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "… Ici. Orok connaît… ce pont. Orok est né… là-bas. Au bout."
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Une cathédrale entière, au-dessus des nuages ! Et ces chaînes… c'est le même métal que celles de Fenrir-Zéro. Elles retiennent quelque chose, Commandant. Ou quelqu'un."
+          },
+          {
+            "speaker": "Vaelor",
+            "characterId": "vaelor",
+            "text": "La Cathédrale de l'Aube. Au Bastion, on nous disait qu'elle était tombée du ciel avec le premier Architecte."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Elle n'est pas tombée. Et sa porte est gardée. En avant."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "hollow_guardian",
+              "level": 38
+            },
+            {
+              "enemyId": "hollow_guardian",
+              "level": 38
+            }
+          ],
+          [
+            {
+              "enemyId": "hollow_guardian",
+              "level": 39
+            },
+            {
+              "enemyId": "porcelain_cherub",
+              "level": 38
+            },
+            {
+              "enemyId": "hollow_guardian",
+              "level": 39
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 5200,
+          "xpCrystals": 26
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 5500,
+          "xpCrystals": 25
+        },
+        "enemyStatScale": 0.6
+      },
+      {
+        "id": "ch6_s2",
+        "code": "6-2",
+        "name": "Les Poitrines Vides",
+        "recommendedPower": 45200,
+        "background": "/assets/backgrounds/arena_cathedral.png",
+        "introDialogue": [
+          {
+            "speaker": "Freya",
+            "characterId": "freya",
+            "text": "Hé… ils ont tous un trou dans la poitrine. Comme si on leur avait pris quelque chose."
+          },
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "… Frères. Ce sont… les frères d'Orok. Leur lanterne… n'est plus là."
+          },
+          {
+            "speaker": "Nério",
+            "characterId": "nerio",
+            "text": "Alors ils marchent encore parce qu'on le leur ordonne. Pas parce qu'ils le veulent. Rendons-leur le repos."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "hollow_guardian",
+              "level": 39
+            },
+            {
+              "enemyId": "faceless_monk",
+              "level": 39
+            }
+          ],
+          [
+            {
+              "enemyId": "hollow_guardian",
+              "level": 39
+            },
+            {
+              "enemyId": "hollow_guardian",
+              "level": 40
+            },
+            {
+              "enemyId": "faceless_monk",
+              "level": 39
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 6500,
+          "xpCrystals": 28
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 5650,
+          "xpCrystals": 25
+        },
+        "enemyStatScale": 0.6
+      },
+      {
+        "id": "ch6_s3",
+        "code": "6-3",
+        "name": "Le Chœur sans Voix",
+        "recommendedPower": 46400,
+        "background": "/assets/backgrounds/arena_cathedral.png",
+        "waves": [
+          [
+            {
+              "enemyId": "faceless_monk",
+              "level": 40
+            },
+            {
+              "enemyId": "porcelain_cherub",
+              "level": 40
+            }
+          ],
+          [
+            {
+              "enemyId": "faceless_monk",
+              "level": 40
+            },
+            {
+              "enemyId": "hollow_guardian",
+              "level": 40
+            },
+            {
+              "enemyId": "faceless_monk",
+              "level": 40
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 6000,
+          "xpCrystals": 30
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 6400,
+          "xpCrystals": 26
+        },
+        "enemyStatScale": 0.595
+      },
+      {
+        "id": "ch6_s4",
+        "code": "6-4",
+        "name": "La Nef Engloutie",
+        "recommendedPower": 47600,
+        "background": "/assets/backgrounds/arena_cathedral.png",
+        "introDialogue": [
+          {
+            "speaker": "Elio",
+            "characterId": "elio",
+            "text": "Chut. Écoutez. … Non, pas avec les oreilles. Il y a une cloche. Elle sonne si bas que la pierre seule l'entend."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "C'est elle qui les fait marcher ?"
+          },
+          {
+            "speaker": "Elio",
+            "characterId": "elio",
+            "text": "Oui. Et celui qui la sonne vient de comprendre que je l'écoute."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "porcelain_cherub",
+              "level": 40
+            },
+            {
+              "enemyId": "hollow_guardian",
+              "level": 41
+            },
+            {
+              "enemyId": "porcelain_cherub",
+              "level": 40
+            }
+          ],
+          [
+            {
+              "enemyId": "hollow_guardian",
+              "level": 41
+            },
+            {
+              "enemyId": "chain_warden",
+              "level": 41
+            },
+            {
+              "enemyId": "faceless_monk",
+              "level": 41
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 7800,
+          "xpCrystals": 32
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 5950,
+          "xpCrystals": 27
+        },
+        "enemyStatScale": 0.595
+      },
+      {
+        "id": "ch6_s5",
+        "code": "6-5",
+        "name": "Le Clocher (Mini-Boss)",
+        "recommendedPower": 48900,
+        "background": "/assets/backgrounds/arena_cathedral.png",
+        "introDialogue": [
+          {
+            "speaker": "Le Sonneur sans Visage",
+            "characterId": "bell_ringer",
+            "text": "…"
+          },
+          {
+            "speaker": "Elio",
+            "characterId": "elio",
+            "text": "Il ne parle pas. Le Forgeron lui a pris sa voix, pour qu'il n'y ait plus que la cloche."
+          },
+          {
+            "speaker": "Odin",
+            "characterId": "odin",
+            "text": "Alors faisons-la taire. Bouclier levé !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Elio",
+            "characterId": "elio",
+            "text": "Écoutez ce silence… Tous les gardiens du pont viennent de s'arrêter. Ils dorment. Enfin."
+          },
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "… Merci. Petit… musicien."
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Restez en alerte. La cloche s'est tue, donc il sait que nous sommes entrés."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "faceless_monk",
+              "level": 41
+            },
+            {
+              "enemyId": "hollow_guardian",
+              "level": 41
+            },
+            {
+              "enemyId": "faceless_monk",
+              "level": 41
+            }
+          ],
+          [
+            {
+              "enemyId": "hollow_guardian",
+              "level": 41
+            },
+            {
+              "enemyId": "bell_ringer",
+              "level": 42
+            },
+            {
+              "enemyId": "porcelain_cherub",
+              "level": 41
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 40,
+          "gold": 11100,
+          "xpCrystals": 48,
+          "relicRarity": 4
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 6800,
+          "xpCrystals": 28
+        },
+        "enemyStatScale": 0.58
+      },
+      {
+        "id": "ch6_s6",
+        "code": "6-6",
+        "name": "L'Escalier des Établis",
+        "recommendedPower": 50200,
+        "background": "/assets/backgrounds/arena_cathedral.png",
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "C'est un atelier ! Des moules, des croquis, des centaines d'essais… Regardez : un loup, un géant, un sonneur. Et le dernier dessin, c'est une femme."
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Et chaque page porte le même mot, encore et encore. « Trop faible. Trop faible. Trop faible. »"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "porcelain_cherub",
+              "level": 42
+            },
+            {
+              "enemyId": "faceless_monk",
+              "level": 42
+            },
+            {
+              "enemyId": "porcelain_cherub",
+              "level": 42
+            }
+          ],
+          [
+            {
+              "enemyId": "hollow_guardian",
+              "level": 42
+            },
+            {
+              "enemyId": "porcelain_cherub",
+              "level": 42
+            },
+            {
+              "enemyId": "hollow_guardian",
+              "level": 43
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 7400,
+          "xpCrystals": 35
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 6350,
+          "xpCrystals": 29
+        },
+        "enemyStatScale": 0.59
+      },
+      {
+        "id": "ch6_s7",
+        "code": "6-7",
+        "name": "Le Four aux Mille Cœurs",
+        "recommendedPower": 51500,
+        "background": "/assets/backgrounds/arena_cathedral.png",
+        "introDialogue": [
+          {
+            "speaker": "Nério",
+            "characterId": "nerio",
+            "text": "Ces petites lumières… Ce sont eux. Les cœurs volés. Ceux qu'il n'a pas gardés errent encore ici."
+          },
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "… N'ayez pas peur. Orok… est rentré. Orok vous raccompagne."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "lost_wisp",
+              "level": 43
+            },
+            {
+              "enemyId": "faceless_monk",
+              "level": 43
+            },
+            {
+              "enemyId": "lost_wisp",
+              "level": 43
+            }
+          ],
+          [
+            {
+              "enemyId": "hollow_guardian",
+              "level": 43
+            },
+            {
+              "enemyId": "lost_wisp",
+              "level": 43
+            },
+            {
+              "enemyId": "faceless_monk",
+              "level": 43
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 9700,
+          "xpCrystals": 38
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 7100,
+          "xpCrystals": 29
+        },
+        "enemyStatScale": 0.585
+      },
+      {
+        "id": "ch6_s8",
+        "code": "6-8",
+        "name": "Le Plan du Forgeron",
+        "recommendedPower": 52900,
+        "background": "/assets/backgrounds/arena_cathedral.png",
+        "introDialogue": [
+          {
+            "speaker": "Le Forgeron de l'Aube",
+            "characterId": "dawn_smith",
+            "text": "Vous avez fait tout ce chemin pour m'accuser. Alors regardez le ciel, et dites-moi combien d'années il nous reste."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "L'Éclipse… Vous essayez de la combattre ?"
+          },
+          {
+            "speaker": "Le Forgeron de l'Aube",
+            "characterId": "dawn_smith",
+            "text": "On ne combat pas une nuit pareille. On la remplace. J'ai forgé un nouveau soleil. Il lui fallait un cœur assez grand. Je l'ai fait avec tous les autres."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Ces cœurs étaient vivants."
+          },
+          {
+            "speaker": "Le Forgeron de l'Aube",
+            "characterId": "dawn_smith",
+            "text": "Oui. C'est bien pour cela qu'ils brûlent."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "chain_warden",
+              "level": 43
+            },
+            {
+              "enemyId": "porcelain_cherub",
+              "level": 43
+            },
+            {
+              "enemyId": "chain_warden",
+              "level": 43
+            }
+          ],
+          [
+            {
+              "enemyId": "hollow_guardian",
+              "level": 44
+            },
+            {
+              "enemyId": "faceless_monk",
+              "level": 44
+            },
+            {
+              "enemyId": "hollow_guardian",
+              "level": 44
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 9000,
+          "xpCrystals": 41
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 6650,
+          "xpCrystals": 30
+        },
+        "enemyStatScale": 0.58
+      },
+      {
+        "id": "ch6_s9",
+        "code": "6-9",
+        "name": "Devant le Grand Vitrail",
+        "recommendedPower": 54300,
+        "background": "/assets/backgrounds/arena_cathedral.png",
+        "introDialogue": [
+          {
+            "speaker": "Elio",
+            "characterId": "elio",
+            "text": "Elle pleure. Vous l'entendez ? Cent petites voix en même temps, et une seule gorge."
+          },
+          {
+            "speaker": "Freya",
+            "characterId": "freya",
+            "text": "On fait comme avec Orok ? On tape fort, mais avec le cœur ?"
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Sa porcelaine est presque incassable… au début. Chaque morceau qui tombera la rendra plus fragile, mais aussi plus violente. Gardez vos Ultimes et vos soins pour la fin !"
+          },
+          {
+            "speaker": "Vaelor",
+            "characterId": "vaelor",
+            "text": "Elle est faite de Lumière. L'Ombre l'atteindra mieux que nous autres. Asto, Raizen… c'est à vous d'être doux."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "hollow_guardian",
+              "level": 44
+            },
+            {
+              "enemyId": "faceless_monk",
+              "level": 44
+            },
+            {
+              "enemyId": "hollow_guardian",
+              "level": 44
+            }
+          ],
+          [
+            {
+              "enemyId": "porcelain_cherub",
+              "level": 44
+            },
+            {
+              "enemyId": "chain_warden",
+              "level": 45
+            },
+            {
+              "enemyId": "porcelain_cherub",
+              "level": 44
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 10800,
+          "xpCrystals": 48,
+          "relicRarity": 4
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 7700,
+          "xpCrystals": 31
+        },
+        "enemyStatScale": 0.57
+      },
+      {
+        "id": "ch6_s10",
+        "code": "6-10",
+        "name": "Solenne, la Première Aube (Boss Final)",
+        "recommendedPower": 56000,
+        "background": "/assets/backgrounds/arena_cathedral.png",
+        "introDialogue": [
+          {
+            "speaker": "Solenne, la Première Aube",
+            "characterId": "solenne",
+            "text": "Père a dit… que je devais briller. J'ai si chaud. Est-ce que c'est cela, briller ?"
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Non. Tu as mal. Laisse-nous t'aider !"
+          },
+          {
+            "speaker": "Solenne, la Première Aube",
+            "characterId": "solenne",
+            "text": "Si je m'arrête, il fera nuit. Père l'a dit. Je ne peux pas m'arrêter. JE NE PEUX PAS."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Alors on t'arrêtera pour toi. Escouade, brisez la porcelaine, pas les cœurs !"
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Solenne, la Première Aube",
+            "characterId": "solenne",
+            "text": "… Il fait frais. Ils sont partis… Les petits. Ils rentrent chez eux ?"
+          },
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "Oui. Tous. Et un… est resté. Avec toi. Il l'a… choisi."
+          },
+          {
+            "speaker": "Solenne, la Première Aube",
+            "characterId": "solenne",
+            "text": "Un seul. Alors… il est à moi ?"
+          },
+          {
+            "speaker": "Le Forgeron de l'Aube",
+            "characterId": "dawn_smith",
+            "text": "Non… NON ! Des siècles de travail ! Sans elle, il n'y a plus que la porte. Il m'avait promis d'attendre…"
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Qui ça, « il » ? Forgeron ! À qui as-tu promis quelque chose ?"
+          },
+          {
+            "speaker": "Une voix, derrière la porte",
+            "characterId": "eclipse_sovereign",
+            "text": "À moi. Entre, mon vieil artisan. Tu m'as construit une si belle serrure… puis tu as passé ta vie à la fragiliser."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Cette voix… C'est le Souverain du Néant. Mais nous l'avons vaincu, au Sanctuaire !"
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Une projection. C'était écrit depuis le début. Le Forgeron vient de passer la porte de l'Éclipse… et elle est restée ouverte."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "porcelain_cherub",
+              "level": 43
+            },
+            {
+              "enemyId": "hollow_guardian",
+              "level": 43
+            },
+            {
+              "enemyId": "porcelain_cherub",
+              "level": 43
+            }
+          ],
+          [
+            {
+              "enemyId": "hollow_guardian",
+              "level": 44
+            },
+            {
+              "enemyId": "faceless_monk",
+              "level": 44
+            },
+            {
+              "enemyId": "hollow_guardian",
+              "level": 44
+            }
+          ],
+          [
+            {
+              "enemyId": "solenne",
+              "level": 45
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 75,
+          "gold": 45000,
+          "xpCrystals": 150,
+          "summonTickets": 3,
+          "relicRarity": 5
+        },
+        "repeatRewards": {
+          "orbs": 5,
+          "gold": 8300,
+          "xpCrystals": 33
+        },
+        "enemyStatScale": 0.55
+      }
+    ]
+  },
+  {
+    "id": "chapter_7",
+    "number": 7,
+    "title": "Chapitre 7 : De l'Autre Côté du Ciel",
+    "subtitle": "Passez la porte de l'Éclipse, traversez la plage où s'échouent les soleils morts, et découvrez pour qui le Forgeron voulait rallumer le jour",
+    "background": "/assets/backgrounds/arena_dead_suns.png",
+    "stages": [
+      {
+        "id": "ch7_s1",
+        "code": "7-1",
+        "name": "La Plage des Soleils Morts",
+        "recommendedPower": 57000,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Mes instruments n’affichent rien. Pas de vent, pas d’étoiles, même pas d’heure. Nous sommes de l’autre côté du ciel, Commandant."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Ces grandes pierres rondes, échouées partout… Ce sont des soleils. Des soleils éteints."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Chacun éclairait un monde. Voilà donc ce que laisse l’Éclipse quand elle a fini de manger."
+          },
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "… Orok n’est jamais venu ici. Mais la lanterne… tire. Comme un enfant… qui reconnaît sa rue."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Alors on la suit. Et personne ne sort de sa lumière."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "ember_crab",
+              "level": 45
+            },
+            {
+              "enemyId": "ember_crab",
+              "level": 45
+            }
+          ],
+          [
+            {
+              "enemyId": "ember_crab",
+              "level": 46
+            },
+            {
+              "enemyId": "frost_castaway",
+              "level": 45
+            },
+            {
+              "enemyId": "ember_crab",
+              "level": 46
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 7000,
+          "xpCrystals": 30
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 6400,
+          "xpCrystals": 29
+        },
+        "enemyStatScale": 0.6
+      },
+      {
+        "id": "ch7_s2",
+        "code": "7-2",
+        "name": "Une Coquille contre le Froid",
+        "recommendedPower": 58200,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "introDialogue": [
+          {
+            "speaker": "Freya",
+            "characterId": "freya",
+            "text": "Moufle, regarde ! Le crabe a mis un soleil sur son dos pour avoir chaud !"
+          },
+          {
+            "speaker": "Nério",
+            "characterId": "nerio",
+            "text": "C’est sa dernière braise. Ici, un peu de chaleur vaut plus cher que la vie. Il ne la partagera pas."
+          },
+          {
+            "speaker": "Freya",
+            "characterId": "freya",
+            "text": "… Il a pincé Moufle. On n’est plus amis."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "ember_crab",
+              "level": 46
+            },
+            {
+              "enemyId": "chain_puppet",
+              "level": 46
+            }
+          ],
+          [
+            {
+              "enemyId": "frost_castaway",
+              "level": 46
+            },
+            {
+              "enemyId": "ember_crab",
+              "level": 47
+            },
+            {
+              "enemyId": "frost_castaway",
+              "level": 46
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 7600,
+          "xpCrystals": 32
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 6550,
+          "xpCrystals": 29
+        },
+        "enemyStatScale": 0.6
+      },
+      {
+        "id": "ch7_s3",
+        "code": "7-3",
+        "name": "Les Pantins du Rivage",
+        "recommendedPower": 59500,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "introDialogue": [
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Ces chaînes, c’est l’alliage du collier de Fenrir-Zéro. Le Forgeron a fait ses premiers essais ici."
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Et il a mis un cadenas à la place de la tête. Il voulait des mains qui obéissent. Pas quelqu’un qui le regarde."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "chain_puppet",
+              "level": 47
+            },
+            {
+              "enemyId": "chain_puppet",
+              "level": 47
+            }
+          ],
+          [
+            {
+              "enemyId": "chain_puppet",
+              "level": 47
+            },
+            {
+              "enemyId": "ember_crab",
+              "level": 47
+            },
+            {
+              "enemyId": "chain_puppet",
+              "level": 47
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 20,
+          "gold": 7200,
+          "xpCrystals": 34
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 7400,
+          "xpCrystals": 30
+        },
+        "enemyStatScale": 0.595
+      },
+      {
+        "id": "ch7_s4",
+        "code": "7-4",
+        "name": "L'Équipage de Glace",
+        "recommendedPower": 60800,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "introDialogue": [
+          {
+            "speaker": "Elio",
+            "characterId": "elio",
+            "text": "Des pas dans la cendre. Une trentaine d’hommes. Et pas un seul souffle."
+          },
+          {
+            "speaker": "Yuna",
+            "characterId": "yuna",
+            "text": "Ils ont des vestes de marins… On dirait qu’ils attendent un bateau."
+          },
+          {
+            "speaker": "Nério",
+            "characterId": "nerio",
+            "text": "Non. Ils attendent un ordre. Et je crois que leur capitaine vient de voir notre lanterne."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "frost_castaway",
+              "level": 47
+            },
+            {
+              "enemyId": "frost_castaway",
+              "level": 48
+            },
+            {
+              "enemyId": "frost_castaway",
+              "level": 47
+            }
+          ],
+          [
+            {
+              "enemyId": "frost_castaway",
+              "level": 48
+            },
+            {
+              "enemyId": "chain_puppet",
+              "level": 48
+            },
+            {
+              "enemyId": "frost_castaway",
+              "level": 48
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 9000,
+          "xpCrystals": 36
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 6900,
+          "xpCrystals": 31
+        },
+        "enemyStatScale": 0.595
+      },
+      {
+        "id": "ch7_s5",
+        "code": "7-5",
+        "name": "La Capitaine Noyée (Mini-Boss)",
+        "recommendedPower": 62200,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "introDialogue": [
+          {
+            "speaker": "Isaure, la Capitaine Noyée",
+            "characterId": "isaure",
+            "text": "Une lanterne allumée, sur ma plage. Trois cents ans que je n’avais pas vu un trésor pareil."
+          },
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "Ce n’est pas… un trésor. C’est… un cœur."
+          },
+          {
+            "speaker": "Isaure, la Capitaine Noyée",
+            "characterId": "isaure",
+            "text": "Sais-tu ce que c’est, mon grand, de couler dans le noir avec trente hommes qui comptent sur toi ? Avec cette lumière, je les ramène chez eux."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "On peut vous aider sans la voler !"
+          },
+          {
+            "speaker": "Isaure, la Capitaine Noyée",
+            "characterId": "isaure",
+            "text": "On m’a déjà promis ça. Personne ne quitte ma mer, ma belle. Sauf avec moi."
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Isaure, la Capitaine Noyée",
+            "characterId": "isaure",
+            "text": "… Belle manœuvre. Garde-la, ta lanterne. J’avais oublié qu’une lumière, ça ne se vole pas. Ça se suit."
+          },
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "Alors… suis. Quand Orok repassera… Orok raccompagnera. Tout l’équipage."
+          },
+          {
+            "speaker": "Isaure, la Capitaine Noyée",
+            "characterId": "isaure",
+            "text": "Hah ! J’attends depuis trois cents ans, je peux bien attendre une nuit de plus."
+          },
+          {
+            "speaker": "Isaure, la Capitaine Noyée",
+            "characterId": "isaure",
+            "text": "Votre forgeron est passé par ici. Un colosse, avec un marteau… et il pleurait comme un gosse. Au bout de la plage, il y a une maison."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "frost_castaway",
+              "level": 48
+            },
+            {
+              "enemyId": "frost_castaway",
+              "level": 48
+            },
+            {
+              "enemyId": "frost_castaway",
+              "level": 48
+            }
+          ],
+          [
+            {
+              "enemyId": "frost_castaway",
+              "level": 48
+            },
+            {
+              "enemyId": "isaure",
+              "level": 49
+            },
+            {
+              "enemyId": "frost_castaway",
+              "level": 48
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 40,
+          "gold": 12600,
+          "xpCrystals": 54,
+          "relicRarity": 4
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 7800,
+          "xpCrystals": 32
+        },
+        "enemyStatScale": 0.58
+      },
+      {
+        "id": "ch7_s6",
+        "code": "7-6",
+        "name": "Les Pas du Forgeron",
+        "recommendedPower": 63600,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "introDialogue": [
+          {
+            "speaker": "Solenne",
+            "characterId": "boss_solenne",
+            "text": "Père a marché ici. Les pas sont plus profonds à droite. C’est le côté du marteau."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Solenne… tu n’étais pas obligée de venir."
+          },
+          {
+            "speaker": "Solenne",
+            "characterId": "boss_solenne",
+            "text": "Il m’a construite pour remplacer quelque chose. J’aimerais savoir quoi."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "chain_puppet",
+              "level": 49
+            },
+            {
+              "enemyId": "ember_crab",
+              "level": 49
+            },
+            {
+              "enemyId": "chain_puppet",
+              "level": 49
+            }
+          ],
+          [
+            {
+              "enemyId": "ember_crab",
+              "level": 49
+            },
+            {
+              "enemyId": "chain_puppet",
+              "level": 49
+            },
+            {
+              "enemyId": "ember_crab",
+              "level": 50
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 8600,
+          "xpCrystals": 39
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 7300,
+          "xpCrystals": 33
+        },
+        "enemyStatScale": 0.59
+      },
+      {
+        "id": "ch7_s7",
+        "code": "7-7",
+        "name": "La Maison sur la Cendre",
+        "recommendedPower": 65000,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "introDialogue": [
+          {
+            "speaker": "Yuna",
+            "characterId": "yuna",
+            "text": "Une petite maison… avec une balançoire. Au milieu de tout ça."
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Regardez le cadre de la porte. Quelqu’un a gravé des marques au couteau. Un an, deux ans, trois ans… Ça s’arrête à sept."
+          },
+          {
+            "speaker": "Vaelor",
+            "characterId": "vaelor",
+            "text": "Et deux prénoms au-dessus. « Halvar »… et « Aube »."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Le Forgeron de l’Aube. Ce n’était pas un titre."
+          },
+          {
+            "speaker": "Nério",
+            "characterId": "nerio",
+            "text": "Non. C’était un père qui parlait de sa fille."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "frost_castaway",
+              "level": 50
+            },
+            {
+              "enemyId": "chain_puppet",
+              "level": 50
+            },
+            {
+              "enemyId": "frost_castaway",
+              "level": 50
+            }
+          ],
+          [
+            {
+              "enemyId": "ember_crab",
+              "level": 50
+            },
+            {
+              "enemyId": "frost_castaway",
+              "level": 50
+            },
+            {
+              "enemyId": "chain_puppet",
+              "level": 50
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 11200,
+          "xpCrystals": 42
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 8100,
+          "xpCrystals": 33
+        },
+        "enemyStatScale": 0.585
+      },
+      {
+        "id": "ch7_s8",
+        "code": "7-8",
+        "name": "Le Premier Cœur",
+        "recommendedPower": 66500,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "introDialogue": [
+          {
+            "speaker": "Elio",
+            "characterId": "elio",
+            "text": "Il y a une berceuse dans ces murs. Je l’ai déjà entendue. Chaque soir, au camp… dans la lanterne d’Orok."
+          },
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "Non. Orok est… un brouillon. Trop faible. C’est écrit… sur les pages."
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "Le seul brouillon dont il n’a jamais repris le cœur. Il t’a dit d’attendre, et il n’est pas revenu. Il n’osait pas te regarder."
+          },
+          {
+            "speaker": "Solenne",
+            "characterId": "boss_solenne",
+            "text": "Il a volé cent cœurs pour me faire. Mais le tout premier… il ne l’a pas volé. Il l’a sauvé. Et il l’a caché dans toi."
+          },
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "… Alors… qui est-ce… qu’Orok porte… depuis tout ce temps ?"
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "chain_puppet",
+              "level": 50
+            },
+            {
+              "enemyId": "frost_castaway",
+              "level": 51
+            },
+            {
+              "enemyId": "chain_puppet",
+              "level": 50
+            }
+          ],
+          [
+            {
+              "enemyId": "ember_crab",
+              "level": 51
+            },
+            {
+              "enemyId": "chain_puppet",
+              "level": 51
+            },
+            {
+              "enemyId": "ember_crab",
+              "level": 51
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 25,
+          "gold": 10500,
+          "xpCrystals": 46
+        },
+        "repeatRewards": {
+          "orbs": 0,
+          "gold": 7700,
+          "xpCrystals": 34
+        },
+        "enemyStatScale": 0.58
+      },
+      {
+        "id": "ch7_s9",
+        "code": "7-9",
+        "name": "La Forge derrière la Nuit",
+        "recommendedPower": 68000,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "introDialogue": [
+          {
+            "speaker": "Le Forgeron de l'Aube",
+            "characterId": "dawn_smith",
+            "text": "N’avancez plus. Il a promis. Un soleil assez fort, et il me la rend."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "Le Souverain vous ment ! Il vous a fait briser votre propre serrure, un cœur après l’autre !"
+          },
+          {
+            "speaker": "Le Forgeron de l'Aube",
+            "characterId": "dawn_smith",
+            "text": "Je sais."
+          },
+          {
+            "speaker": "Séraphina",
+            "characterId": "seraphina",
+            "text": "Vous… savez ?"
+          },
+          {
+            "speaker": "Le Forgeron de l'Aube",
+            "characterId": "dawn_smith",
+            "text": "Depuis deux cents ans. Mais si j’arrête de forger, petite… alors elle est vraiment partie."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "ember_crab",
+              "level": 51
+            },
+            {
+              "enemyId": "frost_castaway",
+              "level": 51
+            },
+            {
+              "enemyId": "ember_crab",
+              "level": 51
+            }
+          ],
+          [
+            {
+              "enemyId": "chain_puppet",
+              "level": 52
+            },
+            {
+              "enemyId": "ember_crab",
+              "level": 52
+            },
+            {
+              "enemyId": "chain_puppet",
+              "level": 52
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 30,
+          "gold": 12500,
+          "xpCrystals": 54,
+          "relicRarity": 4
+        },
+        "repeatRewards": {
+          "orbs": 2,
+          "gold": 8800,
+          "xpCrystals": 35
+        },
+        "enemyStatScale": 0.57
+      },
+      {
+        "id": "ch7_s10",
+        "code": "7-10",
+        "name": "Le Forgeron de l'Aube (Boss Final)",
+        "recommendedPower": 70000,
+        "background": "/assets/backgrounds/arena_dead_suns.png",
+        "introDialogue": [
+          {
+            "speaker": "Le Forgeron de l'Aube",
+            "characterId": "dawn_smith",
+            "text": "J’ai tout essayé. La pierre, le fer, cent cœurs d’étrangers. Il n’en reste qu’un que je n’ai pas brûlé. Le mien."
+          },
+          {
+            "speaker": "Solenne",
+            "characterId": "boss_solenne",
+            "text": "Père, non ! On n’a plus besoin de soleil !"
+          },
+          {
+            "speaker": "Le Forgeron de l'Aube",
+            "characterId": "dawn_smith",
+            "text": "Toi, tu n’aurais jamais dû avoir mal. Pardonne-moi… et recule."
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Il va se consumer ! À la moitié de ses forces, il mettra son cœur dans son marteau. Il frappera bien plus fort, mais chaque coup lui coûtera la vie. Gardez vos soins pour ce moment !"
+          },
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "La lanterne… veut lui parler. Tenez bon. Orok… s’approche."
+          }
+        ],
+        "outroDialogue": [
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "… Orok a posé son bouclier. Orok… ouvre la lanterne."
+          },
+          {
+            "speaker": "Une petite voix, dans la lanterne",
+            "characterId": "boss_orok",
+            "text": "Papa ?"
+          },
+          {
+            "speaker": "Le Forgeron de l'Aube",
+            "characterId": "dawn_smith",
+            "text": "… Non. C’est un tour de la Nuit. C’est encore lui."
+          },
+          {
+            "speaker": "Une petite voix, dans la lanterne",
+            "characterId": "boss_orok",
+            "text": "Papa. Il fait jour, tu peux rentrer."
+          },
+          {
+            "speaker": "Le Forgeron de l'Aube",
+            "characterId": "dawn_smith",
+            "text": "Aube… Tout ce temps… c’est toi qui raccompagnais les gens."
+          },
+          {
+            "speaker": "Orok",
+            "characterId": "boss_orok",
+            "text": "Tous. Tous les soirs. Il ne manquait… que toi."
+          },
+          {
+            "speaker": "Solenne",
+            "characterId": "boss_solenne",
+            "text": "Il a lâché son marteau. C’est la première fois."
+          },
+          {
+            "speaker": "Le Forgeron de l'Aube",
+            "characterId": "dawn_smith",
+            "text": "Cette porte, c’est moi qui l’ai forgée. Je sais la réparer. Partez devant… Je connais le chemin, maintenant. Il suffit de suivre la lanterne."
+          },
+          {
+            "speaker": "Kurogane",
+            "characterId": "kurogane",
+            "text": "La serrure tient. L’Éclipse est scellée. C’est fini, Commandant. On rentre au camp."
+          },
+          {
+            "speaker": "Yuna",
+            "characterId": "yuna",
+            "text": "Dites… il est quelle heure ?"
+          },
+          {
+            "speaker": "Mei",
+            "characterId": "mei",
+            "text": "Midi. Pourquoi ?"
+          },
+          {
+            "speaker": "Yuna",
+            "characterId": "yuna",
+            "text": "Parce qu’il fait encore nuit."
+          },
+          {
+            "speaker": "Asto",
+            "characterId": "asto",
+            "text": "… On a refermé une cage vide. Le Souverain n’était plus derrière la porte. Il est déjà chez nous."
+          }
+        ],
+        "waves": [
+          [
+            {
+              "enemyId": "ember_crab",
+              "level": 50
+            },
+            {
+              "enemyId": "chain_puppet",
+              "level": 50
+            },
+            {
+              "enemyId": "ember_crab",
+              "level": 50
+            }
+          ],
+          [
+            {
+              "enemyId": "frost_castaway",
+              "level": 51
+            },
+            {
+              "enemyId": "chain_puppet",
+              "level": 51
+            },
+            {
+              "enemyId": "frost_castaway",
+              "level": 51
+            }
+          ],
+          [
+            {
+              "enemyId": "dawn_smith",
+              "level": 52
+            }
+          ]
+        ],
+        "firstClearRewards": {
+          "orbs": 80,
+          "gold": 50000,
+          "xpCrystals": 165,
+          "summonTickets": 3,
+          "relicRarity": 5
+        },
+        "repeatRewards": {
+          "orbs": 5,
+          "gold": 9400,
+          "xpCrystals": 37
+        },
+        "enemyStatScale": 0.55
+      }
+    ]
+  }
+]
