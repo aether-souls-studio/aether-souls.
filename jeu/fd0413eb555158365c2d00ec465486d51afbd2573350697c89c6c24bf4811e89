@@ -1,0 +1,3575 @@
+[
+  {
+    "id": "kurogane",
+    "name": "Kurogane",
+    "title": "Lame de l'Éclipse",
+    "rarity": 5,
+    "element": "flame",
+    "role": "DPS",
+    "description": "Un sabreur solitaire maniant une flamme obsidienne capable de trancher les failles spirituelles.",
+    "quote": "Que les cendres révèlent la vérité de ton âme !",
+    "assets": {
+      "portrait": "/assets/characters/kurogane/full.png",
+      "full": "/assets/characters/kurogane/full.png",
+      "sprite": "/assets/characters/kurogane/full.png"
+    },
+    "baseStats": {
+      "hp": 1950,
+      "atk": 455,
+      "def": 220,
+      "spd": 124,
+      "critRate": 22,
+      "critDmg": 175
+    },
+    "growthPerLevel": {
+      "hp": 68,
+      "atk": 19.5,
+      "def": 8.4,
+      "spd": 0.65
+    },
+    "skills": [
+      {
+        "id": "kurogane_basic",
+        "name": "Entaille Incandescente",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.2,
+        "hits": 2,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.5,
+          "duration": 2,
+          "value": 0.08
+        },
+        "description": "Double entaille enflammée (2×60% ATQ) avec 50% de chances de Brûlure (2 tours) et +30% d'énergie."
+      },
+      {
+        "id": "kurogane_s1",
+        "name": "Croc du Brasier",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.15,
+        "ignoreDefPct": 20,
+        "extraBreakPower": 1,
+        "cooldown": 2,
+        "energyGain": 35,
+        "vfx": "burst_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.09
+        },
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "burn"
+          ],
+          "mult": 0.35,
+          "label": "🔥 DÉTONATION +35%"
+        },
+        "description": "Frappe explosive perçant 20% de DÉF (215% ATQ, +1 Brise-Garde), Brûlure garantie (2 tours) et +35% de dégâts si la cible brûle déjà."
+      },
+      {
+        "id": "kurogane_s2",
+        "name": "Vague Écarlate",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.65,
+        "cooldown": 3,
+        "energyGain": 38,
+        "vfx": "wave_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.75,
+          "duration": 2,
+          "value": 0.08
+        },
+        "selfBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.3
+          },
+          {
+            "type": "crit_up",
+            "duration": 2,
+            "value": 20
+          }
+        ],
+        "description": "Déferlante incendiaire sur tous les ennemis (165% ATQ, 75% Brûlure) et confère +30% ATQ et +20% Taux Crit à Kurogane (2 tours)."
+      }
+    ],
+    "ultimate": {
+      "id": "kurogane_ult",
+      "name": "ÉCLIPSE : CENDRES ÉTERNELLES",
+      "target": "all_enemies",
+      "multiplier": 2.95,
+      "vfx": "ult_flame",
+      "statusEffect": {
+        "type": "burn",
+        "chance": 1,
+        "duration": 3,
+        "value": 0.1
+      },
+      "cutInText": "DÉVORE TOUT, LAME DE L'ÉCLIPSE !",
+      "jpLine": "全てを喰らい尽くせ！蝕の刃……永遠の灰塵！",
+      "voiceFile": "/assets/audio/voices/kurogane_ult.mp3",
+      "description": "Enchaînement de coups d'épée renforcés par l'Éclipse (295% ATQ). Brûlure garantie."
+    }
+  },
+  {
+    "id": "seraphina",
+    "name": "Séraphina",
+    "title": "Oratrice Astrale",
+    "rarity": 5,
+    "element": "light",
+    "role": "Soutien",
+    "description": "Gardienne des anneaux célestes qui purifie les blessures et déchaîne la lumière stellaire.",
+    "quote": "Sous la grâce des astres, nulle ombre ne survit.",
+    "assets": {
+      "portrait": "/assets/characters/seraphina/full.png",
+      "full": "/assets/characters/seraphina/full.png",
+      "sprite": "/assets/characters/seraphina/full.png"
+    },
+    "baseStats": {
+      "hp": 2180,
+      "atk": 385,
+      "def": 255,
+      "spd": 126,
+      "critRate": 18,
+      "critDmg": 165
+    },
+    "growthPerLevel": {
+      "hp": 76,
+      "atk": 15.8,
+      "def": 9.6,
+      "spd": 0.65
+    },
+    "passive": {
+      "id": "sera_passive",
+      "name": "Gardienne du Firmament",
+      "cooldown": 0,
+      "description": "Tant que Séraphina est en vie, les alliés protégés par un bouclier ou un buff de Séraphina subissent 12 % de dégâts en moins. La première fois qu'un allié tombe sous 30 % PV durant le combat, déclenche automatiquement un soin d'urgence égal à 20 % des PV max de Séraphina (1 déclenchement par combat par allié)."
+    },
+    "skills": [
+      {
+        "id": "sera_basic",
+        "name": "Éclat Solaire",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.15,
+        "healPercent": 0.06,
+        "energyGrantLowestAlly": 10,
+        "cooldown": 0,
+        "energyGain": 32,
+        "vfx": "beam_light",
+        "description": "Rayon solaire (115% ATQ) qui soigne légèrement toute l'équipe (6% PV max) et recharge +10% d'Ultime à l'allié le plus bas en énergie."
+      },
+      {
+        "id": "sera_s1",
+        "name": "Voile de l'Astrolabe",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cleanseAllAllies": true,
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.18
+        },
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "shield_light",
+        "description": "Dissipe 1 malus sur tous les alliés et applique à chacun un Bouclier équivalent à 18 % des PV max de Séraphina pendant 2 tours."
+      },
+      {
+        "id": "sera_s2",
+        "name": "Jugement Prismatique",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.65,
+        "cooldown": 3,
+        "energyGain": 34,
+        "vfx": "beam_light",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.3
+        },
+        "allyBuff": {
+          "type": "shield",
+          "duration": 2,
+          "value": 0.14
+        },
+        "description": "Rayonnement astral sur tous les ennemis (165% ATQ), réduit leur DÉF de 30% (garanti, 2 tours) et déploie un Bouclier sacré (14% PV max) sur l'équipe."
+      }
+    ],
+    "ultimate": {
+      "id": "sera_ult",
+      "name": "BÉNÉDICTION DE L'ÉTOILE POLAIRE",
+      "target": "all_allies",
+      "multiplier": 0,
+      "healPercent": 0.45,
+      "allyBuffs": [
+        {
+          "type": "atk_up",
+          "duration": 2,
+          "value": 0.25
+        },
+        {
+          "type": "spd_up",
+          "duration": 2,
+          "value": 0.2
+        }
+      ],
+      "autoReviveLowestAlly": {
+        "duration": 3,
+        "reviveHpPercent": 0.3
+      },
+      "vfx": "ult_light",
+      "cutInText": "SOUS LA BÉNÉDICTION DE L'ÉTOILE POLAIRE, NUL NE TOMBERA !",
+      "jpLine": "北極星の祝福よ、今ここに！永遠の光輝！",
+      "voiceFile": "/assets/audio/voices/seraphina_ult.mp3",
+      "description": "Soigne toute l'équipe de 45 % des PV max de chaque allié, applique +25 % ATQ et +20 % Vitesse (2 tours) à toute l'équipe, et confère Résurrection automatique (3 tours, revient avec 30 % PV max) à l'allié ayant le pourcentage de PV le plus bas."
+    }
+  },
+  {
+    "id": "raizen",
+    "name": "Raizen",
+    "title": "Faucheur du Néant",
+    "rarity": 5,
+    "element": "shadow",
+    "role": "Assassin",
+    "description": "Un spectre véloce aux doubles faux dimensionnelles spécialisé dans les coups critiques dévastateurs.",
+    "quote": "Le silence tombe avant même que ma lame ne t'effleure.",
+    "assets": {
+      "portrait": "/assets/characters/raizen/full.png",
+      "full": "/assets/characters/raizen/full.png",
+      "sprite": "/assets/characters/raizen/full.png"
+    },
+    "baseStats": {
+      "hp": 1780,
+      "atk": 495,
+      "def": 198,
+      "spd": 134,
+      "critRate": 30,
+      "critDmg": 190
+    },
+    "growthPerLevel": {
+      "hp": 62,
+      "atk": 21.5,
+      "def": 7.6,
+      "spd": 0.78
+    },
+    "skills": [
+      {
+        "id": "raizen_basic",
+        "name": "Double Moisson",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.25,
+        "hits": 2,
+        "bonusCritRate": 15,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_shadow",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.55,
+          "duration": 2,
+          "value": 0.08
+        },
+        "description": "Double coup de faux dimensionnelles (2×62% ATQ, +15% Taux Crit) avec 55% de chances d'infliger Saignement (2 tours)."
+      },
+      {
+        "id": "raizen_s1",
+        "name": "Fissure Nocturne",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.55,
+        "hits": 2,
+        "ignoreDefPct": 25,
+        "lifestealPct": 0.2,
+        "cooldown": 2,
+        "energyGain": 36,
+        "vfx": "burst_shadow",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.3
+        },
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "bleed",
+            "def_down"
+          ],
+          "mult": 0.35,
+          "label": "🩸 MOISSON +35%"
+        },
+        "description": "Exécution en 2 coups (255% ATQ, 25% ignore DÉF, 20% Vol de vie), brise l'armure (-30% DÉF garanti) et inflige +35% de dégâts sur cibles en Saignement ou DÉF-."
+      },
+      {
+        "id": "raizen_s2",
+        "name": "Danse des Ombres",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.7,
+        "hits": 2,
+        "actionGaugeBoost": 200,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_shadow",
+        "statusEffect": {
+          "type": "stun",
+          "chance": 0.55,
+          "duration": 1,
+          "value": 1
+        },
+        "selfBuffs": [
+          {
+            "type": "crit_up",
+            "duration": 2,
+            "value": 25
+          },
+          {
+            "type": "spd_up",
+            "duration": 2,
+            "value": 0.25
+          }
+        ],
+        "description": "Assaut fantomatique en 2 coups sur tous les ennemis (170% ATQ, 55% Étourdir), confère +25% Taux Crit, +25% VIT et +20% d'avance de tour."
+      }
+    ],
+    "ultimate": {
+      "id": "raizen_ult",
+      "name": "Faux du Désespoir",
+      "target": "single_enemy",
+      "multiplier": 4.1,
+      "vfx": "ult_shadow",
+      "statusEffect": {
+        "type": "def_down",
+        "chance": 1,
+        "duration": 3,
+        "value": 0.35
+      },
+      "cutInText": "QUE VOTRE ESPOIR S'ÉTEIGNE… FAUX DU DÉSESPOIR !",
+      "description": "Invoque la Faux du Désespoir du Néant qui tranche la réalité et inflige 410% ATQ sur une cible avec baisse de DÉF (-35%, 3 tours)."
+    }
+  },
+  {
+    "id": "raika",
+    "name": "Raika",
+    "title": "L'Impératrice du Dragon d'Orage",
+    "rarity": 5,
+    "element": "lightning",
+    "role": "Tank",
+    "description": "Héritière du Pacte de l'Orage, Raika commande un dragon d'Aether pur né des tempêtes astrales. Elle se tient toujours en première ligne : quiconque ose lever la main sur ses alliés goûte immédiatement à sa foudre.",
+    "quote": "Tu oses invoquer la Souveraine de l'Orage ? Très bien, Commandant. Place-toi derrière ma lance et regarde la tempête gronder.",
+    "assets": {
+      "portrait": "/assets/characters/raika/full.png",
+      "full": "/assets/characters/raika/full.png",
+      "sprite": "/assets/characters/raika/full.png"
+    },
+    "baseStats": {
+      "hp": 2680,
+      "atk": 240,
+      "def": 465,
+      "spd": 121,
+      "critRate": 20,
+      "critDmg": 168
+    },
+    "growthPerLevel": {
+      "hp": 92,
+      "atk": 8.5,
+      "def": 18.8,
+      "spd": 0.58
+    },
+    "skills": [
+      {
+        "id": "raika_basic",
+        "name": "Estoc Foudroyant",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.4,
+        "hits": 2,
+        "extraBreakPower": 1,
+        "scalesPureDef": true,
+        "cooldown": 0,
+        "energyGain": 30,
+        "dragonChargeGain": 1,
+        "statusEffect": {
+          "type": "electrocution",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.2
+        },
+        "vfx": "raika_thrust",
+        "description": "Double estoc draconique infligeant 140% de la DÉF (+1 Brise-Garde), applique Électrocution (-20% ATQ pendant 2 tours) et génère +1 Charge Draconique (max 5)."
+      },
+      {
+        "id": "raika_s1",
+        "name": "Égide du Dragon-Tonnerre",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.28,
+          "isPlasma": true
+        },
+        "regenFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.08
+        },
+        "selfTauntDuration": 2,
+        "dragonChargeGain": 1,
+        "selfBuff": {
+          "type": "def_up",
+          "duration": 2,
+          "value": 0.35
+        },
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "raika_aegis",
+        "description": "Déploie un Bouclier de Plasma (28% PV Max de Raika) et Régénération (8% PV Max/tour) sur toute l'équipe pendant 2 tours, active Provocation +35% DÉF et +1 Charge Draconique."
+      }
+    ],
+    "ultimate": {
+      "id": "raika_ult",
+      "name": "COURROUX DU DRAGON D'ORAGE",
+      "target": "all_enemies",
+      "multiplier": 2.2,
+      "scalesPureDef": true,
+      "consumeDragonCharges": true,
+      "shieldFromCasterMaxHp": {
+        "duration": 2,
+        "percent": 0.15,
+        "isPlasma": true
+      },
+      "vfx": "ult_raika",
+      "cutInText": "À genoux devant la tempête ! Courroux du Dragon d'Orage !",
+      "jpLine": "嵐の前に跪け！雷龍の逆鱗！",
+      "voiceFile": "/assets/audio/voices/seraphina_ult.mp3",
+      "description": "Consomme toutes les Charges Draconiques et inflige 220% de la DÉF (+25% par charge, jusqu'à 345% DÉF) à tous les ennemis. 50% de chances d'Étourdir (85% à 5 charges) pendant 1 tour et recharge un Bouclier de Plasma (15% PV Max de Raika, 2 tours) sur l'équipe."
+    },
+    "passive": {
+      "id": "raika_passive",
+      "name": "Souveraine de la Foudre",
+      "cooldown": 0,
+      "description": "Quand Raika subit une attaque ou qu'un allié sous Bouclier de Plasma est touché, Raika gagne +1 Charge Draconique et déclenche une Riposte de Foudre (90% DÉF, max 2/tour). Les alliés sous Bouclier de Plasma subissent -15% de dégâts."
+    }
+  },
+  {
+    "id": "vaelor",
+    "name": "Vaelor",
+    "title": "Le Séraphin Corrompu",
+    "rarity": 5,
+    "element": "light",
+    "role": "Tank offensif",
+    "isEventExclusive": true,
+    "description": "Ancien protecteur du Bastion Céleste consumé par une faille du Néant. Il encaisse les coups pour son escouade et convertit chaque impact en Courroux d'Aether.",
+    "quote": "Même brisée, ma lumière percera le Néant.",
+    "assets": {
+      "portrait": "/assets/characters/vaelor/full.png",
+      "full": "/assets/characters/vaelor/full.png",
+      "sprite": "/assets/characters/vaelor/full.png"
+    },
+    "baseStats": {
+      "hp": 2420,
+      "atk": 425,
+      "def": 325,
+      "spd": 120,
+      "critRate": 22,
+      "critDmg": 175
+    },
+    "growthPerLevel": {
+      "hp": 84,
+      "atk": 17.5,
+      "def": 12.8,
+      "spd": 0.6
+    },
+    "skills": [
+      {
+        "id": "vaelor_basic",
+        "name": "Estoc du Séraphin",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.2,
+        "defScaleRatio": 0.45,
+        "lifestealPct": 0.18,
+        "wrathGain": 1,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "beam_light",
+        "description": "Coup de lance lumineux (120% ATQ + 45% DÉF, 18% Vol de vie) qui génère +1 Courroux d'Aether et +30% d'énergie."
+      },
+      {
+        "id": "vaelor_s1",
+        "name": "Lance du Crépuscule",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 1.7,
+        "hits": 2,
+        "defScaleRatio": 1.3,
+        "ignoreDefPct": 20,
+        "extraBreakPower": 1,
+        "wrathGain": 1,
+        "cooldown": 2,
+        "energyGain": 36,
+        "vfx": "beam_light",
+        "selfBuff": {
+          "type": "shield",
+          "duration": 2,
+          "value": 0.28
+        },
+        "description": "Double frappe céleste (170% ATQ + 130% DÉF, 20% ignore DÉF, +1 Brise-Garde), confère un Bouclier personnel (28% PV max, 2 tours) et +1 Courroux d'Aether."
+      },
+      {
+        "id": "vaelor_s2",
+        "name": "Égide Brisée",
+        "type": "skill2",
+        "target": "all_allies",
+        "multiplier": 0,
+        "healPercent": 0.15,
+        "wrathGain": 1,
+        "cooldown": 3,
+        "energyGain": 38,
+        "vfx": "shield_aqua",
+        "selfBuff": {
+          "type": "guard_allies",
+          "duration": 2,
+          "value": 0.5
+        },
+        "allyBuffs": [
+          {
+            "type": "def_up",
+            "duration": 2,
+            "value": 0.3
+          },
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.2
+          }
+        ],
+        "description": "Protège l'équipe 2 tours (absorbe 50% des dégâts alliés), soigne l'équipe (15% PV max), confère +30% DÉF et +20% ATQ, et octroie +1 Courroux d'Aether immédiat (+1 par coup encaissé)."
+      }
+    ],
+    "ultimate": {
+      "id": "vaelor_ult",
+      "name": "JUGEMENT DE L'AILE DÉCHUE",
+      "target": "all_enemies",
+      "multiplier": 2.45,
+      "healPercent": 0.3,
+      "vfx": "ult_vaelor",
+      "cutInText": "MÊME BRISÉE, MA LUMIÈRE PERCERA LE NÉANT !",
+      "jpLine": "堕ちた翼の裁きを受けよ！虚無と光よ、全てを貫け！",
+      "voiceFile": "/assets/audio/voices/vaelor_ult.mp3",
+      "description": "Consomme tous les cumuls de Courroux d'Aether (+35% dégâts & +4% soin/cumul) pour déchaîner une pluie de lances de lumière et du Néant sur tous les ennemis et soigner l'équipe."
+    }
+  },
+  {
+    "id": "drakhar",
+    "name": "Drakhar",
+    "title": "L'Écaille d'Obsidienne",
+    "rarity": 5,
+    "element": "earth",
+    "role": "DPS résistant",
+    "description": "Guerrier draconien à mains nues revêtu d'écailles d'obsidienne volcanique. Plus il encaisse de coups, plus sa Défense devient impénétrable — convertissant sa cuirasse en ondes telluriques dévastatrices.",
+    "quote": "Les lames se brisent sur mes écailles. La terre entière plie sous mes poings.",
+    "assets": {
+      "portrait": "/assets/characters/drakhar/full.png",
+      "full": "/assets/characters/drakhar/full.png",
+      "sprite": "/assets/characters/drakhar/full.png"
+    },
+    "baseStats": {
+      "hp": 2560,
+      "atk": 295,
+      "def": 490,
+      "spd": 118,
+      "critRate": 22,
+      "critDmg": 172
+    },
+    "growthPerLevel": {
+      "hp": 88,
+      "atk": 10.5,
+      "def": 20.2,
+      "spd": 0.55
+    },
+    "passive": {
+      "id": "drakhar_passive",
+      "name": "Cuirasse d'Obsidienne",
+      "cooldown": 0,
+      "description": "Tant que Drakhar possède un Bouclier actif, ses attaques ignorent 25 % de la Défense ennemie et il gagne +15 % de Taux Critique. Chaque fois que Drakhar subit une attaque, sa Défense augmente de +5 % pour le reste du combat (cumulable jusqu'à 5 fois, +25 % max)."
+    },
+    "skills": [
+      {
+        "id": "drakhar_basic",
+        "name": "Poing d'Obsidienne",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.25,
+        "scalesPureDef": true,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_earth",
+        "description": "Frappe draconienne à mains nues infligeant des dégâts de Terre égaux à 125 % de la Défense de Drakhar (+30 % d'énergie)."
+      },
+      {
+        "id": "drakhar_s1",
+        "name": "Brise-Faille",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 1.8,
+        "scalesPureDef": true,
+        "extraBreakPower": 1,
+        "selfShieldPct": 0.15,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "burst_earth",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.3
+        },
+        "description": "Frappe violemment un ennemi à mains nues avec une onde tellurique infligeant 180 % de la Défense de Drakhar en dégâts de Terre, applique Brise-Armure (-30 % DÉF, 2 tours) et octroie à Drakhar un Bouclier égal à 15 % de ses PV max (2 tours)."
+      }
+    ],
+    "ultimate": {
+      "id": "drakhar_ult",
+      "name": "FUREUR TECTONIQUE",
+      "target": "all_enemies",
+      "multiplier": 2.6,
+      "scalesPureDef": true,
+      "shieldBonusDmgPct": 0.3,
+      "vfx": "ult_earth",
+      "statusEffect": {
+        "type": "stun",
+        "chance": 0.5,
+        "duration": 1,
+        "value": 1
+      },
+      "cutInText": "QUE LA CROÛTE TERRESTRE SE BRISE… FUREUR TECTONIQUE !",
+      "jpLine": "大地よ砕けろ……黒曜の覇撃、テクトニック・フューリー！",
+      "voiceFile": "/assets/audio/voices/kurogane_ult.mp3",
+      "description": "Inflige des dégâts de Terre en zone égaux à 260 % de la Défense de Drakhar avec 50 % de chances d'Étourdir chaque cible (1 tour). Bonus : +30 % de dégâts si Drakhar possède un Bouclier actif."
+    }
+  },
+  {
+    "id": "mareva",
+    "name": "Maréva",
+    "title": "Souveraine des Océans",
+    "rarity": 5,
+    "element": "aqua",
+    "role": "DPS",
+    "weapon": "Trident des Marées",
+    "description": "Reine d'un royaume englouti par les failles, Maréva commande aux courants et soulève des vagues capables d'emporter des armées entières.",
+    "quote": "L'océan n'oublie rien… et il finit toujours par reprendre ce qui lui appartient.",
+    "assets": {
+      "portrait": "/assets/characters/mareva/full.png",
+      "full": "/assets/characters/mareva/full.png",
+      "sprite": "/assets/characters/mareva/full.png"
+    },
+    "baseStats": {
+      "hp": 2010,
+      "atk": 448,
+      "def": 226,
+      "spd": 123,
+      "critRate": 21,
+      "critDmg": 172
+    },
+    "growthPerLevel": {
+      "hp": 70,
+      "atk": 19.2,
+      "def": 8.6,
+      "spd": 0.65
+    },
+    "skills": [
+      {
+        "id": "mareva_basic",
+        "name": "Estoc des Marées",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.2,
+        "hits": 2,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_aqua",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.5,
+          "duration": 2,
+          "value": 0.15
+        },
+        "description": "Double estoc au trident (2×60% ATQ) avec 50% de chances de réduire la DÉF de 15% (2 tours) et +30% d'énergie."
+      },
+      {
+        "id": "mareva_s1",
+        "name": "Trident Abyssal",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.2,
+        "lifestealPct": 0.2,
+        "extraBreakPower": 1,
+        "cooldown": 2,
+        "energyGain": 35,
+        "vfx": "burst_aqua",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.25
+        },
+        "description": "Frappe perçante venue des profondeurs (220% ATQ, 20% Vol de vie, +1 Brise-Garde) qui réduit la DÉF de la cible de 25% (garanti, 2 tours)."
+      },
+      {
+        "id": "mareva_s2",
+        "name": "Courant Souverain",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.65,
+        "cooldown": 3,
+        "energyGain": 37,
+        "vfx": "wave_aqua",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        },
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "def_down"
+          ],
+          "mult": 0.3,
+          "label": "🌊 SUBMERSION +30%"
+        },
+        "selfBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.25
+          }
+        ],
+        "description": "Déferlante sur tous les ennemis (165% ATQ, 70% de DÉF -20%), +30% de dégâts contre les cibles déjà sous DÉF-, et confère +25% ATQ à Maréva (2 tours)."
+      }
+    ],
+    "ultimate": {
+      "id": "mareva_ult",
+      "name": "DÉLUGE ORIGINEL",
+      "target": "all_enemies",
+      "multiplier": 2.9,
+      "healPercent": 0.12,
+      "vfx": "ult_aqua",
+      "statusEffect": {
+        "type": "def_down",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.3
+      },
+      "cutInText": "QUE L'OCÉAN REPRENNE SES DROITS… DÉLUGE ORIGINEL !",
+      "jpLine": "大海よ、すべてを呑み込め！原初の大海嘯！",
+      "voiceFile": "/assets/audio/voices/mareva_ult.mp3",
+      "description": "Une vague titanesque s'abat sur tous les ennemis (290% ATQ), réduit leur DÉF de 30% (garanti, 2 tours) et soigne toute l'équipe de 12% de ses PV max."
+    }
+  },
+  {
+    "id": "eirik",
+    "name": "Eirik",
+    "title": "Prince de l'Aurore",
+    "rarity": 5,
+    "element": "ice",
+    "role": "DPS",
+    "weapon": "Lame d'Aurore Cristalline",
+    "description": "Prince exilé du Grand Nord, Eirik manie une lame de glace si pure que la lumière s'y brise en aurores. Ses ennemis ne sentent le froid qu'une fois le combat terminé.",
+    "quote": "Regardez bien le ciel. C'est la dernière aurore que vous verrez.",
+    "assets": {
+      "portrait": "/assets/characters/eirik/full.png",
+      "full": "/assets/characters/eirik/full.png",
+      "sprite": "/assets/characters/eirik/full.png"
+    },
+    "baseStats": {
+      "hp": 1790,
+      "atk": 505,
+      "def": 194,
+      "spd": 129,
+      "critRate": 28,
+      "critDmg": 195
+    },
+    "growthPerLevel": {
+      "hp": 62,
+      "atk": 22,
+      "def": 7.5,
+      "spd": 0.72
+    },
+    "skills": [
+      {
+        "id": "eirik_basic",
+        "name": "Fil de Givre",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.28,
+        "hits": 2,
+        "bonusCritRate": 10,
+        "appliesFrostbite": true,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_aqua",
+        "description": "Deux coups d'épée glacés (2×64% ATQ, +10% Taux Crit) qui appliquent Gelure : l'ennemi ralentit, et gèle au bout de 3 cumuls."
+      },
+      {
+        "id": "eirik_s1",
+        "name": "Éclat Polaire",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.6,
+        "ignoreDefPct": 20,
+        "extraBreakPower": 1,
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "frozen",
+            "frostbite"
+          ],
+          "mult": 0.4,
+          "label": "❄️ BRISE-GLACE +40%"
+        },
+        "cooldown": 2,
+        "energyGain": 36,
+        "vfx": "burst_aqua",
+        "description": "Estoc foudroyant (260% ATQ, ignore 20% de la DÉF, +1 Brise-Garde) qui inflige +40% de dégâts aux ennemis gelés ou sous Gelure."
+      },
+      {
+        "id": "eirik_s2",
+        "name": "Valse des Aurores",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.78,
+        "appliesFrostbite": true,
+        "selfBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.3
+          }
+        ],
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_aqua",
+        "description": "Une danse de lames balaie tous les ennemis (178% ATQ), applique Gelure et confère +30% ATQ à Eirik (2 tours)."
+      }
+    ],
+    "ultimate": {
+      "id": "eirik_ult",
+      "name": "DERNIÈRE AURORE",
+      "target": "single_enemy",
+      "multiplier": 4.2,
+      "bonusCritRate": 15,
+      "bonusCritDmg": 30,
+      "vfx": "ult_aqua",
+      "cutInText": "CONTEMPLEZ LE CIEL… DERNIÈRE AURORE !",
+      "jpLine": "空を仰げ……これが最後の極光だ！",
+      "voiceFile": "/assets/audio/voices/eirik_ult.mp3",
+      "description": "Un seul coup d'épée fend le ciel et la glace (420% ATQ, +15% Taux Crit, +30% Dégâts Crit). Inflige +40% de dégâts si la cible est gelée ou sous Gelure."
+    }
+  },
+  {
+    "id": "elio",
+    "name": "Elio",
+    "title": "Le Sonneur Aveugle",
+    "rarity": 5,
+    "element": "wind",
+    "role": "Contrôle",
+    "weapon": "Trompe en Os de Dragon",
+    "description": "Musicien aveugle aux pieds nus, Elio souffle dans une trompe plus grande que lui, et le vent lui obéit. Elle est taillée dans l'os d'un dragon mort… et certains soirs, le dragon répond.",
+    "quote": "Chut… écoutez. Le vent vient de dire votre nom.",
+    "assets": {
+      "portrait": "/assets/characters/elio/full.png",
+      "full": "/assets/characters/elio/full.png",
+      "sprite": "/assets/characters/elio/full.png"
+    },
+    "baseStats": {
+      "hp": 1980,
+      "atk": 432,
+      "def": 224,
+      "spd": 130,
+      "critRate": 16,
+      "critDmg": 162
+    },
+    "growthPerLevel": {
+      "hp": 68,
+      "atk": 18.0,
+      "def": 8.5,
+      "spd": 0.72
+    },
+    "skills": [
+      {
+        "id": "elio_basic",
+        "name": "Note Perdue",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.18,
+        "hits": 2,
+        "cooldown": 0,
+        "energyGain": 31,
+        "vfx": "slash_wind",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.15
+        },
+        "description": "Deux notes coupantes (2×59 % ATQ), avec 60 % de chances de baisser la VIT de l'ennemi de 15 % (2 tours)."
+      },
+      {
+        "id": "elio_s1",
+        "name": "Berceuse des Cimes",
+        "type": "skill1",
+        "target": "two_enemies",
+        "multiplier": 1.7,
+        "actionGaugeCut": 250,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "burst_wind",
+        "statusEffect": {
+          "type": "stun",
+          "chance": 0.55,
+          "duration": 1,
+          "value": 1
+        },
+        "description": "Une berceuse sur deux ennemis (170 % ATQ) : 55 % de chances de les Étourdir (1 tour), et leur prochain tour arrive plus tard. Un boss ne s'endort pas, mais son tour est retardé."
+      },
+      {
+        "id": "elio_s2",
+        "name": "Contretemps",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.45,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_wind",
+        "statusEffect": {
+          "type": "spd_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.25
+        },
+        "allyBuffs": [
+          {
+            "type": "spd_up",
+            "duration": 2,
+            "value": 0.2
+          }
+        ],
+        "description": "Elio change le rythme du combat : dégâts à tous les ennemis (145 % ATQ) et VIT -25 % (2 tours). Toute l'équipe gagne +20 % VIT pendant 2 tours."
+      }
+    ],
+    "ultimate": {
+      "id": "elio_ult",
+      "name": "REQUIEM DU DRAGON",
+      "target": "all_enemies",
+      "multiplier": 2.75,
+      "actionGaugeCut": 500,
+      "vfx": "ult_wind",
+      "statusEffect": {
+        "type": "stun",
+        "chance": 1,
+        "duration": 1,
+        "value": 1
+      },
+      "cutInText": "RÉVEILLE-TOI… ET DÉVORE-LES.",
+      "jpLine": "目を覚ませ……そして、喰らい尽くせ。",
+      "voiceFile": "/assets/audio/voices/kaede_ult.mp3",
+      "description": "Elio réveille le dragon qui dort dans sa trompe. Son souffle balaie tous les ennemis (275 % ATQ) : ils sont Étourdis à coup sûr (1 tour) et leur prochain tour arrive bien plus tard. Un boss résiste à l'étourdissement, mais son tour est retardé."
+    }
+  },
+  {
+    "id": "kaede",
+    "name": "Kaede",
+    "title": "Lame Zéphyr",
+    "rarity": 4,
+    "element": "wind",
+    "role": "Assassin",
+    "description": "Éclaireuse d'élite dont la vitesse fulgurante permet d'enchaîner les assauts avant l'ennemi.",
+    "quote": "Le vent ne prévient jamais avant de trancher !",
+    "assets": {
+      "portrait": "/assets/characters/kaede/full.png",
+      "full": "/assets/characters/kaede/full.png",
+      "sprite": "/assets/characters/kaede/full.png"
+    },
+    "baseStats": {
+      "hp": 1240,
+      "atk": 275,
+      "def": 138,
+      "spd": 122,
+      "critRate": 18,
+      "critDmg": 155
+    },
+    "growthPerLevel": {
+      "hp": 40,
+      "atk": 11.2,
+      "def": 4.8,
+      "spd": 0.55
+    },
+    "skills": [
+      {
+        "id": "kaede_basic",
+        "name": "Dagues de Bourrasque",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.18,
+        "hits": 2,
+        "bonusCritRate": 15,
+        "actionGaugeBoost": 150,
+        "cooldown": 0,
+        "energyGain": 32,
+        "vfx": "slash_wind",
+        "description": "Double attaque vive à la dague (2×59% ATQ, +15% Taux Crit) qui accélère le prochain tour de Kaede (+15% Hâte) et génère +32% d'énergie."
+      },
+      {
+        "id": "kaede_s1",
+        "name": "Tourbillon Émeraude",
+        "type": "skill1",
+        "target": "all_enemies",
+        "multiplier": 1.55,
+        "hits": 2,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "wave_wind",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.75,
+          "duration": 2,
+          "value": 0.08
+        },
+        "allyBuff": {
+          "type": "spd_up",
+          "duration": 2,
+          "value": 0.2
+        },
+        "description": "Cyclone en 2 coups sur tous les ennemis (155% ATQ, 75% Saignement) qui augmente la Vitesse de toute l'équipe de +20% (2 tours)."
+      },
+      {
+        "id": "kaede_s2",
+        "name": "Pas de l'Ouragan",
+        "type": "skill2",
+        "target": "single_enemy",
+        "multiplier": 2.2,
+        "hits": 3,
+        "bonusCritRate": 25,
+        "actionGaugeBoost": 200,
+        "cooldown": 3,
+        "energyGain": 38,
+        "vfx": "burst_wind",
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "bleed"
+          ],
+          "mult": 0.35,
+          "label": "🌪️ RAFALE +35%"
+        },
+        "selfBuffs": [
+          {
+            "type": "spd_up",
+            "duration": 2,
+            "value": 0.35
+          },
+          {
+            "type": "crit_up",
+            "duration": 2,
+            "value": 25
+          }
+        ],
+        "description": "Rafale éclair en 3 coups (220% ATQ, +25% Crit, +35% dégâts si la cible saigne), confère +35% VIT, +25% Taux Crit et +20% d'avance de tour."
+      }
+    ],
+    "ultimate": {
+      "id": "kaede_ult",
+      "name": "TEMPÊTE DES MILLE LAMES",
+      "target": "all_enemies",
+      "multiplier": 2.45,
+      "vfx": "ult_wind",
+      "cutInText": "DÉCHIRE LE CIEL, CYCLONE ÉMERAUDE !",
+      "jpLine": "空を切り裂け！翠玉の嵐、千刃乱舞！",
+      "voiceFile": "/assets/audio/voices/kaede_ult.mp3",
+      "description": "Déchaîne une tornade tranchante sur tous les ennemis (245% ATQ)."
+    }
+  },
+  {
+    "id": "mei",
+    "name": "Mei",
+    "title": "L'Ingénieure d'Aether",
+    "rarity": 4,
+    "element": "wind",
+    "role": "Soutien",
+    "description": "Prodige autodidacte des secteurs inférieurs, Mei répare tout ce que l'Aether brise — machines, armures et alliés — grâce à ses deux drones médicaux faits maison.",
+    "quote": "Besoin d'un coup de boost ou d'une réparation d'urgence ? Mes drones sont déjà en orbite, Commandant !",
+    "assets": {
+      "portrait": "/assets/characters/mei/full.png",
+      "full": "/assets/characters/mei/full.png",
+      "sprite": "/assets/characters/mei/full.png"
+    },
+    "baseStats": {
+      "hp": 1740,
+      "atk": 195,
+      "def": 172,
+      "spd": 124,
+      "critRate": 10,
+      "critDmg": 145
+    },
+    "growthPerLevel": {
+      "hp": 58,
+      "atk": 7.6,
+      "def": 6.2,
+      "spd": 0.58
+    },
+    "skills": [
+      {
+        "id": "mei_basic",
+        "name": "Impulsion de Calibrage",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.15,
+        "cooldown": 0,
+        "energyGain": 30,
+        "energyGrantLowestAlly": 15,
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.65,
+          "duration": 2,
+          "value": 0.2
+        },
+        "vfx": "mei_pulse",
+        "description": "Tir de calibrage (115% ATQ, 65% DÉF -20% pendant 2 tours) qui recharge +15% de jauge d'Ultime à l'allié vivant ayant la jauge la plus basse."
+      },
+      {
+        "id": "mei_s1",
+        "name": "Protocole Nano-Soin",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "healFromCasterMaxHp": 0.24,
+        "regenFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.1
+        },
+        "cleanseLowestAlly": true,
+        "allyEnergyGrant": 10,
+        "allyBuff": {
+          "type": "def_up",
+          "duration": 2,
+          "value": 0.2
+        },
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "mei_nanocare",
+        "description": "Soigne toute l'équipe (24% PV Max de Mei), applique Régénération (10%/tour) et +20% DÉF pendant 2 tours, purifie 1 malus sur l'allié le plus affaibli et recharge +10% d'Ultime à l'équipe."
+      }
+    ],
+    "ultimate": {
+      "id": "mei_ult",
+      "name": "SURCHARGE D'AETHER : DÔME DE VIE",
+      "target": "all_allies",
+      "multiplier": 0,
+      "healFromCasterMaxHp": 0.3,
+      "energyGrantOtherAllies": 25,
+      "allyBuff": {
+        "type": "atk_up",
+        "duration": 2,
+        "value": 0.2
+      },
+      "vfx": "ult_mei",
+      "cutInText": "Surcharge à 120 % ! Déploiement du Dôme de Vie !",
+      "jpLine": "エーテル過負荷120％！ライフドーム展開！",
+      "voiceFile": "/assets/audio/voices/yuna_ult.mp3",
+      "description": "Restaure 30% des PV Max de Mei à tous les alliés vivants, confère +25% de jauge d'Ultime aux autres alliés et augmente l'ATQ de toute l'équipe de +20% pendant 2 tours."
+    },
+    "passive": {
+      "id": "mei_passive",
+      "name": "Drone de Secours",
+      "cooldown": 2,
+      "description": "Recharge interne : 2 tours. Lorsqu'un allié tombe sous 40% de ses PV après une attaque ennemie, un drone lui octroie automatiquement un Bouclier d'Aether égal à 12% des PV Max de Mei (2 tours)."
+    }
+  },
+  {
+    "id": "odin",
+    "name": "Odin",
+    "title": "Le Rempart de Basalte",
+    "rarity": 4,
+    "element": "earth",
+    "role": "Tank",
+    "description": "Vétéran inébranlable forgé dans les failles telluriques, Odin encaisse la foudre des plus terribles tyrans derrière son pavois runique de basalte.",
+    "quote": "Derrière mon pavois de basalte, même la foudre d'un dieu ne passera pas.",
+    "assets": {
+      "portrait": "/assets/heroes/odin.png",
+      "full": "/assets/heroes/odin.png",
+      "sprite": "/assets/heroes/odin.png"
+    },
+    "baseStats": {
+      "hp": 1880,
+      "atk": 215,
+      "def": 252,
+      "spd": 104,
+      "critRate": 10,
+      "critDmg": 145
+    },
+    "growthPerLevel": {
+      "hp": 64,
+      "atk": 8,
+      "def": 9.8,
+      "spd": 0.36
+    },
+    "skills": [
+      {
+        "id": "odin_basic",
+        "name": "Frappe de Granit",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.15,
+        "defScaleRatio": 0.45,
+        "extraBreakPower": 1,
+        "selfShieldPct": 0.1,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_earth",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.2
+        },
+        "description": "Frappe sismique au marteau (115% ATQ + 45% DÉF, +1 Brise-Garde), 70% de chances de DÉF -20% (2 tours) et octroie un Bouclier personnel (10% PV max)."
+      },
+      {
+        "id": "odin_s1",
+        "name": "Provocation Minérale",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "selfTauntDuration": 2,
+        "selfHealPct": 0.18,
+        "selfBuffs": [
+          {
+            "type": "def_up",
+            "duration": 2,
+            "value": 0.4
+          },
+          {
+            "type": "dmg_reduce",
+            "duration": 2,
+            "value": 0.2
+          }
+        ],
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "shield_earth",
+        "description": "Active Provocation (2 tours), soigne Odin de 18% de ses PV max, augmente sa DÉF de +40% et réduit les dégâts qu'il subit de 20% pendant 2 tours."
+      },
+      {
+        "id": "odin_s2",
+        "name": "Peau de Basalte",
+        "type": "skill2",
+        "target": "all_allies",
+        "multiplier": 0,
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.3
+        },
+        "allyBuff": {
+          "type": "def_up",
+          "duration": 2,
+          "value": 0.25
+        },
+        "cleanseLowestAlly": true,
+        "cooldown": 3,
+        "energyGain": 34,
+        "vfx": "shield_earth",
+        "description": "Enveloppe toute l'équipe d'un Bouclier de basalte (30% des PV Max d'Odin) et +25% DÉF pendant 2 tours, et purifie 1 malus sur l'allié le plus affaibli."
+      }
+    ],
+    "ultimate": {
+      "id": "odin_ult",
+      "name": "ÉGIDE TELLURIQUE",
+      "target": "all_enemies",
+      "multiplier": 2.15,
+      "defScaleRatio": 0.35,
+      "allyBuff": {
+        "type": "dmg_reduce",
+        "duration": 2,
+        "value": 0.25
+      },
+      "vfx": "ult_earth",
+      "cutInText": "LA TERRE SE LÈVE ! ÉGIDE TELLURIQUE !",
+      "jpLine": "大地よ目覚めよ！玄武の守護壁！",
+      "voiceFile": "/assets/audio/voices/tetsuo_ult.mp3",
+      "description": "Déchaîne une onde sismique de zone (dégâts Terre : 215% ATQ + 35% DÉF) et réduit de 25% les dégâts subis par toute l'équipe pendant 2 tours."
+    }
+  },
+  {
+    "id": "naya",
+    "name": "Naya",
+    "title": "L'Étincelle Furtive",
+    "rarity": 4,
+    "element": "lightning",
+    "role": "DPS rapide",
+    "description": "Éclaireuse agile armée de doubles chakrams électriques, Naya foudroie les lignes ennemies avant même qu'elles ne puissent réagir et fracture leur défense sous des arcs de haute tension.",
+    "quote": "Trop lent ! Tu n'as même pas vu l'éclair passer, Commandant !",
+    "assets": {
+      "portrait": "/assets/heroes/naya.png",
+      "full": "/assets/heroes/naya.png",
+      "sprite": "/assets/heroes/naya.png"
+    },
+    "baseStats": {
+      "hp": 1340,
+      "atk": 328,
+      "def": 146,
+      "spd": 132,
+      "critRate": 22,
+      "critDmg": 162
+    },
+    "growthPerLevel": {
+      "hp": 44,
+      "atk": 13.4,
+      "def": 5.4,
+      "spd": 0.65
+    },
+    "skills": [
+      {
+        "id": "naya_basic",
+        "name": "Entaille Statique",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.2,
+        "hits": 2,
+        "actionGaugeBoost": 120,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_lightning",
+        "statusEffect": {
+          "type": "electrocution",
+          "chance": 0.55,
+          "duration": 2,
+          "value": 0.15
+        },
+        "description": "Double taillade aux chakrams électriques (2×60% ATQ Foudre), 55% Électrocution (-15% ATQ) et +12% d'avance de tour."
+      },
+      {
+        "id": "naya_s1",
+        "name": "Arc Fulgurant",
+        "type": "skill1",
+        "target": "two_enemies",
+        "multiplier": 1.8,
+        "hits": 2,
+        "cooldown": 2,
+        "energyGain": 35,
+        "vfx": "burst_lightning",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.3
+        },
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "electrocution",
+            "paralysis"
+          ],
+          "mult": 0.3,
+          "label": "⚡ SURTENSION +30%"
+        },
+        "description": "Arc électrique en 2 coups frappant 2 ennemis (180% ATQ Foudre), applique DÉF -30% (garanti) et +30% de dégâts sur cibles électrocutées ou paralysées."
+      },
+      {
+        "id": "naya_s2",
+        "name": "Pas Électrique",
+        "type": "skill2",
+        "target": "single_enemy",
+        "multiplier": 1.5,
+        "bonusCritRate": 25,
+        "actionGaugeBoost": 250,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "burst_lightning",
+        "selfBuffs": [
+          {
+            "type": "spd_up",
+            "duration": 2,
+            "value": 0.32
+          },
+          {
+            "type": "crit_up",
+            "duration": 2,
+            "value": 35
+          },
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.2
+          }
+        ],
+        "description": "Frappe éclair instantanée (150% ATQ, +25% Crit) tout en surchargeant Naya : +32% VIT, +35% Taux Crit, +20% ATQ (2 tours) et +25% d'avance de tour."
+      }
+    ],
+    "ultimate": {
+      "id": "naya_ult",
+      "name": "SURCHARGE ÉCLAIR",
+      "target": "single_enemy",
+      "multiplier": 3.15,
+      "bonusCritRate": 30,
+      "bonusCritDmg": 65,
+      "vfx": "ult_lightning",
+      "cutInText": "PLUS VITE QUE LA FOUDRE ! SURCHARGE ÉCLAIR !",
+      "jpLine": "稲妻よりも速く！ライトニング・オーバードライブ！",
+      "voiceFile": "/assets/audio/voices/kaede_ult.mp3",
+      "description": "Déchaîne une rafale électrique ultra-rapide sur une cible unique (315% ATQ Foudre) avec +30% de Chances de Critique et +65% de Dégâts Critiques bonus."
+    }
+  },
+  {
+    "id": "akira",
+    "name": "Akira",
+    "title": "Poing de Magma",
+    "rarity": 4,
+    "element": "flame",
+    "role": "DPS",
+    "description": "Combattant fougueux aux gantelets volcaniques capable de briser n'importe quelle garde.",
+    "quote": "Mon sang bout déjà ! Allez, montre-moi ce que tu vaux !",
+    "assets": {
+      "portrait": "/assets/characters/akira/full.png",
+      "full": "/assets/characters/akira/full.png",
+      "sprite": "/assets/characters/akira/full.png"
+    },
+    "baseStats": {
+      "hp": 1360,
+      "atk": 295,
+      "def": 152,
+      "spd": 110,
+      "critRate": 16,
+      "critDmg": 155
+    },
+    "growthPerLevel": {
+      "hp": 44,
+      "atk": 11.8,
+      "def": 5.2,
+      "spd": 0.42
+    },
+    "skills": [
+      {
+        "id": "akira_basic",
+        "name": "Uppercut Ardent",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.22,
+        "extraBreakPower": 1,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "burst_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.55,
+          "duration": 2,
+          "value": 0.08
+        },
+        "description": "Uppercut volcanique (122% ATQ, +1 Brise-Garde) avec 55% de chances d'appliquer Brûlure (2 tours)."
+      },
+      {
+        "id": "akira_s1",
+        "name": "Brise-Cratère",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.3,
+        "ignoreDefPct": 25,
+        "extraBreakPower": 2,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "burst_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.09
+        },
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "burn"
+          ],
+          "mult": 0.35,
+          "label": "💥 MAGMA +35%"
+        },
+        "description": "Frappe sismique dévastatrice (230% ATQ, 25% ignore DÉF, +2 Brise-Garde), Brûlure garantie et +35% de dégâts sur cible brûlée."
+      },
+      {
+        "id": "akira_s2",
+        "name": "Fureur Volcanique",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.65,
+        "selfShieldPct": 0.16,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.08
+        },
+        "selfBuff": {
+          "type": "atk_up",
+          "duration": 2,
+          "value": 0.3
+        },
+        "description": "Onde de choc volcanique sur tous les ennemis (165% ATQ, 80% Brûlure), +30% ATQ (2 tours) et Bouclier de magma (16% PV max) sur Akira."
+      }
+    ],
+    "ultimate": {
+      "id": "akira_ult",
+      "name": "MÉTÉORE INFERNAL",
+      "target": "single_enemy",
+      "multiplier": 3.45,
+      "vfx": "ult_flame",
+      "cutInText": "ENCAISSE TOUTE MA FUREUR !",
+      "jpLine": "俺の怒りをくらいやがれ！煉獄メテオインパクト！",
+      "voiceFile": "/assets/audio/voices/akira_ult.mp3",
+      "description": "Frappe météorique colossale sur une cible (345% ATQ)."
+    }
+  },
+  {
+    "id": "nerio",
+    "name": "Nério",
+    "title": "Passeur des Marées",
+    "rarity": 4,
+    "element": "aqua",
+    "role": "Soutien",
+    "weapon": "Lanterne d'Eau Vive",
+    "description": "Passeur mystique qui guide les égarés à travers la brume, Nério porte une lanterne d'eau vivante capable de refermer les blessures et d'apaiser les cœurs.",
+    "quote": "Suivez la lanterne… Aucun de mes passagers ne s'est jamais perdu.",
+    "assets": {
+      "portrait": "/assets/characters/nerio/full.png",
+      "full": "/assets/characters/nerio/full.png",
+      "sprite": "/assets/characters/nerio/full.png"
+    },
+    "baseStats": {
+      "hp": 1720,
+      "atk": 200,
+      "def": 180,
+      "spd": 119,
+      "critRate": 10,
+      "critDmg": 145
+    },
+    "growthPerLevel": {
+      "hp": 58,
+      "atk": 7.7,
+      "def": 6.4,
+      "spd": 0.54
+    },
+    "skills": [
+      {
+        "id": "nerio_basic",
+        "name": "Ondée Claire",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.1,
+        "healPercent": 0.05,
+        "cooldown": 0,
+        "energyGain": 32,
+        "vfx": "slash_aqua",
+        "description": "Jet d'eau vive (110% ATQ) qui soigne aussi toute l'équipe de 5% PV max."
+      },
+      {
+        "id": "nerio_s1",
+        "name": "Source Bienfaisante",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "healFromCasterMaxHp": 0.24,
+        "cleanseAllAllies": true,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "heal_aqua",
+        "description": "Soigne toute l'équipe (24% des PV max de Nério) et retire 1 malus à chaque allié."
+      },
+      {
+        "id": "nerio_s2",
+        "name": "Bulles Protectrices",
+        "type": "skill2",
+        "target": "all_allies",
+        "multiplier": 0,
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.16
+        },
+        "regenFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.06
+        },
+        "cooldown": 4,
+        "energyGain": 36,
+        "vfx": "shield_aqua",
+        "description": "Enveloppe chaque allié d'une bulle d'eau : Bouclier (16% des PV max de Nério) et Régénération (6%/tour) pendant 2 tours."
+      }
+    ],
+    "ultimate": {
+      "id": "nerio_ult",
+      "name": "MARÉE DE VIE",
+      "target": "all_allies",
+      "multiplier": 0,
+      "healFromCasterMaxHp": 0.4,
+      "allyBuffs": [
+        {
+          "type": "dmg_reduce",
+          "duration": 2,
+          "value": 0.18
+        },
+        {
+          "type": "atk_up",
+          "duration": 2,
+          "value": 0.15
+        }
+      ],
+      "vfx": "ult_aqua",
+      "cutInText": "LAISSEZ-VOUS PORTER… MARÉE DE VIE !",
+      "jpLine": "流れに身を任せて……命の潮よ、満ちよ！",
+      "voiceFile": "/assets/audio/voices/nerio_ult.mp3",
+      "description": "Une marée lumineuse soigne toute l'équipe (40% des PV max de Nério), réduit de 18% les dégâts subis et augmente l'ATQ de 15% pendant 2 tours."
+    }
+  },
+  {
+    "id": "freya",
+    "name": "Freya",
+    "title": "La Bagarreuse du Grand Nord",
+    "rarity": 4,
+    "element": "ice",
+    "role": "Tank et contrôle",
+    "weapon": "Pattes d'Ours de Glace",
+    "description": "Championne de lutte des villages du Grand Nord, Freya se bat à mains nues, avec deux énormes pattes de glace et un rire qu'on entend à trois vallées de là. Son ours Moufle ne la quitte jamais.",
+    "quote": "Moufle a dit oui, alors moi aussi ! Bon, on tape sur qui ?",
+    "assets": {
+      "portrait": "/assets/characters/freya/full.png",
+      "full": "/assets/characters/freya/full.png",
+      "sprite": "/assets/characters/freya/full.png"
+    },
+    "baseStats": {
+      "hp": 1960,
+      "atk": 205,
+      "def": 232,
+      "spd": 107,
+      "critRate": 10,
+      "critDmg": 145
+    },
+    "growthPerLevel": {
+      "hp": 67,
+      "atk": 7.8,
+      "def": 9.0,
+      "spd": 0.38
+    },
+    "skills": [
+      {
+        "id": "freya_basic",
+        "name": "Patte de Givre",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.1,
+        "defScaleRatio": 0.4,
+        "appliesFrostbite": true,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_aqua",
+        "description": "Grand coup de patte glacée (110% ATQ + 40% DÉF) qui applique Gelure : l'ennemi ralentit, et gèle au bout de 3 cumuls."
+      },
+      {
+        "id": "freya_s1",
+        "name": "Viens te Battre !",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "selfTauntDuration": 2,
+        "selfHealPct": 0.15,
+        "selfShieldPct": 0.15,
+        "selfBuffs": [
+          {
+            "type": "def_up",
+            "duration": 2,
+            "value": 0.35
+          }
+        ],
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "shield_aqua",
+        "description": "Freya défie tout le monde : Provocation (2 tours), +35% DÉF, soin de 15% de ses PV max et Bouclier personnel (15% de ses PV max)."
+      },
+      {
+        "id": "freya_s2",
+        "name": "Grosse Claque",
+        "type": "skill2",
+        "target": "single_enemy",
+        "multiplier": 1.7,
+        "defScaleRatio": 0.6,
+        "extraBreakPower": 1,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "burst_aqua",
+        "statusEffect": {
+          "type": "frozen",
+          "chance": 0.6,
+          "duration": 1,
+          "value": 1
+        },
+        "description": "Une claque monumentale (170% ATQ + 60% DÉF, +1 Brise-Garde) avec 60% de chances de Geler l'ennemi (1 tour)."
+      }
+    ],
+    "ultimate": {
+      "id": "freya_ult",
+      "name": "REMPART DU GRAND OURS",
+      "target": "all_enemies",
+      "multiplier": 1.6,
+      "defScaleRatio": 0.5,
+      "shieldFromCasterMaxHp": {
+        "duration": 2,
+        "percent": 0.22
+      },
+      "allyBuffs": [
+        {
+          "type": "dmg_reduce",
+          "duration": 2,
+          "value": 0.15
+        }
+      ],
+      "statusEffect": {
+        "type": "frozen",
+        "chance": 0.4,
+        "duration": 1,
+        "value": 1
+      },
+      "vfx": "ult_aqua",
+      "cutInText": "DEBOUT, MOUFLE ! REMPART DU GRAND OURS !",
+      "jpLine": "起きろ、ムフル！大熊の城壁だ！",
+      "voiceFile": "/assets/audio/voices/freya_ult.mp3",
+      "description": "Moufle devient un ours de glace géant et écrase tous les ennemis (160% ATQ + 50% DÉF, 40% de chances de Geler 1 tour). L'équipe reçoit un Bouclier (22% des PV max de Freya) et subit 15% de dégâts en moins pendant 2 tours."
+    }
+  },
+  {
+    "id": "soleil_noir",
+    "name": "Orin",
+    "title": "L’Enfant du Soleil Noir",
+    "rarity": 4,
+    "element": "flame",
+    "element2": "shadow",
+    "growth": 3,
+    "forms": [
+      "orin",
+      "orin_5",
+      "orin_6",
+      "orin_7"
+    ],
+    "isGift": true,
+    "role": "Tank, sous-DPS et contrôle",
+    "weapon": "La Lame des Heures",
+    "description": "Quand le soleil est mort, son dernier morceau est tombé dans la poitrine d'un gamin. Il était déjà à moitié mangé par la nuit. Depuis, Orin porte un soleil noir, et chaque coup qu'on lui donne le nourrit.",
+    "quote": "Vas-y, frappe. Il a faim.",
+    "assets": {
+      "portrait": "/assets/characters/orin/orin.webp",
+      "full": "/assets/characters/orin/orin.webp",
+      "sprite": "/assets/characters/orin/orin.webp"
+    },
+    "baseStats": {
+      "hp": 2040,
+      "atk": 196,
+      "def": 212,
+      "spd": 102,
+      "critRate": 8,
+      "critDmg": 145
+    },
+    "growthPerLevel": {
+      "hp": 70,
+      "atk": 7.4,
+      "def": 8.0,
+      "spd": 0.36
+    },
+    "passive": {
+      "id": "orin_passive",
+      "name": "Braise",
+      "cooldown": 0,
+      "description": "Chaque coup reçu nourrit son soleil noir. Au cinquième, la Braise explose : elle blesse tous les ennemis et les brûle. Plus Orin a de vie, plus elle fait mal."
+    },
+    "skills": [
+      {
+        "id": "orin_basic",
+        "name": "Coup d'Heure",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 0.85,
+        "hpScaleRatio": 0.03,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.05
+        },
+        "description": "Un grand coup d'épée (85% ATQ + 3% de ses PV max), avec 60% de chances de brûler l'ennemi (2 tours)."
+      },
+      {
+        "id": "orin_s1",
+        "name": "Planté là !",
+        "type": "skill1",
+        "target": "self",
+        "multiplier": 0,
+        "selfTauntDuration": 2,
+        "selfShieldPct": 0.2,
+        "selfBuffs": [
+          {
+            "type": "def_up",
+            "duration": 2,
+            "value": 0.25
+          }
+        ],
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "shield_flame",
+        "description": "Orin plante son épée devant lui : Bouclier (20% de ses PV max), +25% DÉF, et les ennemis sont obligés de l'attaquer pendant 2 tours."
+      },
+      {
+        "id": "orin_s2",
+        "name": "Heure Noire",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 0.75,
+        "hpScaleRatio": 0.03,
+        "cooldown": 4,
+        "energyGain": 36,
+        "vfx": "wave_shadow",
+        "statusEffect": {
+          "type": "stun",
+          "chance": 0.35,
+          "duration": 1,
+          "value": 1
+        },
+        "description": "L'ombre de son épée balaie tous les ennemis (75% ATQ + 3% de ses PV max), avec 35% de chances de les étourdir 1 tour."
+      }
+    ],
+    "ultimate": {
+      "id": "orin_ult",
+      "name": "ÉCLIPSE",
+      "target": "all_enemies",
+      "multiplier": 1.5,
+      "hpScaleRatio": 0.06,
+      "vfx": "ult_shadow",
+      "statusEffect": {
+        "type": "atk_down",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.25
+      },
+      "cutInText": "REGARDEZ BIEN. C'EST LA DERNIÈRE LUMIÈRE.",
+      "description": "Le soleil noir s'ouvre : gros dégâts sur tous les ennemis (150% ATQ + 6% de ses PV max), qui perdent 25% d'attaque pendant 2 tours."
+    },
+    "formTitles": [
+      "L’Enfant du Soleil Noir",
+      "Le Porteur de Braise",
+      "Le Chevalier de Cendre",
+      "Le Soleil Noir"
+    ]
+  },
+  {
+    "id": "ren",
+    "name": "Ren",
+    "title": "Lame d'Onde",
+    "rarity": 3,
+    "element": "aqua",
+    "role": "DPS",
+    "description": "Jeune recrue prometteuse maîtrisant l'escrime fluide des courants spirituels.",
+    "quote": "Calme comme l'eau, tranchant comme la marée.",
+    "assets": {
+      "portrait": "/assets/characters/ren/full.png",
+      "full": "/assets/characters/ren/full.png",
+      "sprite": "/assets/characters/ren/full.png"
+    },
+    "baseStats": {
+      "hp": 760,
+      "atk": 152,
+      "def": 88,
+      "spd": 98,
+      "critRate": 8,
+      "critDmg": 135
+    },
+    "growthPerLevel": {
+      "hp": 22,
+      "atk": 5.6,
+      "def": 2.9,
+      "spd": 0.25
+    },
+    "skills": [
+      {
+        "id": "ren_basic",
+        "name": "Coupe Fluide",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.15,
+        "hits": 2,
+        "bonusCritRate": 10,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_aqua",
+        "description": "Double frappe fluide au katana d'eau (2×57% ATQ, +10% Taux Crit) générant +30% d'énergie."
+      },
+      {
+        "id": "ren_s1",
+        "name": "Torrent Tranchant",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 1.95,
+        "hits": 2,
+        "lifestealPct": 0.18,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "burst_aqua",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.25
+        },
+        "description": "Double entaille aqueuse (195% ATQ, 18% Vol de vie) avec 85% de chances d'appliquer DÉF -25% (2 tours)."
+      },
+      {
+        "id": "ren_s2",
+        "name": "Raz-de-Marée",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.48,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_aqua",
+        "statusEffect": {
+          "type": "electrocution",
+          "chance": 0.75,
+          "duration": 2,
+          "value": 0.15
+        },
+        "selfBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.2
+          },
+          {
+            "type": "spd_up",
+            "duration": 2,
+            "value": 0.2
+          }
+        ],
+        "description": "Vague spirituelle sur tous les ennemis (148% ATQ, 75% baisse d'ATQ -15%) et confère +20% ATQ et +20% VIT à Ren (2 tours)."
+      }
+    ],
+    "ultimate": {
+      "id": "ren_ult",
+      "name": "DRAGON DES ABYSSES",
+      "target": "single_enemy",
+      "multiplier": 2.9,
+      "vfx": "ult_aqua",
+      "cutInText": "EMPORTE-LES, FLOT SPIRITUEL !",
+      "description": "Invoque un torrent déchaîné sur une cible (290% ATQ)."
+    }
+  },
+  {
+    "id": "yuna",
+    "name": "Yuna",
+    "title": "Acolyte Solaire",
+    "rarity": 3,
+    "element": "light",
+    "role": "Soutien",
+    "description": "Prêtresse dévouée dont la lanterne spirituelle redonne courage et vitalité aux combattants.",
+    "quote": "Ne lâchez rien, ma lumière veille sur vous !",
+    "assets": {
+      "portrait": "/assets/characters/yuna/full.png",
+      "full": "/assets/characters/yuna/full.png",
+      "sprite": "/assets/characters/yuna/full.png"
+    },
+    "baseStats": {
+      "hp": 840,
+      "atk": 134,
+      "def": 96,
+      "spd": 100,
+      "critRate": 6,
+      "critDmg": 135
+    },
+    "growthPerLevel": {
+      "hp": 25,
+      "atk": 4.8,
+      "def": 3.2,
+      "spd": 0.28
+    },
+    "skills": [
+      {
+        "id": "yuna_basic",
+        "name": "Étincelle d'Or",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.1,
+        "healPercent": 0.08,
+        "energyGrantLowestAlly": 10,
+        "cooldown": 0,
+        "energyGain": 32,
+        "vfx": "beam_light",
+        "description": "Trait lumineux (110% ATQ) qui soigne toute l'équipe de 8% PV max et recharge +10% d'Ultime à l'allié le plus bas en énergie."
+      },
+      {
+        "id": "yuna_s1",
+        "name": "Lueur Apaisante",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "healPercent": 0.34,
+        "regenFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.1
+        },
+        "cleanseLowestAlly": true,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "heal_light",
+        "description": "Soigne toute l'équipe de 34% des PV max, applique Régénération (2 tours) et purifie 1 malus sur l'allié le plus affaibli."
+      },
+      {
+        "id": "yuna_s2",
+        "name": "Chant de Bravoure",
+        "type": "skill2",
+        "target": "all_allies",
+        "multiplier": 0,
+        "allyEnergyGrant": 12,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "heal_light",
+        "allyBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.28
+          },
+          {
+            "type": "spd_up",
+            "duration": 2,
+            "value": 0.2
+          },
+          {
+            "type": "shield",
+            "duration": 2,
+            "value": 0.14
+          }
+        ],
+        "description": "Confère +28% ATQ, +20% Vitesse, un Bouclier (14% PV max) pendant 2 tours et +12% de jauge d'Ultime à toute l'équipe."
+      }
+    ],
+    "ultimate": {
+      "id": "yuna_ult",
+      "name": "AUBE RÉGÉNÉRATRICE",
+      "target": "all_allies",
+      "multiplier": 0,
+      "healPercent": 0.45,
+      "allyBuff": {
+        "type": "def_up",
+        "duration": 2,
+        "value": 0.25
+      },
+      "vfx": "ult_light",
+      "cutInText": "BRILLE, LANTERNE DE L'AUBE !",
+      "description": "Restaure 45% des PV de toute l'équipe et augmente la DÉF de +25%."
+    }
+  },
+  {
+    "id": "kenji",
+    "name": "Kenji",
+    "title": "Traqueur d'Orage",
+    "rarity": 3,
+    "element": "wind",
+    "role": "DPS",
+    "description": "Lancier aguerri maniant une hallebarde chargée de vents tranchants.",
+    "quote": "Une seule ouverture suffit pour tout décider.",
+    "assets": {
+      "portrait": "/assets/characters/kenji/full.png",
+      "full": "/assets/characters/kenji/full.png",
+      "sprite": "/assets/characters/kenji/full.png"
+    },
+    "baseStats": {
+      "hp": 800,
+      "atk": 158,
+      "def": 92,
+      "spd": 101,
+      "critRate": 9,
+      "critDmg": 135
+    },
+    "growthPerLevel": {
+      "hp": 23,
+      "atk": 5.8,
+      "def": 3,
+      "spd": 0.28
+    },
+    "skills": [
+      {
+        "id": "kenji_basic",
+        "name": "Coup d'Hallebarde",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.18,
+        "ignoreDefPct": 15,
+        "bonusCritRate": 12,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_wind",
+        "description": "Frappe précise de hallebarde (118% ATQ, 15% ignore DÉF, +12% Taux Crit)."
+      },
+      {
+        "id": "kenji_s1",
+        "name": "Percée Foudroyante",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.1,
+        "hits": 2,
+        "ignoreDefPct": 25,
+        "extraBreakPower": 1,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "burst_wind",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.08
+        },
+        "description": "Charge aérienne en 2 coups (210% ATQ, 25% ignore DÉF, +1 Brise-Garde) avec 80% de chances de Saignement (2 tours)."
+      },
+      {
+        "id": "kenji_s2",
+        "name": "Balayage Rafale",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.52,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_wind",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.75,
+          "duration": 2,
+          "value": 0.2
+        },
+        "selfBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.25
+          },
+          {
+            "type": "spd_up",
+            "duration": 2,
+            "value": 0.2
+          }
+        ],
+        "description": "Balayage circulaire sur tous les ennemis (152% ATQ, 75% DÉF -20%) et confère +25% ATQ et +20% VIT à Kenji (2 tours)."
+      }
+    ],
+    "ultimate": {
+      "id": "kenji_ult",
+      "name": "LANCE DU TYPHON",
+      "target": "single_enemy",
+      "multiplier": 2.95,
+      "vfx": "ult_wind",
+      "cutInText": "PERCE LA TEMPÊTE !",
+      "description": "Projette une lance de vent concentré (295% ATQ)."
+    }
+  },
+  {
+    "id": "kaito",
+    "name": "Kaito",
+    "title": "Artificier des Braises",
+    "rarity": 3,
+    "element": "flame",
+    "role": "DPS",
+    "weapon": "Carabine d'Aether à Silex",
+    "description": "Jeune artificier téméraire des forges frontalières, Kaito charge sa carabine de poudre d'Aether incandescent pour embraser les lignes ennemies et stimuler le moral de l'escouade.",
+    "quote": "Reculez de trois pas, Commandant… ma nouvelle poudre de braise va faire des étincelles !",
+    "assets": {
+      "portrait": "/assets/characters/kaito/full.png",
+      "full": "/assets/characters/kaito/full.png",
+      "sprite": "/assets/characters/kaito/full.png"
+    },
+    "baseStats": {
+      "hp": 770,
+      "atk": 162,
+      "def": 84,
+      "spd": 102,
+      "critRate": 10,
+      "critDmg": 138
+    },
+    "growthPerLevel": {
+      "hp": 22,
+      "atk": 5.9,
+      "def": 2.8,
+      "spd": 0.28
+    },
+    "skills": [
+      {
+        "id": "kaito_basic",
+        "name": "Tir d'Étincelle",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.14,
+        "bonusCritRate": 8,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "burst_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.55,
+          "duration": 2,
+          "value": 0.08
+        },
+        "description": "Tir de carabine incandescent (114% ATQ, +8% Taux Crit) avec 55% de chances d'appliquer Brûlure (2 tours)."
+      },
+      {
+        "id": "kaito_s1",
+        "name": "Salve Incendiaire",
+        "type": "skill1",
+        "target": "two_enemies",
+        "multiplier": 1.65,
+        "hits": 2,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "wave_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.08
+        },
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "burn"
+          ],
+          "mult": 0.3,
+          "label": "🔥 BRAISE +30%"
+        },
+        "description": "Double salve pyrotechnique sur 2 ennemis (165% ATQ Feu), 85% de chances de Brûlure (2 tours) et +30% de dégâts sur les cibles déjà brûlées."
+      },
+      {
+        "id": "kaito_s2",
+        "name": "Poudre d'Éther",
+        "type": "skill2",
+        "target": "all_allies",
+        "multiplier": 0,
+        "energyGrantLowestAlly": 15,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "burst_flame",
+        "allyBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.25
+          },
+          {
+            "type": "crit_up",
+            "duration": 2,
+            "value": 20
+          }
+        ],
+        "description": "Enflamme l'ardeur de l'escouade : +25% ATQ et +20% Taux Crit à tous les alliés (2 tours) et +15% de jauge d'Ultime à l'allié le plus bas en énergie."
+      }
+    ],
+    "ultimate": {
+      "id": "kaito_ult",
+      "name": "PLUIE DE BRAISES",
+      "target": "all_enemies",
+      "multiplier": 2.38,
+      "vfx": "ult_flame",
+      "statusEffect": {
+        "type": "burn",
+        "chance": 0.8,
+        "duration": 2,
+        "value": 0.09
+      },
+      "cutInText": "PRÉPAREZ LE FEU D'ARTIFICE ! PLUIE DE BRAISES !",
+      "description": "Déclenche un bombardement d'obus alchimiques sur tous les ennemis (238% ATQ Feu) avec 80% de chances de Brûlure (2 tours)."
+    }
+  },
+  {
+    "id": "talia",
+    "name": "Talia",
+    "title": "Sapeuse d'Ambre",
+    "rarity": 3,
+    "element": "earth",
+    "role": "Tank",
+    "weapon": "Pioche-Marteau Runique d'Ambre",
+    "description": "Ancienne sapeuse des carrières d'ambre cristallin, Talia protège son équipe derrière des remparts minéraux et fissure les armures adverses à coups de pioche runique.",
+    "quote": "Tant que mes bottes touchent la roche, personne ne passera ma ligne !",
+    "assets": {
+      "portrait": "/assets/characters/talia/full.png",
+      "full": "/assets/characters/talia/full.png",
+      "sprite": "/assets/characters/talia/full.png"
+    },
+    "baseStats": {
+      "hp": 910,
+      "atk": 130,
+      "def": 112,
+      "spd": 94,
+      "critRate": 7,
+      "critDmg": 135
+    },
+    "growthPerLevel": {
+      "hp": 27,
+      "atk": 4.7,
+      "def": 4.1,
+      "spd": 0.22
+    },
+    "skills": [
+      {
+        "id": "talia_basic",
+        "name": "Coup de Pioche Runique",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.05,
+        "defScaleRatio": 0.35,
+        "extraBreakPower": 1,
+        "selfShieldPct": 0.08,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_earth",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.2
+        },
+        "description": "Frappe minérale (105% ATQ + 35% DÉF, +1 Brise-Garde), 60% de chances de DÉF -20% (2 tours) et Bouclier personnel (8% PV max)."
+      },
+      {
+        "id": "talia_s1",
+        "name": "Rempart d'Ambre",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.22
+        },
+        "allyBuff": {
+          "type": "def_up",
+          "duration": 2,
+          "value": 0.25
+        },
+        "cooldown": 3,
+        "energyGain": 35,
+        "vfx": "shield_earth",
+        "description": "Enveloppe tous les alliés d'un Bouclier d'ambre (22% des PV Max de Talia) et augmente leur DÉF de +25% pendant 2 tours."
+      },
+      {
+        "id": "talia_s2",
+        "name": "Onde de Sape",
+        "type": "skill2",
+        "target": "single_enemy",
+        "multiplier": 1.75,
+        "defScaleRatio": 0.35,
+        "selfTauntDuration": 2,
+        "selfHealPct": 0.15,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "slash_earth",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.25
+        },
+        "description": "Brise le sol sous l'ennemi (175% ATQ + 35% DÉF, 80% DÉF -25%), active Provocation (2 tours) et soigne Talia de 15% de ses PV max."
+      }
+    ],
+    "ultimate": {
+      "id": "talia_ult",
+      "name": "BASTION CRISTALLIN",
+      "target": "all_enemies",
+      "multiplier": 2.1,
+      "defScaleRatio": 0.4,
+      "allyBuff": {
+        "type": "dmg_reduce",
+        "duration": 2,
+        "value": 0.2
+      },
+      "vfx": "ult_earth",
+      "cutInText": "QUE LA ROCHE NOUS PROTÈGE ! BASTION CRISTALLIN !",
+      "description": "Fait jaillir des pics d'ambre sur tous les ennemis (210% ATQ + 40% DÉF Terre) et réduit de 20% les dégâts subis par l'équipe pendant 2 tours."
+    }
+  },
+  {
+    "id": "yuki",
+    "name": "Yuki",
+    "title": "Sentinelle du Givre",
+    "rarity": 3,
+    "element": "ice",
+    "role": "Contrôle",
+    "weapon": "Arc Recourbé de Cristal Boréal",
+    "description": "Archère silencieuse des tours de guet du Nord, Yuki façonne ses flèches dans le givre pur pour ralentir, glacer et clouer ses proies avant qu'elles n'approchent.",
+    "quote": "Un seul souffle dans le vent glacial… et ma flèche a déjà choisi sa cible.",
+    "assets": {
+      "portrait": "/assets/characters/yuki/full.png",
+      "full": "/assets/characters/yuki/full.png",
+      "sprite": "/assets/characters/yuki/full.png"
+    },
+    "baseStats": {
+      "hp": 785,
+      "atk": 154,
+      "def": 89,
+      "spd": 105,
+      "critRate": 11,
+      "critDmg": 140
+    },
+    "growthPerLevel": {
+      "hp": 22.5,
+      "atk": 5.7,
+      "def": 2.9,
+      "spd": 0.31
+    },
+    "skills": [
+      {
+        "id": "yuki_basic",
+        "name": "Flèche de Givre",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.15,
+        "bonusCritRate": 10,
+        "appliesFrostbite": true,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_aqua",
+        "statusEffect": {
+          "type": "frostbite",
+          "chance": 0.65,
+          "duration": 2,
+          "value": 1
+        },
+        "description": "Flèche de cristal précise (115% ATQ Glace, +10% Taux Crit) avec 65% de chances d'appliquer Gelure (2 tours)."
+      },
+      {
+        "id": "yuki_s1",
+        "name": "Pluie d'Aiguilles Glacées",
+        "type": "skill1",
+        "target": "two_enemies",
+        "multiplier": 1.62,
+        "hits": 2,
+        "appliesFrostbite": true,
+        "cooldown": 2,
+        "energyGain": 34,
+        "vfx": "wave_aqua",
+        "statusEffect": {
+          "type": "frostbite",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 1
+        },
+        "description": "Double volée de flèches givrées sur 2 ennemis (162% ATQ Glace) avec 85% de chances d'appliquer Gelure (2 tours)."
+      },
+      {
+        "id": "yuki_s2",
+        "name": "Trait de Cristal Pur",
+        "type": "skill2",
+        "target": "single_enemy",
+        "multiplier": 2.02,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "burst_aqua",
+        "statusEffect": {
+          "type": "frozen",
+          "chance": 0.5,
+          "duration": 1,
+          "value": 1
+        },
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "frozen",
+            "frostbite"
+          ],
+          "mult": 0.35,
+          "label": "❄️ BRISE-GIVRE +35%"
+        },
+        "description": "Tir perforant de glace pure (202% ATQ Glace), 50% de chances de Geler la cible (1 tour) et +35% de dégâts contre les ennemis gelés ou affectés par Gelure."
+      }
+    ],
+    "ultimate": {
+      "id": "yuki_ult",
+      "name": "AVALANCHE BORÉALE",
+      "target": "all_enemies",
+      "multiplier": 2.3,
+      "vfx": "ult_aqua",
+      "statusEffect": {
+        "type": "frozen",
+        "chance": 0.4,
+        "duration": 1,
+        "value": 1
+      },
+      "cutInText": "QUE L'HIVER VOUS FIGE ! AVALANCHE BORÉALE !",
+      "description": "Déchaîne une volée d'éclats polaires sur tous les ennemis (230% ATQ Glace) avec 40% de chances de Geler chaque cible (1 tour)."
+    }
+  },
+  {
+    "id": "boss_kurokage",
+    "name": "Kurokage",
+    "title": "Le Gardien Corrompu",
+    "rarity": 5,
+    "element": "shadow",
+    "role": "Assassin",
+    "isBossExclusive": true,
+    "description": "Ancien gardien du sanctuaire englouti par la première faille.",
+    "quote": "L'ombre de ma lame ne laisse aucune trace… sinon la défaite.",
+    "assets": {
+      "portrait": "/assets/enemies/crimson_knight.png",
+      "full": "/assets/enemies/crimson_knight.png",
+      "sprite": "/assets/enemies/crimson_knight.png"
+    },
+    "baseStats": {
+      "hp": 1920,
+      "atk": 465,
+      "def": 215,
+      "spd": 128,
+      "critRate": 24,
+      "critDmg": 180
+    },
+    "growthPerLevel": {
+      "hp": 66,
+      "atk": 20,
+      "def": 8,
+      "spd": 0.7
+    },
+    "skills": [
+      {
+        "id": "bk_basic",
+        "name": "Entaille Fantôme",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.25,
+        "hits": 2,
+        "lifestealPct": 0.15,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "slash_shadow",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.08
+        },
+        "description": "Double frappe fantôme (2×62% ATQ, 15% Vol de vie) avec 60% de chances de Saignement (2 tours)."
+      },
+      {
+        "id": "bk_s1",
+        "name": "Lame Brise-Garde",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.3,
+        "hits": 2,
+        "ignoreDefPct": 25,
+        "extraBreakPower": 1,
+        "cooldown": 2,
+        "energyGain": 35,
+        "vfx": "burst_shadow",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.3
+        },
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "bleed"
+          ],
+          "mult": 0.35,
+          "label": "🩸 LAME NOIRE +35%"
+        },
+        "description": "Perce la défense en 2 coups (230% ATQ, 25% ignore DÉF, +1 Brise-Garde), DÉF -30% garanti et +35% de dégâts si la cible saigne."
+      },
+      {
+        "id": "bk_s2",
+        "name": "Pluie d'Ombres",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.75,
+        "hits": 2,
+        "actionGaugeBoost": 180,
+        "cooldown": 3,
+        "energyGain": 37,
+        "vfx": "wave_shadow",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.75,
+          "duration": 2,
+          "value": 0.08
+        },
+        "selfBuffs": [
+          {
+            "type": "spd_up",
+            "duration": 2,
+            "value": 0.25
+          },
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.25
+          }
+        ],
+        "description": "Pluie abyssale en 2 coups sur tous les ennemis (175% ATQ, 75% Saignement), +25% VIT, +25% ATQ (2 tours) et +18% d'avance de tour."
+      }
+    ],
+    "ultimate": {
+      "id": "bk_ult",
+      "name": "ÉCLIPSE NOIRE : LAME MUETTE",
+      "target": "all_enemies",
+      "multiplier": 3.05,
+      "vfx": "ult_shadow",
+      "statusEffect": {
+        "type": "bleed",
+        "chance": 0.9,
+        "duration": 2,
+        "value": 0.08
+      },
+      "cutInText": "DISPARAIS DANS L'OMBRE DE MA LAME !",
+      "jpLine": "闇の刃に消えろ……黒影、無音の一閃！",
+      "voiceFile": "/assets/audio/voices/raizen_ult.mp3",
+      "description": "Déchaîne une rafale abyssale sur tous les ennemis (305% ATQ) infligeant Saignement."
+    }
+  },
+  {
+    "id": "boss_fubuki",
+    "name": "Fubuki",
+    "title": "La Matriarche du Zéro Absolu",
+    "rarity": 5,
+    "element": "ice",
+    "role": "Contrôle et DPS",
+    "isBossExclusive": true,
+    "description": "Souveraine purifiée du Palais des Miroirs Gelés, capable de figer le temps et ses adversaires.",
+    "quote": "Si votre flamme mérite mon respect, alors mon hiver protégera votre route.",
+    "assets": {
+      "portrait": "/assets/enemies/fubuki.png",
+      "full": "/assets/enemies/fubuki.png",
+      "sprite": "/assets/enemies/fubuki.png"
+    },
+    "baseStats": {
+      "hp": 2120,
+      "atk": 455,
+      "def": 248,
+      "spd": 124,
+      "critRate": 20,
+      "critDmg": 172
+    },
+    "growthPerLevel": {
+      "hp": 72,
+      "atk": 19.2,
+      "def": 9.2,
+      "spd": 0.65
+    },
+    "skills": [
+      {
+        "id": "bf_basic",
+        "name": "Faux du Blizzard",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.2,
+        "hits": 2,
+        "appliesFrostbite": true,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "burst_aqua",
+        "description": "Double coup de faux de cristal gelé (2×60% ATQ) qui applique Gelure (ralentit l'ennemi ; à 3 cumuls, le Gèle pendant 1 tour)."
+      },
+      {
+        "id": "bf_s1",
+        "name": "Miroir de Givre",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "shield_aqua",
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.26
+        },
+        "regenFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.08
+        },
+        "cleanseLowestAlly": true,
+        "allyBuff": {
+          "type": "def_up",
+          "duration": 2,
+          "value": 0.3
+        },
+        "description": "Déploie un Bouclier de givre (26% PV max), Régénération (8%/tour) et +30% DÉF sur toute l'équipe pendant 2 tours, et purifie 1 malus."
+      },
+      {
+        "id": "bf_s2",
+        "name": "Tempête Boréale",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.78,
+        "appliesFrostbite": true,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_aqua",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.25
+        },
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "frostbite",
+            "frozen"
+          ],
+          "mult": 0.4,
+          "label": "❄️ BRISURE +40%"
+        },
+        "description": "Glace tous les ennemis (178% ATQ), applique Gelure et DÉF -25% (90%), avec +40% de dégâts contre les cibles sous Gelure ou Gelées."
+      }
+    ],
+    "ultimate": {
+      "id": "bf_ult",
+      "name": "MOISSON DU ZÉRO ABSOLU",
+      "target": "all_enemies",
+      "multiplier": 3.1,
+      "vfx": "ult_fubuki",
+      "statusEffect": {
+        "type": "frozen",
+        "chance": 0.55,
+        "duration": 1,
+        "value": 1
+      },
+      "cutInText": "FIGEZ-VOUS POUR L'ÉTERNITÉ… ZÉRO ABSOLU !",
+      "jpLine": "凍てつきなさい……鏡の彼方へ。絶対零度！",
+      "voiceFile": "/assets/audio/voices/fubuki_ult.mp3",
+      "description": "Blizzard cataclysmique (310% ATQ) sur tous les ennemis avec 55% de chances de Geler 1 tour."
+    }
+  },
+  {
+    "id": "boss_ignis_zero",
+    "name": "Ignis Zéro",
+    "title": "L'Architecte Déchu",
+    "rarity": 5,
+    "element": "lightning",
+    "role": "Destructeur",
+    "isBossExclusive": true,
+    "description": "Maître déchu de la Citadelle des Cendres Électriques. Sa maîtrise des Noyaux d'Aether et du Mode Surcharge foudroie toute ligne ennemie.",
+    "quote": "Si ma Citadelle s'est inclinée devant toi, alors ma Surcharge bâtira ta victoire.",
+    "assets": {
+      "portrait": "/assets/enemies/ignis_zero.png",
+      "full": "/assets/enemies/ignis_zero.png",
+      "sprite": "/assets/enemies/ignis_zero.png"
+    },
+    "baseStats": {
+      "hp": 2250,
+      "atk": 495,
+      "def": 255,
+      "spd": 126,
+      "critRate": 25,
+      "critDmg": 185
+    },
+    "growthPerLevel": {
+      "hp": 76,
+      "atk": 21.5,
+      "def": 9.4,
+      "spd": 0.68
+    },
+    "skills": [
+      {
+        "id": "biz_basic",
+        "name": "Arc d'Aether Calciné",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.26,
+        "hits": 2,
+        "extraBreakPower": 1,
+        "cooldown": 0,
+        "energyGain": 32,
+        "vfx": "burst_lightning",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.8,
+          "duration": 2,
+          "value": 0.08
+        },
+        "description": "Double décharge d'Aether haute tension (2×63% ATQ, +1 Brise-Garde) avec 80% de chances de Brûlure et +32% d'énergie."
+      },
+      {
+        "id": "biz_s1",
+        "name": "Décharge de la Citadelle",
+        "type": "skill1",
+        "target": "all_enemies",
+        "multiplier": 1.85,
+        "hits": 2,
+        "cooldown": 2,
+        "energyGain": 36,
+        "vfx": "wave_lightning",
+        "statusEffect": {
+          "type": "electrocution",
+          "chance": 0.9,
+          "duration": 2,
+          "value": 0.2
+        },
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "burn",
+            "electrocution",
+            "paralysis"
+          ],
+          "mult": 0.35,
+          "label": "⚡ SURCHARGE +35%"
+        },
+        "description": "Double onde électrique sur tous les ennemis (185% ATQ), 90% Électrocution (-20% ATQ) et +35% de dégâts sur cibles brûlées, électrocutées ou paralysées."
+      },
+      {
+        "id": "biz_s2",
+        "name": "Réacteur en Surcharge",
+        "type": "skill2",
+        "target": "single_enemy",
+        "multiplier": 2.45,
+        "hits": 2,
+        "ignoreDefPct": 25,
+        "selfShieldPct": 0.18,
+        "cooldown": 3,
+        "energyGain": 40,
+        "vfx": "burst_lightning",
+        "selfBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.35
+          },
+          {
+            "type": "crit_up",
+            "duration": 2,
+            "value": 25
+          }
+        ],
+        "description": "Frappe foudroyante en 2 coups (245% ATQ, 25% ignore DÉF), octroie un Bouclier surcharge (18% PV max), +35% ATQ et +25% Taux Crit pendant 2 tours."
+      }
+    ],
+    "ultimate": {
+      "id": "biz_ult",
+      "name": "FOUDRE ZÉRO",
+      "target": "all_enemies",
+      "multiplier": 3.35,
+      "vfx": "ult_lightning",
+      "statusEffect": {
+        "type": "paralysis",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.2
+      },
+      "cutInText": "MODE SURCHARGE ACTIVÉ… QUE LA FOUDRE DE L'ÉCLIPSE EFFACE TOUT !",
+      "jpLine": "過負荷起動……灰燼の玉座より、全てを焼き尽くせ！",
+      "voiceFile": "/assets/audio/voices/eclipse_sovereign_ult.mp3",
+      "description": "Déchaîne la pleine surcharge électrique de la Citadelle sur tous les ennemis (335% ATQ) et inflige Paralysie garantie pendant 2 tours."
+    }
+  },
+  {
+    "id": "boss_fenrir_zero",
+    "name": "Fenrir-Zéro",
+    "title": "Le Dévoreur d'Aether",
+    "rarity": 5,
+    "element": "shadow",
+    "role": "Destructeur",
+    "isBossExclusive": true,
+    "description": "Bête primordiale enchaînée dans la Fosse de l'Éclipse Brisée, cuirassée d'or antique et parcourue d'éclairs violets et cyan.",
+    "quote": "Les chaînes d'or ont cédé… Désormais, je chasse pour celui qui m'a dompté.",
+    "assets": {
+      "portrait": "/assets/enemies/fenrir_zero.png",
+      "full": "/assets/enemies/fenrir_zero.png",
+      "sprite": "/assets/enemies/fenrir_zero.png"
+    },
+    "baseStats": {
+      "hp": 2340,
+      "atk": 515,
+      "def": 262,
+      "spd": 132,
+      "critRate": 26,
+      "critDmg": 188
+    },
+    "growthPerLevel": {
+      "hp": 79,
+      "atk": 22.4,
+      "def": 9.6,
+      "spd": 0.72
+    },
+    "passive": {
+      "id": "bfz_passive",
+      "name": "Fureur du Dévoreur",
+      "cooldown": 0,
+      "description": "Gagne progressivement jusqu'à +30 % ATQ et +25 % VIT à mesure que ses PV diminuent. Sous 40 % PV, entre en Mode Enragé (+25 % ATQ et +15 % VIT supplémentaires)."
+    },
+    "skills": [
+      {
+        "id": "bfz_basic",
+        "name": "Morsure d'Aether",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.3,
+        "hits": 2,
+        "lifestealPct": 0.16,
+        "cooldown": 0,
+        "energyGain": 32,
+        "vfx": "fenrir_bite",
+        "statusEffect": {
+          "type": "bleed",
+          "chance": 0.85,
+          "duration": 2,
+          "value": 0.09
+        },
+        "description": "Double morsure d'Aether (2×65 % ATQ, 16 % Vol de vie) avec 85 % de chances d'infliger Saignement (2 tours) et +32 % d'énergie."
+      },
+      {
+        "id": "bfz_s1",
+        "name": "Hurlement des Chaînes Brisées",
+        "type": "skill1",
+        "target": "all_enemies",
+        "multiplier": 1.85,
+        "cooldown": 2,
+        "energyGain": 36,
+        "vfx": "fenrir_howl",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.25
+        },
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "bleed",
+            "def_down"
+          ],
+          "mult": 0.35,
+          "label": "🐺 DÉVORATION +35%"
+        },
+        "description": "Onde de choc violette et cyan sur tous les ennemis (185 % ATQ), réduit leur DÉF de 25 % (2 tours) et inflige +35 % de dégâts aux cibles sous Saignement ou DÉF réduite."
+      },
+      {
+        "id": "bfz_s2",
+        "name": "Ruée du Dévoreur",
+        "type": "skill2",
+        "target": "single_enemy",
+        "multiplier": 2.5,
+        "hits": 2,
+        "ignoreDefPct": 25,
+        "extraBreakPower": 1,
+        "cooldown": 3,
+        "energyGain": 40,
+        "vfx": "fenrir_bite",
+        "selfBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.35
+          },
+          {
+            "type": "spd_up",
+            "duration": 2,
+            "value": 0.25
+          }
+        ],
+        "description": "Assaut sauvage en 2 coups (250 % ATQ, 25 % ignore DÉF, +1 Brise-Garde) et confère +35 % ATQ et +25 % VIT pendant 2 tours."
+      }
+    ],
+    "ultimate": {
+      "id": "bfz_ult",
+      "name": "LA NUIT A DES CROCS",
+      "target": "all_enemies",
+      "multiplier": 3.45,
+      "vfx": "fenrir_howl",
+      "statusEffect": {
+        "type": "def_down",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.3
+      },
+      "cutInText": "COURS… LA NUIT A DES CROCS.",
+      "jpLine": "逃げろ……夜には牙がある。",
+      "voiceFile": "/assets/audio/voices/eclipse_sovereign_ult.mp3",
+      "description": "Son ombre se lève, avale l'éclipse et referme ses crocs sur tous les ennemis (345 % ATQ). Leur DÉF baisse de 30 % pendant 2 tours."
+    }
+  },
+  {
+    "id": "boss_orok",
+    "name": "Orok",
+    "title": "Le Gardien Oublié",
+    "rarity": 5,
+    "element": "earth",
+    "role": "Tank et soigneur",
+    "isBossExclusive": true,
+    "description": "Colosse de pierre qui raccompagnait autrefois les voyageurs perdus du Bois des Lanternes. Sa lanterne s'est rallumée, et il marche de nouveau devant les siens.",
+    "quote": "Restez… près de la lumière. Orok… ouvre le chemin.",
+    "assets": {
+      "portrait": "/assets/enemies/orok.png",
+      "full": "/assets/enemies/orok.png",
+      "sprite": "/assets/enemies/orok.png"
+    },
+    "baseStats": {
+      "hp": 2760,
+      "atk": 265,
+      "def": 430,
+      "spd": 108,
+      "critRate": 12,
+      "critDmg": 150
+    },
+    "growthPerLevel": {
+      "hp": 95,
+      "atk": 10.2,
+      "def": 17.6,
+      "spd": 0.42
+    },
+    "skills": [
+      {
+        "id": "bo_basic",
+        "name": "Poing-Pilier",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.1,
+        "defScaleRatio": 0.45,
+        "extraBreakPower": 1,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "burst_earth",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.2
+        },
+        "description": "Un coup de poing lourd comme une colonne (110 % ATQ + 45 % DÉF, +1 Brise-Garde), avec 60 % de chances de baisser la DÉF de 20 % (2 tours)."
+      },
+      {
+        "id": "bo_s1",
+        "name": "Cœur-Lanterne",
+        "type": "skill1",
+        "target": "all_allies",
+        "multiplier": 0,
+        "healFromCasterMaxHp": 0.1,
+        "shieldFromCasterMaxHp": {
+          "duration": 2,
+          "percent": 0.14
+        },
+        "cleanseLowestAlly": true,
+        "selfTauntDuration": 2,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "shield_earth",
+        "description": "Sa lanterne éclaire toute l'équipe : soin (10 % de ses PV max), Bouclier (14 % de ses PV max, 2 tours) et un malus retiré à l'allié le plus blessé. Orok attire les coups pendant 2 tours."
+      },
+      {
+        "id": "bo_s2",
+        "name": "Racines du Regret",
+        "type": "skill2",
+        "target": "all_enemies",
+        "multiplier": 1.25,
+        "defScaleRatio": 0.5,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_earth",
+        "statusEffect": {
+          "type": "stun",
+          "chance": 0.3,
+          "duration": 1,
+          "value": 1
+        },
+        "selfBuffs": [
+          {
+            "type": "def_up",
+            "duration": 2,
+            "value": 0.3
+          }
+        ],
+        "description": "Des racines jaillissent sous tous les ennemis (125 % ATQ + 50 % DÉF, 30 % de chances d'Étourdir 1 tour). Orok gagne +30 % DÉF pendant 2 tours."
+      }
+    ],
+    "ultimate": {
+      "id": "bo_ult",
+      "name": "NUIT SANS LANTERNE",
+      "target": "all_enemies",
+      "multiplier": 2.0,
+      "defScaleRatio": 0.7,
+      "shieldFromCasterMaxHp": {
+        "duration": 2,
+        "percent": 0.18
+      },
+      "allyBuffs": [
+        {
+          "type": "dmg_reduce",
+          "duration": 2,
+          "value": 0.15
+        }
+      ],
+      "vfx": "ult_earth",
+      "statusEffect": {
+        "type": "def_down",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.3
+      },
+      "cutInText": "PLUS DE LUMIÈRE… PLUS DE CHEMIN… NUIT SANS LANTERNE !",
+      "jpLine": "灯りも……道も……もう無い……灯なき夜！",
+      "voiceFile": "/assets/audio/voices/eclipse_sovereign_ult.mp3",
+      "description": "Il éteint la nuit et abat son poing sur tous les ennemis (200 % ATQ + 70 % DÉF, DÉF -30 % pendant 2 tours). Puis sa lanterne se rallume : Bouclier pour l'équipe (18 % de ses PV max) et 15 % de dégâts en moins pendant 2 tours."
+    }
+  },
+  {
+    "id": "boss_solenne",
+    "name": "Solenne",
+    "title": "La Première Aube",
+    "rarity": 5,
+    "element": "light",
+    "role": "DPS",
+    "isBossExclusive": true,
+    "description": "Géante de porcelaine forgée pour devenir un soleil. Elle a rendu les cent cœurs qu'on lui avait donnés. Un seul a voulu rester, et c'est le sien.",
+    "quote": "On m'a construite pour briller. Maintenant… je choisis pour qui.",
+    "assets": {
+      "portrait": "/assets/enemies/solenne/etat_0.webp",
+      "full": "/assets/enemies/solenne/etat_0.webp",
+      "sprite": "/assets/enemies/solenne/etat_0.webp"
+    },
+    "baseStats": {
+      "hp": 1980,
+      "atk": 498,
+      "def": 232,
+      "spd": 116,
+      "critRate": 20,
+      "critDmg": 180
+    },
+    "growthPerLevel": {
+      "hp": 68,
+      "atk": 21.6,
+      "def": 8.8,
+      "spd": 0.58
+    },
+    "passive": {
+      "id": "bsol_passive",
+      "name": "Porcelaine Fêlée",
+      "cooldown": 0,
+      "description": "Plus elle se brise, plus elle brille : +12 % ATQ quand sa vie passe sous 75 %, encore +12 % sous 50 %, et encore +12 % sous 25 %."
+    },
+    "skills": [
+      {
+        "id": "bsol_basic",
+        "name": "Mains de Porcelaine",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.28,
+        "hits": 2,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "burst_light",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.06
+        },
+        "description": "Ses mains libres frappent deux fois (128 % ATQ en tout), avec 60 % de chances de Brûler la cible pendant 2 tours."
+      },
+      {
+        "id": "bsol_s1",
+        "name": "Cent Petites Voix",
+        "type": "skill1",
+        "target": "all_enemies",
+        "multiplier": 1.75,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_light",
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.22
+        },
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "burn"
+          ],
+          "mult": 0.3,
+          "label": "EMBRASÉ +30%"
+        },
+        "description": "Les lanternes de sa poitrine chantent toutes ensemble : 175 % ATQ sur tous les ennemis, DÉF -22 % pendant 2 tours, et +30 % de dégâts sur ceux qui Brûlent."
+      },
+      {
+        "id": "bsol_s2",
+        "name": "Rosace Brisée",
+        "type": "skill2",
+        "target": "single_enemy",
+        "multiplier": 2.7,
+        "hits": 3,
+        "ignoreDefPct": 25,
+        "extraBreakPower": 1,
+        "cooldown": 3,
+        "energyGain": 38,
+        "vfx": "burst_light",
+        "selfBuffs": [
+          {
+            "type": "crit_up",
+            "duration": 2,
+            "value": 20
+          }
+        ],
+        "description": "Sa couronne vole en éclats sur une cible : 3 coups (270 % ATQ, 25 % ignore DÉF, +1 Brise-Garde), puis elle gagne +20 % de Taux Crit pendant 2 tours."
+      }
+    ],
+    "ultimate": {
+      "id": "bsol_ult",
+      "name": "LA PREMIÈRE AUBE",
+      "target": "all_enemies",
+      "multiplier": 3.5,
+      "vfx": "ult_light",
+      "statusEffect": {
+        "type": "burn",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.08
+      },
+      "allyBuffs": [
+        {
+          "type": "atk_up",
+          "duration": 2,
+          "value": 0.15
+        }
+      ],
+      "cutInText": "REGARDEZ… LE JOUR SE LÈVE !",
+      "jpLine": "見て……夜が明ける！",
+      "voiceFile": "/assets/audio/voices/seraphina_ult.mp3",
+      "description": "Elle ouvre son cœur et l'aube se lève sur tout le champ de bataille : 350 % ATQ sur tous les ennemis, Brûlure pendant 2 tours, et +15 % ATQ pour toute l'équipe pendant 2 tours."
+    }
+  },
+  {
+    "id": "boss_dawn_smith",
+    "name": "Halvar",
+    "title": "Le Forgeron de l'Aube",
+    "rarity": 5,
+    "element": "flame",
+    "role": "Destructeur",
+    "isBossExclusive": true,
+    "description": "Il a cherché pendant des siècles à rallumer le jour pour sa fille. Elle l'attendait depuis toujours, dans une petite lanterne. Il forge encore, mais plus jamais avec le cœur des autres.",
+    "quote": "J'ai forgé cent soleils. Le seul qui comptait tenait dans une lanterne.",
+    "assets": {
+      "portrait": "/assets/enemies/dawn_smith.webp",
+      "full": "/assets/enemies/dawn_smith.webp",
+      "sprite": "/assets/enemies/dawn_smith.webp"
+    },
+    "baseStats": {
+      "hp": 2280,
+      "atk": 486,
+      "def": 262,
+      "spd": 102,
+      "critRate": 16,
+      "critDmg": 175
+    },
+    "growthPerLevel": {
+      "hp": 80,
+      "atk": 21,
+      "def": 10,
+      "spd": 0.5
+    },
+    "passive": {
+      "id": "bhal_passive",
+      "name": "Cœur à Nu",
+      "cooldown": 0,
+      "description": "Sa forge brûle plus fort quand il souffre : jusqu'à +45 % ATQ à mesure que sa vie baisse."
+    },
+    "skills": [
+      {
+        "id": "bhal_basic",
+        "name": "Marteau-Cage",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.32,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "burst_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 0.6,
+          "duration": 2,
+          "value": 0.06
+        },
+        "description": "Un coup lourd (132 % ATQ), avec 60 % de chances de Brûler la cible pendant 2 tours."
+      },
+      {
+        "id": "bhal_s1",
+        "name": "Rivière de Fonte",
+        "type": "skill1",
+        "target": "all_enemies",
+        "multiplier": 1.7,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "wave_flame",
+        "statusEffect": {
+          "type": "burn",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.08
+        },
+        "description": "Le métal en fusion recouvre le sol : 170 % ATQ sur tous les ennemis et Brûlure pendant 2 tours."
+      },
+      {
+        "id": "bhal_s2",
+        "name": "Frapper tant qu'il est Chaud",
+        "type": "skill2",
+        "target": "single_enemy",
+        "multiplier": 3.0,
+        "hits": 3,
+        "ignoreDefPct": 20,
+        "extraBreakPower": 2,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "burst_flame",
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "burn"
+          ],
+          "mult": 0.35,
+          "label": "EMBRASÉ +35%"
+        },
+        "description": "Trois coups d'enclume sur une cible (300 % ATQ, ignore 20 % de la DÉF, +2 Brise-Garde), et +35 % de dégâts si elle Brûle."
+      }
+    ],
+    "ultimate": {
+      "id": "bhal_ult",
+      "name": "LE DERNIER SOLEIL",
+      "target": "all_enemies",
+      "multiplier": 3.7,
+      "vfx": "ult_flame",
+      "statusEffect": {
+        "type": "burn",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.09
+      },
+      "cutInText": "AUBE… REGARDE. PAPA A RALLUMÉ LE SOLEIL.",
+      "description": "Il met son propre cœur dans son marteau et abat un soleil sur tous les ennemis : 370 % ATQ et Brûlure pendant 2 tours."
+    }
+  },
+  {
+    "id": "asto",
+    "name": "Asto",
+    "title": "Lame de l'Éclipse",
+    "rarity": 6,
+    "element": "shadow",
+    "role": "Assassin",
+    "weapon": "Doubles Dagues Astrales",
+    "isLimitedBanner": true,
+    "description": "Premier Guerrier 6★ surgi du sanctuaire fracturé sous l'Éclipse. Assassin masqué aux Doubles Dagues Astrales, Asto traque et exécute les cibles affaiblies dans une rafale d'éclairs cyan.",
+    "quote": "Sous l'Éclipse, une seule entaille suffit à sceller le destin.",
+    "assets": {
+      "portrait": "/assets/heroes/asto-splash.jpg",
+      "full": "/assets/heroes/asto-splash.jpg",
+      "sprite": "/assets/heroes/asto-sprite.png"
+    },
+    "baseStats": {
+      "hp": 1860,
+      "atk": 565,
+      "def": 195,
+      "spd": 142,
+      "critRate": 30,
+      "critDmg": 200
+    },
+    "growthPerLevel": {
+      "hp": 64,
+      "atk": 24.5,
+      "def": 7.4,
+      "spd": 0.82
+    },
+    "passive": {
+      "id": "asto_passive",
+      "name": "Verdict d'Éclipse",
+      "cooldown": 0,
+      "description": "+35% de dégâts et 25% d'ignore DÉF contre les cibles à 40% PV ou moins. Exécute instantanément tout ennemi normal ou élite laissé sous 15% PV (sur les Boss : coup bonus cyan de +20% dégâts). Soif d'Éclipse : chaque élimination réduit ses temps de recharge de 1 tour et confère +10% ATQ pour le combat (max 3 cumuls)."
+    },
+    "skills": [
+      {
+        "id": "asto_basic",
+        "name": "Double Entaille Astrale",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.28,
+        "hits": 2,
+        "bonusCritRate": 15,
+        "cooldown": 0,
+        "energyGain": 30,
+        "vfx": "asto_double_slash",
+        "description": "Frappe 2 fois avec ses Doubles Dagues Astrales (2×64% ATQ, +15% Taux Crit). Si la cible est sous 40% PV, gagne +30% de taux critique et +10% de jauge d'Ultime bonus sur le second coup."
+      },
+      {
+        "id": "asto_s1",
+        "name": "Entaille du Verdict",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.45,
+        "ignoreDefPct": 20,
+        "extraBreakPower": 1,
+        "cooldown": 3,
+        "energyGain": 36,
+        "vfx": "asto_verdict_slash",
+        "description": "Lourde frappe monocible (245% ATQ, 20% ignore DÉF, +1 Brise-Garde), +50% de dégâts si la cible est sous 40% PV. Si l'attaque tue la cible, son temps de recharge est immédiatement réinitialisé et Asto gagne un Bouclier d'Ombre."
+      }
+    ],
+    "ultimate": {
+      "id": "asto_ult",
+      "name": "ÉCLIPSE JUMELLE",
+      "target": "single_enemy",
+      "multiplier": 3.75,
+      "bonusCritRate": 15,
+      "bonusCritDmg": 25,
+      "vfx": "asto_twin_eclipse",
+      "cutInText": "SOUS L'ÉCLIPSE, TON VERDICT EST SCELLÉ — ÉCLIPSE JUMELLE !",
+      "description": "Rafale de 5 coups de dagues monocible (375% ATQ), dégâts augmentés selon les PV manquants (jusqu'à +60% sous 40% PV). Chaîne d'exécution : si la cible est éliminée, Asto rejoue immédiatement (max 1 tour bonus par manche) et récupère 45% de jauge d'Ultime."
+    }
+  },
+  {
+    "id": "astree",
+    "name": "Kira",
+    "title": "La Déicide",
+    "rarity": 6,
+    "element": "lightning",
+    "role": "Assassin et soutien",
+    "weapon": "Tranche-Ciel, lame gravée de runes",
+    "isLimitedBanner": true,
+    "description": "La sœur cachée d’Asto. Elle a vaincu un dieu et lui a pris sa foudre. Depuis, plus personne ne se souvient d’elle, pas même son frère.",
+    "quote": "Un dieu m’a dit que je mourrais. Il parlait beaucoup, pour un mort.",
+    "assets": {
+      "portrait": "/assets/characters/astree/full.webp",
+      "full": "/assets/characters/astree/full.webp",
+      "sprite": "/assets/characters/astree/full.webp"
+    },
+    "baseStats": {
+      "hp": 2150,
+      "atk": 545,
+      "def": 212,
+      "spd": 139,
+      "critRate": 24,
+      "critDmg": 180
+    },
+    "growthPerLevel": {
+      "hp": 68,
+      "atk": 23.5,
+      "def": 7.8,
+      "spd": 0.8
+    },
+    "passive": {
+      "id": "astree_passive",
+      "name": "Foudre Volée",
+      "cooldown": 0,
+      "description": "+25 % de dégâts contre les ennemis électrocutés. Quand elle élimine un ennemi, toute l’équipe gagne 10 % de jauge d’ultime. Rivalité : si Asto est dans l’équipe, chaque ennemi éliminé par l’un donne aussi 20 % de jauge à l’autre."
+    },
+    "skills": [
+      {
+        "id": "astree_basic",
+        "name": "Lame Blasphème",
+        "type": "basic",
+        "target": "single_enemy",
+        "multiplier": 1.24,
+        "hits": 2,
+        "energyGrantLowestAlly": 6,
+        "cooldown": 0,
+        "energyGain": 30,
+        "statusEffect": {
+          "type": "electrocution",
+          "chance": 0.7,
+          "duration": 2,
+          "value": 0.15
+        },
+        "vfx": "slash_lightning",
+        "description": "Deux coups (124 % de l’attaque) avec 70 % de chances d’électrocuter la cible : -15 % d’attaque pendant 2 tours. Donne 6 % de jauge à l’allié qui en a le moins."
+      },
+      {
+        "id": "astree_s1",
+        "name": "Marque du Dieu Mort",
+        "type": "skill1",
+        "target": "single_enemy",
+        "multiplier": 2.5,
+        "ignoreDefPct": 20,
+        "extraBreakPower": 1,
+        "allyEnergyGrant": 6,
+        "cooldown": 3,
+        "energyGain": 36,
+        "statusEffect": {
+          "type": "def_down",
+          "chance": 1,
+          "duration": 2,
+          "value": 0.3
+        },
+        "bonusDmgVsStatus": {
+          "statuses": [
+            "electrocution",
+            "paralysis"
+          ],
+          "mult": 0.3,
+          "label": "FOUDRE VOLÉE +30%"
+        },
+        "vfx": "burst_lightning",
+        "description": "Un coup lourd (250 % de l’attaque) qui ignore 20 % de la défense et brise mieux la garde, avec 30 % de dégâts en plus si la cible est électrocutée ou paralysée. La cible perd 30 % de défense pendant 2 tours, et toute l’équipe gagne 6 % de jauge."
+      },
+      {
+        "id": "astree_s2",
+        "name": "Serment des Runes",
+        "type": "skill2",
+        "target": "all_allies",
+        "multiplier": 0,
+        "cooldown": 4,
+        "energyGain": 34,
+        "cleanseLowestAlly": true,
+        "allyBuffs": [
+          {
+            "type": "atk_up",
+            "duration": 2,
+            "value": 0.25
+          },
+          {
+            "type": "crit_up",
+            "duration": 2,
+            "value": 15
+          },
+          {
+            "type": "spd_up",
+            "duration": 2,
+            "value": 0.15
+          }
+        ],
+        "vfx": "astree_runes",
+        "description": "Ses runes entourent l’équipe : +25 % d’attaque, +15 % de chances de critique et +15 % de vitesse pendant 2 tours. Retire un malus à l’allié le plus faible."
+      }
+    ],
+    "ultimate": {
+      "id": "astree_ult",
+      "name": "FOUDRE VIOLETTE",
+      "target": "all_enemies",
+      "multiplier": 3,
+      "bonusCritRate": 15,
+      "bonusCritDmg": 20,
+      "statusEffect": {
+        "type": "electrocution",
+        "chance": 1,
+        "duration": 2,
+        "value": 0.25
+      },
+      "energyGrantOtherAllies": 15,
+      "allyBuffs": [
+        {
+          "type": "atk_up",
+          "duration": 2,
+          "value": 0.2
+        }
+      ],
+      "vfx": "ult_lightning",
+      "cutInText": "J’AI DÉJÀ TUÉ UN DIEU. TU ES QUOI, TOI ?",
+      "description": "Elle rejoue la mort du dieu sur tous les ennemis (300 % de l’attaque) et les électrocute : -25 % d’attaque pendant 2 tours. Les alliés gagnent 15 % de jauge et 20 % d’attaque pendant 2 tours."
+    }
+  }
+]
