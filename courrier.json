@@ -13,6 +13,20 @@
  ],
  "privees": [
   {
+   "id": "createur-2612-c",
+   "de": "equipe",
+   "titre": "Un sac d’or",
+   "texte": "Bonjour {nom},\n\nQuatre cent mille pièces pour le créateur du jeu.\n\nLa mer, le bal, la veillée ou la berceuse : à vous de choisir où elles iront.",
+   "date": "2026-12-26T17:08:34Z",
+   "fin": "2027-01-25T17:08:34Z",
+   "cadeau": {
+    "gold": 400000
+   },
+   "pour": [
+    "a1b4b4783da216ba"
+   ]
+  },
+  {
    "id": "createur-2612-b",
    "de": "equipe",
    "titre": "Encore un peu d’or",
