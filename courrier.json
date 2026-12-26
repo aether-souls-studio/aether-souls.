@@ -13,6 +13,21 @@
  ],
  "privees": [
   {
+   "id": "createur-2612",
+   "de": "equipe",
+   "titre": "Pour le créateur du jeu",
+   "texte": "Bonjour {nom},\n\nVoici de quoi éveiller vos héros et tester tout ce que vous avez imaginé.\n\nLe jeu est à vous. Amusez-vous bien.",
+   "date": "2026-12-26T16:24:33Z",
+   "fin": "2027-01-25T16:24:33Z",
+   "cadeau": {
+    "gold": 1000000,
+    "awakenStars": 200
+   },
+   "pour": [
+    "a1b4b4783da216ba"
+   ]
+  },
+  {
    "id": "merci-prive-2612",
    "de": "equipe",
    "titre": "Un cadeau rien que pour vous",
