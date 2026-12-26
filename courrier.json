@@ -10,5 +10,21 @@
    "cadeau": {},
    "heros": "soleil_noir"
   }
+ ],
+ "privees": [
+  {
+   "id": "merci-prive-2612",
+   "de": "equipe",
+   "titre": "Un cadeau rien que pour vous",
+   "texte": "Bonjour {nom},\n\nMerci de jouer à Aether Souls depuis le début. Voici deux millions de pièces, et personne d’autre ne les a reçues.\n\nDépensez-les bien. Ou pas.",
+   "date": "2026-12-26T15:09:44Z",
+   "fin": "2027-01-25T15:09:44Z",
+   "cadeau": {
+    "gold": 2000000
+   },
+   "pour": [
+    "4eb26d9ea7be9a8a"
+   ]
+  }
  ]
 }
