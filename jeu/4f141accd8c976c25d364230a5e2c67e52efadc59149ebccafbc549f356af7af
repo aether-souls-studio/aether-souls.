@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#09080d" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="AETHER SOULS" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <link rel="preload" as="image" href="./assets/ui/titre.webp" />
+    <title>AETHER SOULS — Gacha RPG Aventure</title>
+    <script type="module" crossorigin src="./assets/index-CD5MOcYr.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BAbNhTnv.css">
+  </head>
+  <body class="bg-[#07090f] text-slate-100 antialiased overflow-hidden select-none">
+    <div id="root"></div>
+  </body>
+</html>
