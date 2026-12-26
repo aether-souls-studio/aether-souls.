@@ -13,6 +13,21 @@
  ],
  "privees": [
   {
+   "id": "createur-2612-lien",
+   "de": "equipe",
+   "titre": "Pour tes héros",
+   "texte": "{nom},\n\nVoilà de quoi gâter toute la troupe : des souvenirs et du thé à leur offrir.\n\nIls ont hâte de passer un moment avec toi.",
+   "date": "2026-12-26T21:42:13Z",
+   "fin": "2027-01-25T21:42:13Z",
+   "cadeau": {
+    "giftMemoryShards": 100,
+    "giftAstralTea": 100
+   },
+   "pour": [
+    "a1b4b4783da216ba"
+   ]
+  },
+  {
    "id": "createur-2612-c",
    "de": "equipe",
    "titre": "Un sac d’or",
