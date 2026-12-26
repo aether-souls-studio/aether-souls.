@@ -1,1 +1,14 @@
-{ "lettres": [] }
+{
+ "lettres": [
+  {
+   "id": "ouverture-orin",
+   "de": "equipe",
+   "titre": "Merci d’être là dès le début",
+   "texte": "Bonjour {nom},\n\nAether Souls ouvre ses portes, et quelqu’un veut se joindre à vous.\n\nIl s’appelle Orin. Il est petit, têtu, et il porte un soleil dans la poitrine. Prenez soin de lui : il va grandir.",
+   "date": "2026-12-26T02:36:17Z",
+   "fin": "2027-02-24T02:36:17Z",
+   "cadeau": {},
+   "heros": "soleil_noir"
+  }
+ ]
+}
