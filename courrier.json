@@ -13,6 +13,20 @@
  ],
  "privees": [
   {
+   "id": "createur-2612-b",
+   "de": "equipe",
+   "titre": "Encore un peu d’or",
+   "texte": "Bonjour {nom},\n\nUn million de pièces de plus, pour le créateur du jeu.\n\nCette fois, essayez de les garder plus d’une heure.",
+   "date": "2026-12-26T16:41:06Z",
+   "fin": "2027-01-25T16:41:06Z",
+   "cadeau": {
+    "gold": 1000000
+   },
+   "pour": [
+    "a1b4b4783da216ba"
+   ]
+  },
+  {
    "id": "createur-2612",
    "de": "equipe",
    "titre": "Pour le créateur du jeu",
