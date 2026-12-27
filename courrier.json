@@ -1,6 +1,17 @@
 {
  "lettres": [
   {
+   "id": "banniere-silas-meline",
+   "de": "equipe",
+   "titre": "Deux places au premier rang",
+   "texte": "Bonjour {nom},\n\nLe rideau se lève sur deux nouveaux héros : Silas, le Chef d’Orchestre, et Méline, la Dame aux Méduses.\n\nPour fêter leur arrivée, voici 500 orbes. De quoi faire vingt tirages sur le portail « À l’affiche ».\n\nBonne chance, et bon spectacle !",
+   "date": "2026-12-27T00:25:42Z",
+   "fin": "2027-01-10T00:25:42Z",
+   "cadeau": {
+    "orbs": 500
+   }
+  },
+  {
    "id": "ouverture-orin",
    "de": "equipe",
    "titre": "Merci d’être là dès le début",
