@@ -24,6 +24,20 @@
  ],
  "privees": [
   {
+   "id": "createur-2712-thes",
+   "de": "equipe",
+   "titre": "Une montagne de thé",
+   "texte": "Bonjour {nom},\n\nVoici 100 thés à offrir à vos héros. Silas le prend sans sucre, Méline avec un nuage de lait.",
+   "date": "2026-12-27T01:01:38Z",
+   "fin": "2027-01-26T01:01:38Z",
+   "cadeau": {
+    "giftAstralTea": 100
+   },
+   "pour": [
+    "a1b4b4783da216ba"
+   ]
+  },
+  {
    "id": "createur-2712-orbes",
    "de": "equipe",
    "titre": "Pour le créateur",
