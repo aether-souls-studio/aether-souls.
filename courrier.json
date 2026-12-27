@@ -24,6 +24,20 @@
  ],
  "privees": [
   {
+   "id": "createur-2712-orbes",
+   "de": "equipe",
+   "titre": "Pour le créateur",
+   "texte": "Bonjour {nom},\n\nVoici 1 500 orbes, de quoi faire soixante tirages. Silas et Méline vous attendent !",
+   "date": "2026-12-27T00:38:51Z",
+   "fin": "2027-01-26T00:38:51Z",
+   "cadeau": {
+    "orbs": 1500
+   },
+   "pour": [
+    "a1b4b4783da216ba"
+   ]
+  },
+  {
    "id": "createur-2612-lien",
    "de": "equipe",
    "titre": "Pour tes héros",
