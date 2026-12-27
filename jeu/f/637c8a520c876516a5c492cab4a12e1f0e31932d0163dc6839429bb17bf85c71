@@ -1,0 +1,8 @@
+Déposez vos musiques de fond (.mp3) dans ce dossier pour remplacer automatiquement le synthétiseur intégré :
+
+- bgm_menu.mp3    : Écran d'accueil, Caserne, Équipe, Reliques, Histoire, Quêtes
+- bgm_battle.mp3  : Combats normaux (Histoire & Farm)
+- bgm_boss.mp3    : Combats de Boss, Tour d'Ascension & Événement
+- bgm_summon.mp3  : Portail d'Invocation Gacha
+
+Les voix japonaises des Ultimes se trouvent dans le sous-dossier ./voices/.
