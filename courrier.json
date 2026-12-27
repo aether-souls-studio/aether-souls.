@@ -38,6 +38,21 @@
  ],
  "privees": [
   {
+   "id": "createur-2712-xp-or",
+   "de": "equipe",
+   "titre": "De quoi monter tout le monde",
+   "texte": "Bonjour {nom},\n\nVoici 10 000 cristaux d’expérience et 2 millions d’or. Garance a tout remonté de la mine en chantant.",
+   "date": "2026-12-27T15:16:39Z",
+   "fin": "2027-01-26T15:16:39Z",
+   "cadeau": {
+    "xpCrystals": 10000,
+    "gold": 2000000
+   },
+   "pour": [
+    "a1b4b4783da216ba"
+   ]
+  },
+  {
    "id": "createur-2712-thes3",
    "de": "equipe",
    "titre": "Toujours du thé",
