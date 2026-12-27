@@ -38,6 +38,20 @@
  ],
  "privees": [
   {
+   "id": "createur-2712-thes2",
+   "de": "equipe",
+   "titre": "Encore du thé",
+   "texte": "Bonjour {nom},\n\nVoici 200 thés à offrir. Basile demande le sien avec une paille.",
+   "date": "2026-12-27T14:57:37Z",
+   "fin": "2027-01-26T14:57:37Z",
+   "cadeau": {
+    "giftAstralTea": 200
+   },
+   "pour": [
+    "a1b4b4783da216ba"
+   ]
+  },
+  {
    "id": "createur-2712-orbes2",
    "de": "equipe",
    "titre": "Une poignée d’étoiles",
