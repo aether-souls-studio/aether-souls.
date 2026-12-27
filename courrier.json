@@ -1,6 +1,20 @@
 {
  "lettres": [
   {
+   "id": "maj-1-2",
+   "de": "equipe",
+   "titre": "La mise à jour 1.2 est là !",
+   "texte": "Bonjour {nom},\n\nQuatre ultimes entièrement refaits, un nouveau plateau de combat, neuf temples à conquérir… et une horloge qui ne sonne plus. « Le Treizième Coup » vient de commencer.\n\nPour fêter la mise à jour 1.2, voici un beau cadeau pour toute votre équipe. Merci de jouer avec nous !\n\nBonne chance, et à minuit.",
+   "date": "2026-12-27T12:30:00Z",
+   "fin": "2027-01-10T12:30:00Z",
+   "cadeau": {
+    "orbs": 500,
+    "gold": 200000,
+    "awakenStars": 25,
+    "giftAstralTea": 15
+   }
+  },
+  {
    "id": "banniere-silas-meline",
    "de": "equipe",
    "titre": "Deux places au premier rang",
