@@ -38,6 +38,20 @@
  ],
  "privees": [
   {
+   "id": "createur-2712-orbes2",
+   "de": "equipe",
+   "titre": "Une poignée d’étoiles",
+   "texte": "Bonjour {nom},\n\nVoici 2 000 orbes. Naël jure qu’il n’en a volé aucune en route.",
+   "date": "2026-12-27T13:36:54Z",
+   "fin": "2027-01-26T13:36:54Z",
+   "cadeau": {
+    "orbs": 2000
+   },
+   "pour": [
+    "a1b4b4783da216ba"
+   ]
+  },
+  {
    "id": "createur-2712-or",
    "de": "equipe",
    "titre": "Un coffre bien rempli",
