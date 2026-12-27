@@ -24,6 +24,20 @@
  ],
  "privees": [
   {
+   "id": "createur-2712-or",
+   "de": "equipe",
+   "titre": "Un coffre bien rempli",
+   "texte": "Bonjour {nom},\n\nVoici un million d’or. Ne dépensez pas tout chez le forgeron.",
+   "date": "2026-12-27T01:34:33Z",
+   "fin": "2027-01-26T01:34:33Z",
+   "cadeau": {
+    "gold": 1000000
+   },
+   "pour": [
+    "a1b4b4783da216ba"
+   ]
+  },
+  {
    "id": "createur-2712-thes",
    "de": "equipe",
    "titre": "Une montagne de thé",
