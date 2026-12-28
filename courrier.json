@@ -1,6 +1,17 @@
 {
  "lettres": [
   {
+   "id": "collab-lancement-750",
+   "de": "equipe",
+   "titre": "Événement collaboratif",
+   "texte": "Bonjour {nom},\n\nVoici un cadeau pour célébrer le début de l'événement collaboratif.",
+   "date": "2026-12-28T05:30:00Z",
+   "fin": "2027-01-28T05:30:00Z",
+   "cadeau": {
+    "orbs": 750
+   }
+  },
+  {
    "id": "maj-1-2",
    "de": "equipe",
    "titre": "La mise à jour 1.2 est là !",
