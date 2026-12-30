@@ -49,6 +49,21 @@
  ],
  "privees": [
   {
+   "id": "createur-3012-thes-eveil",
+   "de": "equipe",
+   "titre": "Thés et pierres d’éveil pour le créateur",
+   "texte": "Bonjour {nom},\n\nVoici 300 thés astraux et 300 pierres d’éveil de plus pour monter tes héros au sommet !",
+   "date": "2026-12-30T12:20:00Z",
+   "fin": "2027-01-30T12:20:00Z",
+   "cadeau": {
+    "giftAstralTea": 300,
+    "awakenStars": 300
+   },
+   "pour": [
+    "30634875f36e7d69"
+   ]
+  },
+  {
    "id": "createur-3012-thes300",
    "de": "equipe",
    "titre": "Une grande théière pour le créateur",
