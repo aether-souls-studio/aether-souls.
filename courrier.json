@@ -49,6 +49,20 @@
  ],
  "privees": [
   {
+   "id": "createur-3012-or2m",
+   "de": "equipe",
+   "titre": "2 millions d’or pour le créateur",
+   "texte": "Bonjour {nom},\n\nVoici 2 000 000 d’or de plus dans le coffre. De quoi monter toutes tes reliques 6★ sans compter !",
+   "date": "2026-12-30T15:26:00Z",
+   "fin": "2027-01-30T15:26:00Z",
+   "cadeau": {
+    "gold": 2000000
+   },
+   "pour": [
+    "30634875f36e7d69"
+   ]
+  },
+  {
    "id": "createur-3012-xp5000",
    "de": "equipe",
    "titre": "5 000 cristaux d’expérience",
