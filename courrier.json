@@ -49,6 +49,20 @@
  ],
  "privees": [
   {
+   "id": "createur-3012-thes300",
+   "de": "equipe",
+   "titre": "Une grande théière pour le créateur",
+   "texte": "Bonjour {nom},\n\nVoici 300 thés astraux tout chauds. Urahara insiste pour que tu prennes le temps de savourer entre deux combats.",
+   "date": "2026-12-30T11:39:00Z",
+   "fin": "2027-01-30T11:39:00Z",
+   "cadeau": {
+    "giftAstralTea": 300
+   },
+   "pour": [
+    "a1b4b4783da216ba"
+   ]
+  },
+  {
    "id": "createur-2712-xp-or",
    "de": "equipe",
    "titre": "De quoi monter tout le monde",
