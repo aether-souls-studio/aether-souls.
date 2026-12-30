@@ -49,6 +49,20 @@
  ],
  "privees": [
   {
+   "id": "createur-3012-xp5000",
+   "de": "equipe",
+   "titre": "5 000 cristaux d’expérience",
+   "texte": "Bonjour {nom},\n\nVoici 5 000 cristaux d’expérience pour monter tes nouveaux héros au niveau max !",
+   "date": "2026-12-30T15:20:00Z",
+   "fin": "2027-01-30T15:20:00Z",
+   "cadeau": {
+    "xpCrystals": 5000
+   },
+   "pour": [
+    "30634875f36e7d69"
+   ]
+  },
+  {
    "id": "createur-3012-thes-eveil",
    "de": "equipe",
    "titre": "Thés et pierres d’éveil pour le créateur",
