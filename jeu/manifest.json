@@ -1,6 +1,6 @@
 {
-  "build": 106,
-  "version": "1.27",
+  "build": 107,
+  "version": "1.28",
   "files": {
     "assets/audio/combat/competences.ogg": [
       "294becf491f169ceb7a7ed55d91c41ed74e12d741196e4299bcfa8495895ad18",
@@ -86,6 +86,10 @@
       "76d74dab6021135d8e49f45a825f413f7cce418ecfc6976207c4116b595d7fe8",
       2254329
     ],
+    "assets/backgrounds/arena_clover_hage.png": [
+      "d74d2f16a6a17f6891397bddd5e6866c7566805b8a7331a842e2a93b42b7bcd6",
+      1640611
+    ],
     "assets/backgrounds/arena_cristal.webp": [
       "50fcd6f6d15d018ccdffcfb2f8a23e71344159b779beeace546ab17e1dea859f",
       66736
@@ -165,6 +169,10 @@
     "assets/backgrounds/menu_bg.avif": [
       "9c7a3e6dcf3eafbf6da6a0904eb6ad45d5d4f3232e143c8122eca46a33d53a96",
       52633
+    ],
+    "assets/black_clover/asta.png": [
+      "af973184d909179efa42108bf804f6e94439014f6c4ad061f3da771aced9dd85",
+      651118
     ],
     "assets/bleach/aizen.png": [
       "5f5153f589bfbfa179b51e9ab4625020c5fe0d759b611c43135d8dfa4c4586d3",
@@ -1334,13 +1342,13 @@
       "d2c6aa48297cf37d656b6303ba102aee06acf01009766dbebed2bec00cb84962",
       750836
     ],
-    "assets/index-Cq3asyqs.css": [
-      "e9b50361c648ff8202b46c95fe9ba5bea9619b5caad4734bc996032df56013a4",
-      537053
+    "assets/index-Bxr1Gdfs.js": [
+      "30827c3dc7ac69deef9b1875137fdea808ce8c691afda34111799b0158eef960",
+      3140065
     ],
-    "assets/index-Dhn66LvH.js": [
-      "698a86fb7f6b04518e5cd4f4177f229d1544a55f70e4c4f896841ee8669cc17c",
-      3138888
+    "assets/index-CxzCfOaX.css": [
+      "2153f8b2f8f1aaf5a0d57c3e387221ae42278e76563a82e8c4a54c4624e8bc2a",
+      537440
     ],
     "assets/loading-bg.jpg": [
       "c14f61c496fb5f3901e4a3cd367f75f5994a6630d15d373e75ef9414b5f696ff",
@@ -2615,7 +2623,7 @@
       663123
     ],
     "index.html": [
-      "b3cbf447dcc80209f2bb95176078180858bf711aaeeef2963c17ef0846cebfe7",
+      "74fbcb4aff6328b7b04481d25dd564b45476b5d10593167df5f12b0e35c38ec3",
       1178
     ],
     "lanceur/fonts/etoile.woff2": [
