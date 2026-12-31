@@ -1,6 +1,6 @@
 {
-  "build": 103,
-  "version": "1.24",
+  "build": 104,
+  "version": "1.25",
   "files": {
     "assets/audio/combat/competences.ogg": [
       "294becf491f169ceb7a7ed55d91c41ed74e12d741196e4299bcfa8495895ad18",
@@ -178,13 +178,13 @@
       "8e6350880f80e9f1eca0652a4ce2e349d5ae6931813030454b7c53871ca87d87",
       535883
     ],
-    "assets/bleach/askin.png": [
-      "90a96dbb2740364c9e8ecb0f901cf6586da1158344d71a2604df6f9b766ee689",
-      829728
-    ],
     "assets/bleach/as_nodt.png": [
       "8e20650553b70f7f01168df0bc74270fd0a9599cfcfcfd3c637046184cfa8efc",
       616031
+    ],
+    "assets/bleach/askin.png": [
+      "90a96dbb2740364c9e8ecb0f901cf6586da1158344d71a2604df6f9b766ee689",
+      829728
     ],
     "assets/bleach/ayon.png": [
       "1bd8ba6b29c4244cd4de8aee57079d2232d5a2ed48c616f3fe05dad67aebf2b3",
@@ -230,13 +230,13 @@
       "2f9e9753317114f488713fcfed21e951e026fb418f46d13e3f8297cbbb4d8dd9",
       107346
     ],
-    "assets/bleach/face/bleach_askin.png": [
-      "95d14d803bf4fd70fa9f268ac31bd371a30ae098dd4cc8bc32caa980a06f6d6d",
-      119194
-    ],
     "assets/bleach/face/bleach_as_nodt.png": [
       "629cb12681fca78a0f4bc50b4d87d728e133922de62414bc54e7505b51438463",
       109559
+    ],
+    "assets/bleach/face/bleach_askin.png": [
+      "95d14d803bf4fd70fa9f268ac31bd371a30ae098dd4cc8bc32caa980a06f6d6d",
+      119194
     ],
     "assets/bleach/face/bleach_ayon.png": [
       "5ce88e6a18c3aa1ce9dfee33c9dc29583a56c82ad5b43e719a88f8e2aba3fc1f",
@@ -570,6 +570,10 @@
       "11981c9ebd30a25a887c64c0dd7701fcdd167271ba4eaf1d3c0a565ab2cdc174",
       1215403
     ],
+    "assets/characters/_README.txt": [
+      "a016cbfc3c99e6e10cea6ffba131d106312625622af501fef8cdcae591ec53e1",
+      1213
+    ],
     "assets/characters/akira/full.png": [
       "c6437c84fd15daf52c0d25ec2245d67af7ec4ccd6e4d6625cd987b1461d55b3d",
       660112
@@ -769,10 +773,6 @@
     "assets/characters/yuna/full.png": [
       "5a73ad95583ee5cb398ccb2bcf8715343f956eb07d2b2de0ec4331df781f8ca0",
       712728
-    ],
-    "assets/characters/_README.txt": [
-      "a016cbfc3c99e6e10cea6ffba131d106312625622af501fef8cdcae591ec53e1",
-      1213
     ],
     "assets/enemies/aldric.webp": [
       "113c5fab3d246a9403609a5dc7bb90340c6e335f2d35728552299d8ba0ce176c",
@@ -1334,13 +1334,13 @@
       "d2c6aa48297cf37d656b6303ba102aee06acf01009766dbebed2bec00cb84962",
       750836
     ],
-    "assets/index-Dn5ypgN9.css": [
-      "3d85d6073f6bcbab0926f1789304c50173ee927a02e30b9851a390878b2caa2c",
-      533106
+    "assets/index-BE3jIUKq.js": [
+      "66d271d17cc59d6ade3b39d7e85be0d6f143c383ccf5b773538207538e64f55e",
+      3136560
     ],
-    "assets/index-DsW3To6B.js": [
-      "a9c6b565d2786d556c3149a07474e1cc3161ccd7f7fafa40c7ca962a51fdfd7a",
-      3130961
+    "assets/index-Cq3asyqs.css": [
+      "e9b50361c648ff8202b46c95fe9ba5bea9619b5caad4734bc996032df56013a4",
+      537053
     ],
     "assets/loading-bg.jpg": [
       "c14f61c496fb5f3901e4a3cd367f75f5994a6630d15d373e75ef9414b5f696ff",
@@ -1758,14 +1758,6 @@
       "67a4975c819b87210fc1a38873a0a3d91dbd2ddbaba1b93eff2d2a633df36815",
       13802
     ],
-    "assets/ui/nuit/face/celia.webp": [
-      "c807a09a5da2c90e65e8813b9b707a3ce801d047851aee8fe3ed7c012390327d",
-      11926
-    ],
-    "assets/ui/nuit/face/corvin.webp": [
-      "ceb3c2347eede6ea645932fe1067a16a476735ea771609efb581669b43696363",
-      10788
-    ],
     "assets/ui/nuit/face/c_aldric.webp": [
       "e65147d373d1270ddb59508cc5ca7f9f6e1c1c24625a85e4258b03d990939387",
       10106
@@ -1837,6 +1829,14 @@
     "assets/ui/nuit/face/c_ysee.webp": [
       "ca44635cb1ea016d2d9a2fa79dc4b5ba159228a75253b768e2bbeaf5af81bed0",
       12662
+    ],
+    "assets/ui/nuit/face/celia.webp": [
+      "c807a09a5da2c90e65e8813b9b707a3ce801d047851aee8fe3ed7c012390327d",
+      11926
+    ],
+    "assets/ui/nuit/face/corvin.webp": [
+      "ceb3c2347eede6ea645932fe1067a16a476735ea771609efb581669b43696363",
+      10788
     ],
     "assets/ui/nuit/face/dara.webp": [
       "0f65323b4c55d49d5bb1a8a35e6b8a6a4c256556be4c8edc26e9e9ee4132ec9f",
@@ -2615,7 +2615,7 @@
       663123
     ],
     "index.html": [
-      "23c8e70e2eff62c52357928a3bffa5923e4be5bd11561937f7781b13b38ca2b5",
+      "565b9151ffc2aa1ea3560e0f104a4df8a17813579cff2dc46db8b33595c3a1ca",
       1178
     ],
     "lanceur/fonts/etoile.woff2": [
