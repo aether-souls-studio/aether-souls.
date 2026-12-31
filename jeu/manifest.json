@@ -1,6 +1,6 @@
 {
-  "build": 104,
-  "version": "1.25",
+  "build": 105,
+  "version": "1.26",
   "files": {
     "assets/audio/combat/competences.ogg": [
       "294becf491f169ceb7a7ed55d91c41ed74e12d741196e4299bcfa8495895ad18",
@@ -1334,13 +1334,13 @@
       "d2c6aa48297cf37d656b6303ba102aee06acf01009766dbebed2bec00cb84962",
       750836
     ],
-    "assets/index-BE3jIUKq.js": [
-      "66d271d17cc59d6ade3b39d7e85be0d6f143c383ccf5b773538207538e64f55e",
-      3136560
-    ],
     "assets/index-Cq3asyqs.css": [
       "e9b50361c648ff8202b46c95fe9ba5bea9619b5caad4734bc996032df56013a4",
       537053
+    ],
+    "assets/index-EwMHbefL.js": [
+      "dee0f3f04c2eb1424626a9c708130e5c16009c5511032ad56c55e9d44f659980",
+      3138160
     ],
     "assets/loading-bg.jpg": [
       "c14f61c496fb5f3901e4a3cd367f75f5994a6630d15d373e75ef9414b5f696ff",
@@ -2499,12 +2499,12 @@
       284329
     ],
     "data/characters.json": [
-      "b4d8bd8bc11e06967e90a3dbe76b6519cb76e37985b648e0a81f6019474759a0",
-      238018
+      "9350b820d9329c19c89d851a17fd155e30b983bed23054e95ce03d97da4dc523",
+      238186
     ],
     "data/enemies.json": [
-      "b29499210986aacb40cf1c123657b5c8a1f37b05d1011a4bd2f62fd5efe2eede",
-      118815
+      "8990115c7b7aac6f2fa82e7e2a97551d59c655f75643cf61934d281e9373cac0",
+      118835
     ],
     "data/quests.json": [
       "a12f8deaf48eb9c7f127e9dd4931c9f28b73f0002b3d56a219c0590ae40c780a",
@@ -2615,7 +2615,7 @@
       663123
     ],
     "index.html": [
-      "565b9151ffc2aa1ea3560e0f104a4df8a17813579cff2dc46db8b33595c3a1ca",
+      "ab11926d41cbc439fa0c24877afbf5f1ac799268d7da603c997c588831b28eda",
       1178
     ],
     "lanceur/fonts/etoile.woff2": [
@@ -2853,6 +2853,10 @@
     "videos/bleach-yhwach-ult.mp4": [
       "bdecabd4fc842fab440cc91223e554401539c07360bfcf4c27ea6dff633c70b8",
       8580977
+    ],
+    "videos/Bénédiction_de_l'Étoile_Polaire_4a5f9829_1080p.mp4": [
+      "74262e66bf523a36dfa32b47da9975a9d05f4b3ddea3fe6c4dc55676ec9219ce",
+      12275827
     ],
     "videos/cassandre-ult.mp4": [
       "4aa8cc50a983a27756a495cf10acd14d1bbd57a38aabc86c1911a99442fea0ae",
