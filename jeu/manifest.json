@@ -1,6 +1,6 @@
 {
-  "build": 105,
-  "version": "1.26",
+  "build": 106,
+  "version": "1.27",
   "files": {
     "assets/audio/combat/competences.ogg": [
       "294becf491f169ceb7a7ed55d91c41ed74e12d741196e4299bcfa8495895ad18",
@@ -1338,9 +1338,9 @@
       "e9b50361c648ff8202b46c95fe9ba5bea9619b5caad4734bc996032df56013a4",
       537053
     ],
-    "assets/index-EwMHbefL.js": [
-      "dee0f3f04c2eb1424626a9c708130e5c16009c5511032ad56c55e9d44f659980",
-      3138160
+    "assets/index-Dhn66LvH.js": [
+      "698a86fb7f6b04518e5cd4f4177f229d1544a55f70e4c4f896841ee8669cc17c",
+      3138888
     ],
     "assets/loading-bg.jpg": [
       "c14f61c496fb5f3901e4a3cd367f75f5994a6630d15d373e75ef9414b5f696ff",
@@ -2615,7 +2615,7 @@
       663123
     ],
     "index.html": [
-      "ab11926d41cbc439fa0c24877afbf5f1ac799268d7da603c997c588831b28eda",
+      "b3cbf447dcc80209f2bb95176078180858bf711aaeeef2963c17ef0846cebfe7",
       1178
     ],
     "lanceur/fonts/etoile.woff2": [
