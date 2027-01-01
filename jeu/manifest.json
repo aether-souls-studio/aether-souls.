@@ -1,6 +1,6 @@
 {
-  "build": 108,
-  "version": "1.29",
+  "build": 109,
+  "version": "1.30",
   "files": {
     "assets/audio/combat/competences.ogg": [
       "294becf491f169ceb7a7ed55d91c41ed74e12d741196e4299bcfa8495895ad18",
@@ -1342,13 +1342,13 @@
       "d2c6aa48297cf37d656b6303ba102aee06acf01009766dbebed2bec00cb84962",
       750836
     ],
-    "assets/index-Kw7LjMp3.js": [
-      "0f82cc99884d38b442aad6ca5ef98693736d61480bb5e5b1c08bd1a49f6d2afa",
-      3140869
+    "assets/index-BUS0AwAH.js": [
+      "5266ddaebd3c12d10daced3d0efa06b05de4fdc86ca682ee48f6de37aabf4ca2",
+      3141120
     ],
-    "assets/index-RsQStF49.css": [
-      "654b7ac104cb916125414e6abfadb5d318854309096db7141d1c1df725dab619",
-      537644
+    "assets/index-DQC6mmZQ.css": [
+      "f69e80107abbbf07499344c87b94f4b523e5b5b334a5c0c4072b33c7e1e7e86b",
+      537643
     ],
     "assets/loading-bg.jpg": [
       "c14f61c496fb5f3901e4a3cd367f75f5994a6630d15d373e75ef9414b5f696ff",
@@ -2623,7 +2623,7 @@
       663123
     ],
     "index.html": [
-      "b7523b86b8a98515ad608d03bd5b413b9cc9b1ceceb9e5396f1da30d85084abd",
+      "34c5a86334745f32a1c0860b7aefe88d2b265336b8b27b604f4a9f265c74ec1f",
       1178
     ],
     "lanceur/fonts/etoile.woff2": [
