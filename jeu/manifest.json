@@ -1,5 +1,5 @@
 {
-  "build": 109,
+  "build": 110,
   "version": "1.30",
   "files": {
     "assets/audio/combat/competences.ogg": [
@@ -145,6 +145,66 @@
     "assets/backgrounds/arena_ruins.png": [
       "f03003f9919178bd10ddb3880aad7fed80fd233bb98d19e383504c2c6485ee6e",
       1039770
+    ],
+    "assets/backgrounds/arena_sds_arene.webp": [
+      "1ba019c60863a2453ac4f0b2c8b7f25c22ef9a78921e55fbac8d056e6e18fd93",
+      241142
+    ],
+    "assets/backgrounds/arena_sds_capitale.webp": [
+      "7b4ec18be889a66bdf7d12b6dec2973bb76024598a2ffd593f51af39342f9fd6",
+      277592
+    ],
+    "assets/backgrounds/arena_sds_cite.webp": [
+      "25e881f5fa8487d898e7bde4c0e45d7cc38984c7ab1a4e181d53a156abe313bd",
+      297260
+    ],
+    "assets/backgrounds/arena_sds_coeur.webp": [
+      "131485ecfff4427afffd3bd4d7c6002de1aacb955062b7c88800cb62cd2531f5",
+      303174
+    ],
+    "assets/backgrounds/arena_sds_falaises.webp": [
+      "204a139a4e7df23d5e58ce98e7426e20f2fa33e294bbd5770ddc8b907871edfc",
+      168860
+    ],
+    "assets/backgrounds/arena_sds_foret.webp": [
+      "e673f8c8107ab5c338e5718ec3993465c2e7a4254a77e876565dd7f85e1cd2eb",
+      281018
+    ],
+    "assets/backgrounds/arena_sds_forge.webp": [
+      "9c9c6016096ad40e5e90938edbf7d10b0f442ead5200510eaea419b7ea5168ea",
+      259322
+    ],
+    "assets/backgrounds/arena_sds_livres.webp": [
+      "8bdd8c02be95993537f9c898a495ee1b194b1bb4d482a783539f9bb6a44dcbd9",
+      192142
+    ],
+    "assets/backgrounds/arena_sds_miroirs.webp": [
+      "3092897f917ab65d7c1fb527dbdc3674de9ed763f5b878cdc0fe5a9814b14183",
+      266660
+    ],
+    "assets/backgrounds/arena_sds_prison.webp": [
+      "5762d15effa19c49edcc1569d11e78d5d63159c2e74c7e018b607eea026fab59",
+      268942
+    ],
+    "assets/backgrounds/arena_sds_ravin.webp": [
+      "08950276008c520af34ef2bc9ba4675e1669ae0fb7e98418341c3c6c9a4f3e0b",
+      140768
+    ],
+    "assets/backgrounds/arena_sds_ruines.webp": [
+      "74fb31d15d6a050b7a9396011151df0594880faed4a70863b22a19708973d9d5",
+      204914
+    ],
+    "assets/backgrounds/arena_sds_taverne.webp": [
+      "58f1f8425db606e48ffd109d540074f47fdb4031ec82aedd1b120c2df1403312",
+      274518
+    ],
+    "assets/backgrounds/arena_sds_tour.webp": [
+      "6a6cd83777b42fa602776b03dae23a467a34a2b830d53bc70f545bd0c085171b",
+      374072
+    ],
+    "assets/backgrounds/arena_sds_tournoi.webp": [
+      "952fdf4ab77f8bdfce76cbc5e3d02410453437f803c80a63f6fab51f047c82ad",
+      194812
     ],
     "assets/backgrounds/arena_seireitei.png": [
       "adb58b943ac3789c3551d00a2ca3e1efa454f0abbb5302338fb766d873b88814",
@@ -1342,9 +1402,9 @@
       "d2c6aa48297cf37d656b6303ba102aee06acf01009766dbebed2bec00cb84962",
       750836
     ],
-    "assets/index-BUS0AwAH.js": [
-      "5266ddaebd3c12d10daced3d0efa06b05de4fdc86ca682ee48f6de37aabf4ca2",
-      3141120
+    "assets/index-Dlh1ehZW.js": [
+      "57e24ad866e852601bcf11b4b0f71bbee88ec771008e01a9e5c46790913d1629",
+      3234474
     ],
     "assets/index-DQC6mmZQ.css": [
       "f69e80107abbbf07499344c87b94f4b523e5b5b334a5c0c4072b33c7e1e7e86b",
@@ -1593,6 +1653,170 @@
     "assets/relics/zephyr_seal.webp": [
       "fc32ef85c82166b37e302d1e45fceed5a4991d9345fc59e7e7ab4446c8611261",
       27796
+    ],
+    "assets/sds/apprenti_masque.webp": [
+      "105e36abb05f8f832d8feb12e0ef1513e1dee750ac0f1390befe62135389431e",
+      139084
+    ],
+    "assets/sds/armure_geante.webp": [
+      "aacd69608f75fc5d4cfbb6ad005d8df12a1d2e0b0f59e22ae454fecd52be78d9",
+      133482
+    ],
+    "assets/sds/ban.webp": [
+      "13eb7baee6a5b2cdb8eb8201c21d612a6272ce5231897ef2a7030517a1c474b8",
+      130454
+    ],
+    "assets/sds/braise_rampante.webp": [
+      "0783e4725682d616bf44084ba793ad953f6dd166b03af1a14fa938610efe37fb",
+      137346
+    ],
+    "assets/sds/cain.webp": [
+      "499b73040896e7ebcdb2b5f80792d0ca87d9c4b5b83cbc506262834da6daec5c",
+      90962
+    ],
+    "assets/sds/chevalier_sans_sommeil.webp": [
+      "d88eac3efbb0bb8aee7ae50af1b6f125f1fe3b15a552d1cce9aef907e48f6e28",
+      165778
+    ],
+    "assets/sds/dard_lanterne.webp": [
+      "3ab1e694e9b40e495daa7365e23ea3cb4815befd11dbddc7e16d057e886f57e7",
+      172804
+    ],
+    "assets/sds/demon_rouge.webp": [
+      "103541b2203d4c59abefe2e37112e35ad6d05ec44a5fcf6d94a35b0e6f3ed479",
+      131240
+    ],
+    "assets/sds/diane.webp": [
+      "72fcb5fa8d79372c53baf47c0e82808090a16a9649d08912784fe36f96d22fa2",
+      101420
+    ],
+    "assets/sds/dreyfus.webp": [
+      "0cae8f306936ec5e60752bb480a8529931368a978f7cc0a91631ea1fb5ff0bd6",
+      120340
+    ],
+    "assets/sds/dreyfus_hero.webp": [
+      "f2ee3aa33e4f57814417095785889f7482454ebd8cf26bc763a0e0ea897f2e7b",
+      121334
+    ],
+    "assets/sds/elizabeth.webp": [
+      "cae66ef40999da8d8a30c7e9b0111b4efbcadda78605b5b6aecc08835084ea18",
+      61630
+    ],
+    "assets/sds/friesia.webp": [
+      "db477d08679379bfbf31cd2289306988b4a1e56d990a11a5959bc556a2ffc915",
+      118468
+    ],
+    "assets/sds/gantelet_errant.webp": [
+      "db26e1c573aa5e7df10d9c794bd554732b332d1d075ea08306b28df8d60bad34",
+      159674
+    ],
+    "assets/sds/garde_ardoise.webp": [
+      "920fb610580b602688989af05520d835b989525ac64f8520b87d3c88172bc02f",
+      144510
+    ],
+    "assets/sds/gowther.webp": [
+      "70022a900d79a02abea5aeeacffe9e91cf56fec2b4610e646e3a54d8cdf8a59a",
+      152038
+    ],
+    "assets/sds/gowther_boss.webp": [
+      "5ff6c9dffd1fef2554f0550be0e7ce60a71c0aa06bcd2a70a2202ca5270ce20c",
+      146570
+    ],
+    "assets/sds/griamore.webp": [
+      "eb084dae98b1f0c7bc5767344b15619b570704cf90b6effd9309f3171a2c4981",
+      79220
+    ],
+    "assets/sds/guila.webp": [
+      "c94473f0111a4767ed9c4b40f82b4d3f801393a09955d218e616e92f1d6617de",
+      90464
+    ],
+    "assets/sds/helbram.webp": [
+      "a9473e11ccd275b61ced82801498798fd85d5fb9f061428843ff890376fbaa6e",
+      132054
+    ],
+    "assets/sds/helbram_humain.webp": [
+      "382bcf48d07eec9a06f3a53e75f9724c18f829b9fc299dcf43a0ca5f8a812f15",
+      107274
+    ],
+    "assets/sds/hendrickson.webp": [
+      "3aae714339bf753ad8e227f0b5cb84a2e00f75208c5410dbf63e061107798ce7",
+      93444
+    ],
+    "assets/sds/hendrickson_demon.webp": [
+      "2987e58b1dd821e51b16eca2a7ba0f6ae3f47dd66b80eb15486f43759c113816",
+      61010
+    ],
+    "assets/sds/hendrickson_demon_hero.webp": [
+      "9725d28af19f6de189226cfc795bb6167092764705a52ac1a164e7da1845d9ec",
+      65870
+    ],
+    "assets/sds/howzer.webp": [
+      "6e461d98aa9ccfe2c4fd6ac72cd4172b70b779ef1604fb1d3d16ff419773b831",
+      91616
+    ],
+    "assets/sds/jericho.webp": [
+      "0ff7e04dc85a20feb53bc5d5166cc2ccfede66e94043fab9c9d9bd1755eb4aae",
+      68830
+    ],
+    "assets/sds/king.webp": [
+      "f1d4e724a35f5dd2d3f987fb9a476f20474452d1236a7678e38a03f1e1c9c085",
+      81260
+    ],
+    "assets/sds/lutteur_foire.webp": [
+      "5a5993e7b693b5c975ee5c0f365fa3bb0b76bd60bccced3e7b726bb14d19b615",
+      171744
+    ],
+    "assets/sds/marmas.webp": [
+      "17098fd6c48aa5f4bed208adef13a5cde648c93d44d0ec245d67d55922d95eac",
+      90038
+    ],
+    "assets/sds/meliodas.webp": [
+      "c51178d0831d65cac31b0a524a9b2845dc45929113f7f80ed7d9e5000bf00249",
+      149594
+    ],
+    "assets/sds/meliodas_demon.webp": [
+      "3bcfd25c89ac7a523393fdd0961e3f192fdf5ed3e85bcbbe844efcc03cf55a67",
+      95586
+    ],
+    "assets/sds/merlin.webp": [
+      "e5629dcd0c3434dcbbe5bf617d588506dbab7c0c9033c71c00c621fce5d84eda",
+      115058
+    ],
+    "assets/sds/merlin_boss.webp": [
+      "a85f1d318e7a2da8813ab66720ee81431d7a311c2b12f87e989d0dcd3d55458b",
+      116610
+    ],
+    "assets/sds/orvane.webp": [
+      "daf0acd5968523406c997c73b5c236c8d6403cf719439659164558d9733c165a",
+      150068
+    ],
+    "assets/sds/pleureur_cendre.webp": [
+      "eaac061c731404e8939425defbda751a90df2bac4ccafa0495b23d7f19a7294a",
+      139462
+    ],
+    "assets/sds/ruin.webp": [
+      "138e3664c29534119ff9cae62e507a4a6cc50fce2a41d78a873cce4ee9b98b36",
+      126590
+    ],
+    "assets/sds/slader.webp": [
+      "36297a116f82be9e9a3473727fa9b46029abe186b2ebff4cbc90c9e38d8940ae",
+      67302
+    ],
+    "assets/sds/taizoo.webp": [
+      "c13adaacf079d73910ce540495168c251b66cbfee74b26c992da1b588d2e5a19",
+      107414
+    ],
+    "assets/sds/traqueur_masque.webp": [
+      "a4d4ba60fb5530ed5f611f07bc5a411508b71751b9eb626635f1c6111602ef49",
+      143622
+    ],
+    "assets/sds/twigo.webp": [
+      "ebe80943c5f3d893f46abfc8d45905412d1112f336e38d0be6d025133ce62fb8",
+      119884
+    ],
+    "assets/sds/vivian.webp": [
+      "271f247787d023353e0835e41ad3b77aa1300cfc53d49d388090aaa2d7a5a402",
+      54834
     ],
     "assets/ui/bois.png": [
       "a98b7936167544f7cf3b6624a959fcb273905a7c94cc4935a4490023eea1cb1c",
@@ -2623,7 +2847,7 @@
       663123
     ],
     "index.html": [
-      "34c5a86334745f32a1c0860b7aefe88d2b265336b8b27b604f4a9f265c74ec1f",
+      "4e1b659d4d100d0d09429eceae588a4bfbbbe5acf271a7260329076726044009",
       1178
     ],
     "lanceur/fonts/etoile.woff2": [
@@ -3013,6 +3237,46 @@
     "videos/ryn-ult.mp4": [
       "2c5bc1872ff2474484b631832ddc5fc242c30ba28e6114949de3b14743fcfa59",
       11349571
+    ],
+    "videos/sds-ban-ult.mp4": [
+      "225d05bbb6ad5dc54fe9f281b9bc450be89f19ae096bc44c0a4be02e1d5e6180",
+      9370017
+    ],
+    "videos/sds-diane-ult.mp4": [
+      "b9fb51991a24d8c3ccb0d4e2f9c47414d87a3d8f4ea7450774f220265d0be8e4",
+      7155106
+    ],
+    "videos/sds-dreyfus-ult.mp4": [
+      "cf5fe269df5a56aabb256e9b25036d9eb3845938a3274b159ebc82f9ce150050",
+      7604258
+    ],
+    "videos/sds-elizabeth-ult.mp4": [
+      "6aceb4d09eb38219990376e5047ad1791ed0fca95002cb3ab0f67c46ecad7da8",
+      8447244
+    ],
+    "videos/sds-gowther-ult.mp4": [
+      "1fb5206744d4066ed5c80f5f3fce1d011fb1f1824ec604cad7bc86a380f3c638",
+      7398265
+    ],
+    "videos/sds-hendrickson-demon-ult.mp4": [
+      "acd7c41b5db26a24be85cce24d2b6c33648ece3fac920359168c679c1e18d95c",
+      9152664
+    ],
+    "videos/sds-king-ult.mp4": [
+      "b783a26a48b4b98f98b8c01f144a817981f6f3ceb49a1ee33cf87bbcfa0ed926",
+      8373949
+    ],
+    "videos/sds-meliodas-demon-ult.mp4": [
+      "e6a20eb9023bef26f9f134e76bb3b6462d673822876f803a62f55a81529dd9bb",
+      9450536
+    ],
+    "videos/sds-meliodas-ult.mp4": [
+      "579192b06a97a8c4957eecc5d3fa950d0ed756856b5b7b791356788d3ce54d0b",
+      8498156
+    ],
+    "videos/sds-merlin-ult.mp4": [
+      "4a18b9a81786d756f44f4b77d55deb87969765707922ce88c82a601751ddbf18",
+      7687002
     ],
     "videos/silas-ult.mp4": [
       "9d8b6cd028611aaea7759e4c15539656f45c5d50d52090213ed673b03a36715f",
